@@ -7412,6 +7412,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-11-28T14:44:42.566488+00:00"
+    },
+    {
+      "clip_id": "JoyousTemperedRingRitzMitz-MYOVsEVrWQjcLkcm",
+      "streamer": "elquaria",
+      "source_url": "https://www.twitch.tv/elquaria/clip/JoyousTemperedRingRitzMitz-MYOVsEVrWQjcLkcm",
+      "source_created_at": "2026-11-28T00:58:45+00:00",
+      "category": "gaming",
+      "original_category": "Grand Theft Auto VI",
+      "views": 246,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.066667,
+      "sha256": "d96b69f9a3a0ec7aa59254f8c468d7a0533bdf478b9f3c3ea3a828396e29b949",
+      "source_sha256": "57c947198a7c12270c36c4966c07ccd806af8574607916d5f2f959b6859ac9b4",
+      "caption": "💫 50% Story / DIE NACHTWACHE 💫 LATENIGHT STREAM !insta !yt | elquaria #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-28T14:44:42.566488+00:00",
+      "artifact_run_id": "46156115821",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-28T14:44:42.566488+00:00"
     }
   ],
   "technical_failures": [
