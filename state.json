@@ -7356,6 +7356,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-11-28T14:11:52.759126+00:00"
+    },
+    {
+      "clip_id": "HungryAwkwardCroquetteTheThing-HFhIk0A90QwkJ5-v",
+      "streamer": "xrohat",
+      "source_url": "https://www.twitch.tv/xrohat/clip/HungryAwkwardCroquetteTheThing-HFhIk0A90QwkJ5-v",
+      "source_created_at": "2026-11-28T00:42:10+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 116,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.033333,
+      "sha256": "6a5edf3c884fd7cc5754c25bd38357556f54183bf2ccbbeb70d2cf52f81dea5c",
+      "source_sha256": "cf9addeb86532d5ed533ff4e80ecb3ef63a7a225d4544b222116840577efb0b8",
+      "caption": "ggft | xrohat #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-28T14:11:52.759126+00:00",
+      "artifact_run_id": "46153320810",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-28T14:11:52.759126+00:00"
     }
   ],
   "technical_failures": [
