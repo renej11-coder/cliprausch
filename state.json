@@ -2122,10 +2122,11 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/PreciousFreezingFlamingoPastaThat-t71QGuvQ5tt6BJmi-e361d7ee0a2c.mp4",
       "rendered_at": "2026-11-26T18:02:18.873712+00:00",
       "artifact_run_id": "45872517632",
-      "status": "reserved",
+      "status": "pending",
       "slot": "2026-11-28/19:17",
       "reserved_at": "2026-11-28T19:28:49.236861+00:00",
-      "asset_title": "cliprausch-PreciousFreezingFlamingoPastaThat-t71QGuvQ5tt6BJmi-e361d7ee0a2c.mp4"
+      "asset_title": "cliprausch-PreciousFreezingFlamingoPastaThat-t71QGuvQ5tt6BJmi-e361d7ee0a2c.mp4",
+      "buffer_post_id": "6b0b2b756deb644351d26884"
     }
   ],
   "rejected": [
