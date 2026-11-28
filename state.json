@@ -7590,6 +7590,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-11-28T16:55:25.897652+00:00"
+    },
+    {
+      "clip_id": "EsteemedSparklyCocoaDendiFace-Sb_v8Eairp15rm_v",
+      "streamer": "xrohat",
+      "source_url": "https://www.twitch.tv/xrohat/clip/EsteemedSparklyCocoaDendiFace-Sb_v8Eairp15rm_v",
+      "source_created_at": "2026-11-28T09:48:21+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 183,
+      "width": 1080,
+      "height": 1920,
+      "duration": 17.6,
+      "sha256": "6d3ea597af426e8aea5927de8f879a28f62213540c4acbe424ef714bbd6e3f78",
+      "source_sha256": "d50baecc6081f2bf2044a6255067f4a1f2743c058829456c272ec3cb6579560f",
+      "caption": "double p | xrohat #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-28T17:29:49.172531+00:00",
+      "artifact_run_id": "46170681792",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-28T17:29:49.172531+00:00"
     }
   ],
   "technical_failures": [
