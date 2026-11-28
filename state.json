@@ -7684,6 +7684,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-11-28T18:02:13.215107+00:00"
+    },
+    {
+      "clip_id": "HonestPunchyTrayShadyLulu-hDWUrxwSBDzSyy6y",
+      "streamer": "wakayashi",
+      "source_url": "https://www.twitch.tv/wakayashi/clip/HonestPunchyTrayShadyLulu-hDWUrxwSBDzSyy6y",
+      "source_created_at": "2026-11-28T17:41:57+00:00",
+      "category": "gaming",
+      "original_category": "AION 2",
+      "views": 26,
+      "width": 1080,
+      "height": 1920,
+      "duration": 38.533333,
+      "sha256": "486207e186963a9da2c3e76c51d855f7496306562ec7a40eb019ea9977dfc8f1",
+      "source_sha256": "e4e3911e54474e406afa8b9aeac00b7d07cb43f3d0d7d6af55379c3da0f075be",
+      "caption": "Was hat Waka da gesagt? | wakayashi #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-28T18:02:13.215107+00:00",
+      "artifact_run_id": "46173551482",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-28T18:02:13.215107+00:00"
     }
   ],
   "technical_failures": [
