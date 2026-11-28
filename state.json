@@ -7562,6 +7562,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-11-28T16:55:25.897652+00:00"
+    },
+    {
+      "clip_id": "AbstemiousBraveFloofNotLikeThis-oCrOn0MNcV58pNtT",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/AbstemiousBraveFloofNotLikeThis-oCrOn0MNcV58pNtT",
+      "source_created_at": "2026-11-28T15:40:26+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 29,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.066667,
+      "sha256": "5c3af66598621eb9c9a2d256210123ba02bc077a5e4dbcc8623a59a8bee7767b",
+      "source_sha256": "b17a01770d9a26e5c95fdf68ab90e0c406f783e2afcee277fff2ceaf614ea737",
+      "caption": "hugo erschrrekt sich 2.0 | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-28T16:55:25.897652+00:00",
+      "artifact_run_id": "46167624218",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-28T16:55:25.897652+00:00"
     }
   ],
   "technical_failures": [
