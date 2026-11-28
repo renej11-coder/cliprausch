@@ -177,6 +177,26 @@
       "video_url": "",
       "rendered_at": "2026-11-27T22:02:22.282988+00:00",
       "artifact_run_id": "46074022289"
+    },
+    {
+      "clip_id": "DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ",
+      "streamer": "mertabimula",
+      "source_url": "https://www.twitch.tv/mertabimula/clip/DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ",
+      "source_created_at": "2026-11-28T03:12:24+00:00",
+      "category": "gaming",
+      "original_category": "Grand Theft Auto VI",
+      "views": 191,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.1,
+      "sha256": "28432880901d2e0ed05ac533c9237e585019527b86c222ebb7f7d9cee07c64b0",
+      "source_sha256": "6e6d63390f93ad2609530751955eb60797a42d451fd3d36f42f45523ef2b7f0a",
+      "caption": "OPA VERKACKT ÜBERFALL | mertabimula #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-28T13:06:41.745899+00:00",
+      "artifact_run_id": "46147893063"
     }
   ],
   "attempts": [
