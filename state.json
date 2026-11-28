@@ -175,6 +175,26 @@
       "video_url": "",
       "rendered_at": "2026-11-28T19:07:22.464104+00:00",
       "artifact_run_id": "46179369200"
+    },
+    {
+      "clip_id": "CrowdedRoundRadicchioHoneyBadger-p5CptCl7nohZL33O",
+      "streamer": "bastighg",
+      "source_url": "https://www.twitch.tv/bastighg/clip/CrowdedRoundRadicchioHoneyBadger-p5CptCl7nohZL33O",
+      "source_created_at": "2026-11-28T18:58:30+00:00",
+      "category": "gaming",
+      "original_category": "GeoGuessr",
+      "views": 47,
+      "width": 1080,
+      "height": 1920,
+      "duration": 42.433333,
+      "sha256": "37dfcb28fd1e1d474fa4c5ba4641f30c4a0b3d7ab4782dfb64f9924af3d56341",
+      "source_sha256": "adcc849b7a5ebebb7a0f527b2680eb53b7e9265ccf209ecd9e0d7fbf1c292296",
+      "caption": "🤨 | bastighg #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-28T19:39:42.544984+00:00",
+      "artifact_run_id": "46182220309"
     }
   ],
   "attempts": [
