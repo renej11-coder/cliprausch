@@ -4,37 +4,6 @@
   "channel_id": "6ade2a5a2f1f5ed648ca90cf",
   "queue": [
     {
-      "clip_id": "PreciousTubularElephantPanicVis-GwJU6-5WhOy5sEA5",
-      "streamer": "montanablack88",
-      "source_url": "https://www.twitch.tv/montanablack88/clip/PreciousTubularElephantPanicVis-GwJU6-5WhOy5sEA5",
-      "source_created_at": "2026-11-26T14:58:04+00:00",
-      "category": "gaming",
-      "original_category": "Grand Theft Auto VI",
-      "views": 49,
-      "width": 1080,
-      "height": 1920,
-      "duration": 42.1,
-      "sha256": "1dc43ea75cbaab89a3be09f230ad732a0290ca493b8adb47ede25b91f890d718",
-      "source_sha256": "4183dcc2aaf5106f02dff20f6265c103e5e3fa4e332c4ea0e670559dfc9a7f9c",
-      "caption": "Chat trollt Monte | montanablack88 #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "1dc43ea75cbaab89a3be09f230ad732a0290ca493b8adb47ede25b91f890d718",
-        "source_sha256": "4183dcc2aaf5106f02dff20f6265c103e5e3fa4e332c4ea0e670559dfc9a7f9c",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "643473ebea3ac5f76cd84003168c20af3ebf313fa46f43dc7c809618ec445250"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/PreciousTubularElephantPanicVis-GwJU6-5WhOy5sEA5-1dc43ea75cba.mp4",
-      "rendered_at": "2026-11-26T16:00:40.473146+00:00",
-      "artifact_run_id": "45854436144"
-    },
-    {
       "clip_id": "PreciousFreezingFlamingoPastaThat-t71QGuvQ5tt6BJmi",
       "streamer": "eliasn97",
       "source_url": "https://www.twitch.tv/eliasn97/clip/PreciousFreezingFlamingoPastaThat-t71QGuvQ5tt6BJmi",
@@ -2072,12 +2041,16 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/PreciousTubularElephantPanicVis-GwJU6-5WhOy5sEA5-1dc43ea75cba.mp4",
       "rendered_at": "2026-11-26T16:00:40.473146+00:00",
       "artifact_run_id": "45854436144",
-      "status": "pending",
+      "status": "confirmed_sent",
       "slot": "2026-11-28/15:47",
       "reserved_at": "2026-11-28T14:50:04.924464+00:00",
       "asset_title": "cliprausch-PreciousTubularElephantPanicVis-GwJU6-5WhOy5sEA5-1dc43ea75cba.mp4",
       "buffer_post_id": "6b0aea20c6d7f1e7224ed0b8",
-      "last_checked_at": "2026-11-28T14:51:54.905248+00:00"
+      "last_checked_at": "2026-11-28T14:51:54.905248+00:00",
+      "public_verified": false,
+      "verification_method": "buffer_sent_channel_and_exact_profile_url",
+      "sent_at": "2026-11-28T14:51:52.803Z",
+      "tiktok_url": "https://tiktok.com/@cliprauschxl/video/7713234791453183271"
     }
   ],
   "rejected": [
