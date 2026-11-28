@@ -10153,23 +10153,25 @@
     }
   ],
   "live_ranking": {
-    "at": "2026-11-28T13:39:16.697136+00:00",
+    "at": "2026-11-28T14:11:52.759126+00:00",
     "provider": "twitch_public_directory",
     "viewers": {
-      "nooreax": 1305,
-      "xrohat": 3046,
-      "agurin": 3133,
-      "bonjwa": 1495,
-      "metashi12": 7114,
-      "wakayashi": 2093,
-      "rumathra": 1018,
-      "coachlim": 939,
-      "gronkhtv": 1236,
-      "gtimetv": 3854,
-      "renekreher": 299,
-      "dhalucard": 2650
+      "nooreax": 1235,
+      "xrohat": 7210,
+      "castcrafter": 982,
+      "agurin": 3071,
+      "bonjwa": 2226,
+      "metashi12": 6947,
+      "wakayashi": 2144,
+      "rumathra": 1984,
+      "coachlim": 915,
+      "gronkhtv": 1164,
+      "gtimetv": 3870,
+      "renekreher": 1459,
+      "dhalucard": 3009,
+      "klupatwins": 185
     },
-    "streams_observed": 12,
+    "streams_observed": 14,
     "coverage": "existing_permission_list_only"
   },
   "subtitle_checks": [
