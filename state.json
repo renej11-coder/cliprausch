@@ -2152,10 +2152,11 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/SpicySwissSowMau5-4dpUOnZGKRx5jQAn-2bd8d0e93959.mp4",
       "rendered_at": "2026-11-26T19:30:06.892855+00:00",
       "artifact_run_id": "45883946850",
-      "status": "reserved",
+      "status": "pending",
       "slot": "2026-11-28/22:17",
       "reserved_at": "2026-11-28T22:03:02.527274+00:00",
-      "asset_title": "cliprausch-SpicySwissSowMau5-4dpUOnZGKRx5jQAn-2bd8d0e93959.mp4"
+      "asset_title": "cliprausch-SpicySwissSowMau5-4dpUOnZGKRx5jQAn-2bd8d0e93959.mp4",
+      "buffer_post_id": "6b0b4f991a50ad40506f01e5"
     }
   ],
   "rejected": [
