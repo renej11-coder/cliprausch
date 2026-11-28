@@ -7281,6 +7281,34 @@
       "reason": "word_timing_requires_correction",
       "subtitle_policy_version": 3,
       "at": "2026-11-28T13:06:41.745899+00:00"
+    },
+    {
+      "clip_id": "FamousVictoriousSmoothieAMPTropPunch-KF9I90JLfofNGFL1",
+      "streamer": "xrohat",
+      "source_url": "https://www.twitch.tv/xrohat/clip/FamousVictoriousSmoothieAMPTropPunch-KF9I90JLfofNGFL1",
+      "source_created_at": "2026-11-28T11:43:45+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 194,
+      "width": 1080,
+      "height": 1920,
+      "duration": 42.933333,
+      "sha256": "d2a4ad27603110dc7bc1614b562c23ae8f01ad9dc4ea82697d62a9847accace9",
+      "source_sha256": "6ad524e6b3e2bc7990e22203a0482865abb13947a1caf8fb728d36d4d411251e",
+      "caption": "HAHAHAHHAAH GUCK MAL MAUS | xrohat #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-28T13:39:16.697136+00:00",
+      "artifact_run_id": "46150607973",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-28T13:39:16.697136+00:00"
     }
   ],
   "technical_failures": [
