@@ -7618,6 +7618,25 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-11-28T17:29:49.172531+00:00"
+    },
+    {
+      "clip_id": "AlluringPolishedCakeKappa-3znfsDWb3cOMyNYX",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/AlluringPolishedCakeKappa-3znfsDWb3cOMyNYX",
+      "source_created_at": "2026-11-28T17:10:53+00:00",
+      "category": "gaming",
+      "original_category": "Brawl Stars",
+      "title": "bro leakt",
+      "views": 26,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "word_timing_requires_correction",
+        "location": "media.py:48"
+      },
+      "reason": "word_timing_requires_correction",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-28T17:29:49.172531+00:00"
     }
   ],
   "technical_failures": [
