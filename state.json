@@ -4,37 +4,6 @@
   "channel_id": "6ade2a5a2f1f5ed648ca90cf",
   "queue": [
     {
-      "clip_id": "SpicySwissSowMau5-4dpUOnZGKRx5jQAn",
-      "streamer": "castcrafter",
-      "source_url": "https://www.twitch.tv/castcrafter/clip/SpicySwissSowMau5-4dpUOnZGKRx5jQAn",
-      "source_created_at": "2026-11-26T19:03:36+00:00",
-      "category": "gaming",
-      "original_category": "Minecraft",
-      "views": 20,
-      "width": 1080,
-      "height": 1920,
-      "duration": 30.066667,
-      "sha256": "2bd8d0e93959081a82c709150337ebda1669aa0285f8fc2c9a8ebd20ca962e6b",
-      "source_sha256": "3e0dd73427a981f232266c198c00c9498c545f7d8f1beccf3578b63aa2f74b26",
-      "caption": "15K | castcrafter #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "2bd8d0e93959081a82c709150337ebda1669aa0285f8fc2c9a8ebd20ca962e6b",
-        "source_sha256": "3e0dd73427a981f232266c198c00c9498c545f7d8f1beccf3578b63aa2f74b26",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "8cad0a57762a1363daeda7269ef8021eec36a7ffdb9776927cd4e22c7eb29413"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/SpicySwissSowMau5-4dpUOnZGKRx5jQAn-2bd8d0e93959.mp4",
-      "rendered_at": "2026-11-26T19:30:06.892855+00:00",
-      "artifact_run_id": "45883946850"
-    },
-    {
       "clip_id": "ScaryVictoriousEmuWTRuck-ADT7h4P0f6Da822J",
       "streamer": "noway4u_sir",
       "source_url": "https://www.twitch.tv/noway4u_sir/clip/ScaryVictoriousEmuWTRuck-ADT7h4P0f6Da822J",
@@ -2152,12 +2121,16 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/SpicySwissSowMau5-4dpUOnZGKRx5jQAn-2bd8d0e93959.mp4",
       "rendered_at": "2026-11-26T19:30:06.892855+00:00",
       "artifact_run_id": "45883946850",
-      "status": "pending",
+      "status": "confirmed_sent",
       "slot": "2026-11-28/22:17",
       "reserved_at": "2026-11-28T22:03:02.527274+00:00",
       "asset_title": "cliprausch-SpicySwissSowMau5-4dpUOnZGKRx5jQAn-2bd8d0e93959.mp4",
       "buffer_post_id": "6b0b4f991a50ad40506f01e5",
-      "last_checked_at": "2026-11-28T22:05:12.758766+00:00"
+      "last_checked_at": "2026-11-28T22:05:12.758766+00:00",
+      "public_verified": false,
+      "verification_method": "buffer_sent_channel_and_exact_profile_url",
+      "sent_at": "2026-11-28T22:04:48.743Z",
+      "tiktok_url": "https://tiktok.com/@cliprauschxl/video/7713346371574566183"
     }
   ],
   "rejected": [
