@@ -7656,6 +7656,34 @@
       "reason": "word_timing_requires_correction",
       "subtitle_policy_version": 3,
       "at": "2026-11-28T18:02:13.215107+00:00"
+    },
+    {
+      "clip_id": "OpenCooperativeAsteriskJebaited-dWln4bNQrWizXWes",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/OpenCooperativeAsteriskJebaited-dWln4bNQrWizXWes",
+      "source_created_at": "2026-11-28T16:59:44+00:00",
+      "category": "gaming",
+      "original_category": "Brawl Stars",
+      "views": 39,
+      "width": 1080,
+      "height": 1920,
+      "duration": 48.833333,
+      "sha256": "7dc67d7ee4fbf164773d0f46bc94f90b60101a156a3e0c21b82d5a52736ee809",
+      "source_sha256": "21fdf0c5a2e19dcb35e73362344287aa26374ce89720633a3917531a56b974ff",
+      "caption": "Nachricht an Wichtiger | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-28T18:02:13.215107+00:00",
+      "artifact_run_id": "46173551482",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-28T18:02:13.215107+00:00"
     }
   ],
   "technical_failures": [
