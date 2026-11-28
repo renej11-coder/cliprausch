@@ -7534,6 +7534,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-11-28T16:23:04.086288+00:00"
+    },
+    {
+      "clip_id": "LittleMoralTapirDatSheffy-RNHvtJMDESDzV04I",
+      "streamer": "bonjwa",
+      "source_url": "https://www.twitch.tv/bonjwa/clip/LittleMoralTapirDatSheffy-RNHvtJMDESDzV04I",
+      "source_created_at": "2026-11-28T16:14:59+00:00",
+      "category": "gaming",
+      "original_category": "Grand Theft Auto VI",
+      "views": 53,
+      "width": 1080,
+      "height": 1920,
+      "duration": 22.233333,
+      "sha256": "5a24bcccab944d0f8b238ca8e05909e5b3287422d3e7d824287c3f6f7f106c48",
+      "source_sha256": "0a9e14ed736f2a741691f40712caca2a94c0bbef61dd2b530aad6a93e5f5acad",
+      "caption": "Niklas wird mich töten | bonjwa #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-28T16:55:25.897652+00:00",
+      "artifact_run_id": "46167624218",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-28T16:55:25.897652+00:00"
     }
   ],
   "technical_failures": [
