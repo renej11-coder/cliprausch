@@ -186,6 +186,26 @@
       "video_url": "",
       "rendered_at": "2026-11-28T18:34:47.870284+00:00",
       "artifact_run_id": "46176512291"
+    },
+    {
+      "clip_id": "GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8",
+      "streamer": "gtimetv",
+      "source_url": "https://www.twitch.tv/gtimetv/clip/GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8",
+      "source_created_at": "2026-11-28T15:48:51+00:00",
+      "category": "irl",
+      "original_category": "IRL",
+      "views": 204,
+      "width": 1080,
+      "height": 1920,
+      "duration": 60.0,
+      "sha256": "99ccbfed7cca99f52399b27f86c4ab7a5cd014c569c986a62ed88ca8fb44aea5",
+      "source_sha256": "810e9a0bbcc5ba71a61027b3218e87e1c2bf48fcd754b968e07d4af873f267eb",
+      "caption": "krampf | gtimetv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-28T19:07:22.464104+00:00",
+      "artifact_run_id": "46179369200"
     }
   ],
   "attempts": [
