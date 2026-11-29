@@ -2182,10 +2182,11 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/ScaryVictoriousEmuWTRuck-ADT7h4P0f6Da822J-9eb5621b815e.mp4",
       "rendered_at": "2026-11-26T22:04:23.422345+00:00",
       "artifact_run_id": "45902219536",
-      "status": "reserved",
+      "status": "pending",
       "slot": "2026-11-29/12:17",
       "reserved_at": "2026-11-29T11:22:52.747261+00:00",
-      "asset_title": "cliprausch-ScaryVictoriousEmuWTRuck-ADT7h4P0f6Da822J-9eb5621b815e.mp4"
+      "asset_title": "cliprausch-ScaryVictoriousEmuWTRuck-ADT7h4P0f6Da822J-9eb5621b815e.mp4",
+      "buffer_post_id": "6b0c0b106bb6589bea6daac7"
     }
   ],
   "rejected": [
