@@ -234,9 +234,20 @@
       "sha256": "0ff4fcc1eab8659cffb25a66845c7decee3ec399edf509be638ce14eb74eae87",
       "source_sha256": "8d1670e22ef06e7d3d4a04045bd4d86cbc2b5f5d0c19f0d24332916cde0a43b5",
       "caption": "Warum freut man sich so  der erwartet auch tauben frisst ratten | zarbex #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "0ff4fcc1eab8659cffb25a66845c7decee3ec399edf509be638ce14eb74eae87",
+        "source_sha256": "8d1670e22ef06e7d3d4a04045bd4d86cbc2b5f5d0c19f0d24332916cde0a43b5",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "ff6c6513ffc52e364a66ef23571b757e01d3032a8bd1a5315abd94d4a20ed2f8"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/GlamorousHardCheddarHassaanChop-nDdBqEDKUqe7StNs-0ff4fcc1eab8.mp4",
       "rendered_at": "2026-11-30T21:23:47.927280+00:00",
       "artifact_run_id": "46516107559"
     }
