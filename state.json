@@ -4,26 +4,6 @@
   "channel_id": "6ade2a5a2f1f5ed648ca90cf",
   "queue": [
     {
-      "clip_id": "BoxyBigLyrebirdOSsloth-FQ7YPRCR1eC-rqdV",
-      "streamer": "montanablack88",
-      "source_url": "https://www.twitch.tv/montanablack88/clip/BoxyBigLyrebirdOSsloth-FQ7YPRCR1eC-rqdV",
-      "source_created_at": "2026-11-27T08:13:09+00:00",
-      "category": "gaming",
-      "original_category": "Grand Theft Auto VI",
-      "views": 1106,
-      "width": 1080,
-      "height": 1920,
-      "duration": 60.066667,
-      "sha256": "a3e05b27ffd21741a618322c24ef0442d923f890f15e4c8cdea53c0874082af4",
-      "source_sha256": "4ae49ff304ea5791386e82e650ea3884eeba712a1bb02cdbdc4a85459cbdcc55",
-      "caption": "fy | montanablack88 #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
-      "rendered_at": "2026-11-27T22:02:22.282988+00:00",
-      "artifact_run_id": "46074022289"
-    },
-    {
       "clip_id": "DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ",
       "streamer": "mertabimula",
       "source_url": "https://www.twitch.tv/mertabimula/clip/DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ",
@@ -7900,6 +7880,28 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-11-29T11:27:25.000698+00:00"
+    },
+    {
+      "clip_id": "BoxyBigLyrebirdOSsloth-FQ7YPRCR1eC-rqdV",
+      "streamer": "montanablack88",
+      "source_url": "https://www.twitch.tv/montanablack88/clip/BoxyBigLyrebirdOSsloth-FQ7YPRCR1eC-rqdV",
+      "source_created_at": "2026-11-27T08:13:09+00:00",
+      "category": "gaming",
+      "original_category": "Grand Theft Auto VI",
+      "views": 1106,
+      "width": 1080,
+      "height": 1920,
+      "duration": 60.066667,
+      "sha256": "a3e05b27ffd21741a618322c24ef0442d923f890f15e4c8cdea53c0874082af4",
+      "source_sha256": "4ae49ff304ea5791386e82e650ea3884eeba712a1bb02cdbdc4a85459cbdcc55",
+      "caption": "fy | montanablack88 #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-27T22:02:22.282988+00:00",
+      "artifact_run_id": "46074022289",
+      "reason": "source_expired",
+      "at": "2026-11-30T07:29:30.799545+00:00"
     }
   ],
   "technical_failures": [
