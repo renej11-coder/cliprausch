@@ -8048,6 +8048,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-11-30T07:32:28.189159+00:00"
+    },
+    {
+      "clip_id": "HappyBoringAlpacaShadyLulu-FPJy93BlxB0YZU9y",
+      "streamer": "krokoboss",
+      "source_url": "https://www.twitch.tv/krokoboss/clip/HappyBoringAlpacaShadyLulu-FPJy93BlxB0YZU9y",
+      "source_created_at": "2026-11-29T18:29:50+00:00",
+      "category": "gaming",
+      "original_category": "ELDEN RING",
+      "views": 626,
+      "width": 1080,
+      "height": 1920,
+      "duration": 40.633333,
+      "sha256": "de493b18feeec4c9d88b29bf4cfcdc8ae8657e4a7f84c954e61220d7791a03e7",
+      "source_sha256": "47bc9f64cd81c7c8e48e6d2193f12b16288f904f43782167f6b979844c5e6fae",
+      "caption": "PCR verschenkt Freispiele | krokoboss #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-30T11:22:56.825895+00:00",
+      "artifact_run_id": "46408550830",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-30T11:22:56.825895+00:00"
     }
   ],
   "technical_failures": [
