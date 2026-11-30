@@ -2412,10 +2412,11 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/CrowdedRoundRadicchioHoneyBadger-p5CptCl7nohZL33O-37dfcb28fd1e.mp4",
       "rendered_at": "2026-11-28T19:39:42.544984+00:00",
       "artifact_run_id": "46182220309",
-      "status": "reserved",
+      "status": "pending",
       "slot": "2026-11-30/19:17",
       "reserved_at": "2026-11-30T18:18:21.048896+00:00",
-      "asset_title": "cliprausch-CrowdedRoundRadicchioHoneyBadger-p5CptCl7nohZL33O-37dfcb28fd1e.mp4"
+      "asset_title": "cliprausch-CrowdedRoundRadicchioHoneyBadger-p5CptCl7nohZL33O-37dfcb28fd1e.mp4",
+      "buffer_post_id": "6b0dbdf13f8bfc141ebee280"
     }
   ],
   "rejected": [
