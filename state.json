@@ -203,9 +203,20 @@
       "sha256": "a37eec25bcbd9dbd4a53664c3493e641cfdeb0a0c5b5d59b0f5111e889bb2a70",
       "source_sha256": "81f52baf644d15419ad99d7c697b16640fb261425e03989110ac23f9d4b779e5",
       "caption": "Monte wird leider nicht erhört | montanablack88 #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "a37eec25bcbd9dbd4a53664c3493e641cfdeb0a0c5b5d59b0f5111e889bb2a70",
+        "source_sha256": "81f52baf644d15419ad99d7c697b16640fb261425e03989110ac23f9d4b779e5",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "397c18de3c1fb280b77b662547343eafc108f859176b74c062b02398c617f56b"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/InnocentCallousPidgeonCoolStoryBob-6O_e7_RXE7PXFC83-a37eec25bcbd.mp4",
       "rendered_at": "2026-11-29T14:58:01.973033+00:00",
       "artifact_run_id": "46275602767"
     },
