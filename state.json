@@ -7913,6 +7913,34 @@
       "artifact_run_id": "46074022289",
       "reason": "source_expired",
       "at": "2026-11-30T07:29:30.799545+00:00"
+    },
+    {
+      "clip_id": "EndearingTenderYamCoolStoryBob-EWuDOOQ7XjfdL5ko",
+      "streamer": "therealknossi",
+      "source_url": "https://www.twitch.tv/therealknossi/clip/EndearingTenderYamCoolStoryBob-EWuDOOQ7XjfdL5ko",
+      "source_created_at": "2026-11-29T18:11:51+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 1852,
+      "width": 1080,
+      "height": 1920,
+      "duration": 40.033333,
+      "sha256": "8369b3c7ac9733e1574ee8aa04113c02708f2281361a86f22c93ceae544f7bca",
+      "source_sha256": "624a2af50c89401dbd8e25f2508c041793aabc634c8524e8a08c2e1857b79424",
+      "caption": "50.000 € GIVEAWAY - Rolex, Birkin Bag etc.... GRATIS!!! >> !whatnot | therealknossi #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-30T07:32:28.189159+00:00",
+      "artifact_run_id": "46374341906",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-30T07:32:28.189159+00:00"
     }
   ],
   "technical_failures": [
