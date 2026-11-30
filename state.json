@@ -17,9 +17,20 @@
       "sha256": "28432880901d2e0ed05ac533c9237e585019527b86c222ebb7f7d9cee07c64b0",
       "source_sha256": "6e6d63390f93ad2609530751955eb60797a42d451fd3d36f42f45523ef2b7f0a",
       "caption": "OPA VERKACKT ÜBERFALL | mertabimula #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "28432880901d2e0ed05ac533c9237e585019527b86c222ebb7f7d9cee07c64b0",
+        "source_sha256": "6e6d63390f93ad2609530751955eb60797a42d451fd3d36f42f45523ef2b7f0a",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "2419070afaeb1427355365c0004712bc375b5d82c5ed6ef5ab05a5b0249bfd99"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ-28432880901d.mp4",
       "rendered_at": "2026-11-28T13:06:41.745899+00:00",
       "artifact_run_id": "46147893063"
     },
