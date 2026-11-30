@@ -4,37 +4,6 @@
   "channel_id": "6ade2a5a2f1f5ed648ca90cf",
   "queue": [
     {
-      "clip_id": "GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8",
-      "streamer": "gtimetv",
-      "source_url": "https://www.twitch.tv/gtimetv/clip/GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8",
-      "source_created_at": "2026-11-28T15:48:51+00:00",
-      "category": "irl",
-      "original_category": "IRL",
-      "views": 204,
-      "width": 1080,
-      "height": 1920,
-      "duration": 60.0,
-      "sha256": "99ccbfed7cca99f52399b27f86c4ab7a5cd014c569c986a62ed88ca8fb44aea5",
-      "source_sha256": "810e9a0bbcc5ba71a61027b3218e87e1c2bf48fcd754b968e07d4af873f267eb",
-      "caption": "krampf | gtimetv #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "99ccbfed7cca99f52399b27f86c4ab7a5cd014c569c986a62ed88ca8fb44aea5",
-        "source_sha256": "810e9a0bbcc5ba71a61027b3218e87e1c2bf48fcd754b968e07d4af873f267eb",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "e9eebddaaa7d78e1eca3c4eb6b32dda3899ee5f1f9da50ddb8a463e63f267152"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8-99ccbfed7cca.mp4",
-      "rendered_at": "2026-11-28T19:07:22.464104+00:00",
-      "artifact_run_id": "46179369200"
-    },
-    {
       "clip_id": "FastIntelligentAdminEleGiggle-1Rl2Amwh6ldbl2Cl",
       "streamer": "gtimetv",
       "source_url": "https://www.twitch.tv/gtimetv/clip/FastIntelligentAdminEleGiggle-1Rl2Amwh6ldbl2Cl",
@@ -2453,12 +2422,16 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8-99ccbfed7cca.mp4",
       "rendered_at": "2026-11-28T19:07:22.464104+00:00",
       "artifact_run_id": "46179369200",
-      "status": "pending",
+      "status": "confirmed_sent",
       "slot": "2026-11-30/22:17",
       "reserved_at": "2026-11-30T21:19:06.670251+00:00",
       "asset_title": "cliprausch-GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8-99ccbfed7cca.mp4",
       "buffer_post_id": "6b0de84e5e19fb965a213748",
-      "last_checked_at": "2026-11-30T21:21:04.443600+00:00"
+      "last_checked_at": "2026-11-30T21:21:04.443600+00:00",
+      "public_verified": false,
+      "verification_method": "buffer_sent_channel_and_exact_profile_url",
+      "sent_at": "2026-11-30T21:20:56.285Z",
+      "tiktok_url": "https://tiktok.com/@cliprauschxl/video/7714077235581324577"
     }
   ],
   "rejected": [
