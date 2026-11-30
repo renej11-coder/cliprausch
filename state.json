@@ -8317,6 +8317,34 @@
       "reason": "word_timing_requires_correction",
       "subtitle_policy_version": 3,
       "at": "2026-11-30T18:23:08.177938+00:00"
+    },
+    {
+      "clip_id": "GiftedWildBubbleteaNotLikeThis-w8juYEi-neHrYlWP",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/GiftedWildBubbleteaNotLikeThis-w8juYEi-neHrYlWP",
+      "source_created_at": "2026-11-30T16:35:30+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 113,
+      "width": 1080,
+      "height": 1920,
+      "duration": 53.5,
+      "sha256": "b9827bd56e496b665fcb30c696af6b5779f4754cc517d9633bafef2c25aeb912",
+      "source_sha256": "22a2ff737dceb6e8ac16bcb277c6c07b95ea95df1fb468098b2eba6e125bf64d",
+      "caption": "Neuer Romance Anime | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-30T18:55:25.099734+00:00",
+      "artifact_run_id": "46489424522",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-30T18:55:25.099734+00:00"
     }
   ],
   "technical_failures": [
