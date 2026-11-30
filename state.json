@@ -35,37 +35,6 @@
       "artifact_run_id": "46179369200"
     },
     {
-      "clip_id": "CrowdedRoundRadicchioHoneyBadger-p5CptCl7nohZL33O",
-      "streamer": "bastighg",
-      "source_url": "https://www.twitch.tv/bastighg/clip/CrowdedRoundRadicchioHoneyBadger-p5CptCl7nohZL33O",
-      "source_created_at": "2026-11-28T18:58:30+00:00",
-      "category": "gaming",
-      "original_category": "GeoGuessr",
-      "views": 47,
-      "width": 1080,
-      "height": 1920,
-      "duration": 42.433333,
-      "sha256": "37dfcb28fd1e1d474fa4c5ba4641f30c4a0b3d7ab4782dfb64f9924af3d56341",
-      "source_sha256": "adcc849b7a5ebebb7a0f527b2680eb53b7e9265ccf209ecd9e0d7fbf1c292296",
-      "caption": "🤨 | bastighg #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "37dfcb28fd1e1d474fa4c5ba4641f30c4a0b3d7ab4782dfb64f9924af3d56341",
-        "source_sha256": "adcc849b7a5ebebb7a0f527b2680eb53b7e9265ccf209ecd9e0d7fbf1c292296",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "8a40157a4e210e9607063bb3fc624e0633857d05918d8a9dbc823d287f6e8ad4"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/CrowdedRoundRadicchioHoneyBadger-p5CptCl7nohZL33O-37dfcb28fd1e.mp4",
-      "rendered_at": "2026-11-28T19:39:42.544984+00:00",
-      "artifact_run_id": "46182220309"
-    },
-    {
       "clip_id": "FastIntelligentAdminEleGiggle-1Rl2Amwh6ldbl2Cl",
       "streamer": "gtimetv",
       "source_url": "https://www.twitch.tv/gtimetv/clip/FastIntelligentAdminEleGiggle-1Rl2Amwh6ldbl2Cl",
@@ -2412,12 +2381,16 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/CrowdedRoundRadicchioHoneyBadger-p5CptCl7nohZL33O-37dfcb28fd1e.mp4",
       "rendered_at": "2026-11-28T19:39:42.544984+00:00",
       "artifact_run_id": "46182220309",
-      "status": "pending",
+      "status": "confirmed_sent",
       "slot": "2026-11-30/19:17",
       "reserved_at": "2026-11-30T18:18:21.048896+00:00",
       "asset_title": "cliprausch-CrowdedRoundRadicchioHoneyBadger-p5CptCl7nohZL33O-37dfcb28fd1e.mp4",
       "buffer_post_id": "6b0dbdf13f8bfc141ebee280",
-      "last_checked_at": "2026-11-30T18:20:31.117978+00:00"
+      "last_checked_at": "2026-11-30T18:20:31.117978+00:00",
+      "public_verified": false,
+      "verification_method": "buffer_sent_channel_and_exact_profile_url",
+      "sent_at": "2026-11-30T18:20:09.868Z",
+      "tiktok_url": "https://tiktok.com/@cliprauschxl/video/7714030640777235751"
     }
   ],
   "rejected": [
