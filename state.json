@@ -8076,6 +8076,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-11-30T11:22:56.825895+00:00"
+    },
+    {
+      "clip_id": "LivelyAgitatedPartridgeYouDontSay-2osuXSW2RxJRmJeD",
+      "streamer": "xrohat",
+      "source_url": "https://www.twitch.tv/xrohat/clip/LivelyAgitatedPartridgeYouDontSay-2osuXSW2RxJRmJeD",
+      "source_created_at": "2026-11-29T21:21:16+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 182,
+      "width": 1080,
+      "height": 1920,
+      "duration": 44.033333,
+      "sha256": "98ad0af307102f2f19ce9a40077e939c395e15bc2f11c935968edac51a5b1458",
+      "source_sha256": "10ea6e240505f5ff907d019bc7990d03531447e16e6610c83dfc53ac2cb35e8b",
+      "caption": "20k | xrohat #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-11-30T11:22:56.825895+00:00",
+      "artifact_run_id": "46408550830",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-11-30T11:22:56.825895+00:00"
     }
   ],
   "technical_failures": [
