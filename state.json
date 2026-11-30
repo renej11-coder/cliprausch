@@ -2453,10 +2453,11 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8-99ccbfed7cca.mp4",
       "rendered_at": "2026-11-28T19:07:22.464104+00:00",
       "artifact_run_id": "46179369200",
-      "status": "reserved",
+      "status": "pending",
       "slot": "2026-11-30/22:17",
       "reserved_at": "2026-11-30T21:19:06.670251+00:00",
-      "asset_title": "cliprausch-GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8-99ccbfed7cca.mp4"
+      "asset_title": "cliprausch-GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8-99ccbfed7cca.mp4",
+      "buffer_post_id": "6b0de84e5e19fb965a213748"
     }
   ],
   "rejected": [
