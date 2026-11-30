@@ -234,9 +234,20 @@
       "sha256": "888fe8335267b3031dfbe768f2e39c621a6546d0cbab124ad2ff3e53362609b8",
       "source_sha256": "ea87f23cedcb3536f622e25d9a6c060b1f35f64c3fcaf45461c87cfa2378ea3c",
       "caption": "Bad Comms Chat | krokoboss #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "888fe8335267b3031dfbe768f2e39c621a6546d0cbab124ad2ff3e53362609b8",
+        "source_sha256": "ea87f23cedcb3536f622e25d9a6c060b1f35f64c3fcaf45461c87cfa2378ea3c",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "a2377dff933746d66f7a7c55547152d07f9a1466f9f95da0e5c78ca8cd09a9be"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/RefinedEnergeticFriseePogChamp-C8Cbbq-0M-fOarlm-888fe8335267.mp4",
       "rendered_at": "2026-11-30T11:55:10.094192+00:00",
       "artifact_run_id": "46413492361"
     }
