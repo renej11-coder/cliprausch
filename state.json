@@ -79,9 +79,20 @@
       "sha256": "99ccbfed7cca99f52399b27f86c4ab7a5cd014c569c986a62ed88ca8fb44aea5",
       "source_sha256": "810e9a0bbcc5ba71a61027b3218e87e1c2bf48fcd754b968e07d4af873f267eb",
       "caption": "krampf | gtimetv #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "99ccbfed7cca99f52399b27f86c4ab7a5cd014c569c986a62ed88ca8fb44aea5",
+        "source_sha256": "810e9a0bbcc5ba71a61027b3218e87e1c2bf48fcd754b968e07d4af873f267eb",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "e9eebddaaa7d78e1eca3c4eb6b32dda3899ee5f1f9da50ddb8a463e63f267152"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8-99ccbfed7cca.mp4",
       "rendered_at": "2026-11-28T19:07:22.464104+00:00",
       "artifact_run_id": "46179369200"
     },
