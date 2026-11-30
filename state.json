@@ -234,9 +234,20 @@
       "sha256": "8440f08d27f467fdd14bcdfaa8c3e0cd77012769537fd9aa451c0dad67c14ce1",
       "source_sha256": "afcc0eaa5baa66edc8646e7b618b5df063f9780d3d50076de64c677e54d770b9",
       "caption": "was labert onkel | zarbex #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "8440f08d27f467fdd14bcdfaa8c3e0cd77012769537fd9aa451c0dad67c14ce1",
+        "source_sha256": "afcc0eaa5baa66edc8646e7b618b5df063f9780d3d50076de64c677e54d770b9",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "199adf36d4ba10d359ed53c88e57dcfc8a7c0fdd9c4d2edeae83646d2bff6155"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/MiniatureCreativeFriesRiPepperonis-9tk-rySspuCcV_mu-8440f08d27f4.mp4",
       "rendered_at": "2026-11-30T07:32:28.189159+00:00",
       "artifact_run_id": "46374341906"
     }
