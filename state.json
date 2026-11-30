@@ -4,37 +4,6 @@
   "channel_id": "6ade2a5a2f1f5ed648ca90cf",
   "queue": [
     {
-      "clip_id": "AwkwardTenuousBeefDancingBanana-CvrzFA2thGmu7nGH",
-      "streamer": "gtimetv",
-      "source_url": "https://www.twitch.tv/gtimetv/clip/AwkwardTenuousBeefDancingBanana-CvrzFA2thGmu7nGH",
-      "source_created_at": "2026-11-28T17:04:53+00:00",
-      "category": "irl",
-      "original_category": "IRL",
-      "views": 89,
-      "width": 1080,
-      "height": 1920,
-      "duration": 30.1,
-      "sha256": "9fc77972e70a4619da23473cb0e40bbeba809a2c24449c5b86f0bdfed13849b1",
-      "source_sha256": "6a267ab6c4318796206b1d878961c29288d20ca4d7fb33f45c174f41958250d5",
-      "caption": "respekt | gtimetv #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "9fc77972e70a4619da23473cb0e40bbeba809a2c24449c5b86f0bdfed13849b1",
-        "source_sha256": "6a267ab6c4318796206b1d878961c29288d20ca4d7fb33f45c174f41958250d5",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "59d7613fbeaf378da1ef3f5b20bfdccab5adeea0c0f11ff8bc1abc9b5e106acd"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/AwkwardTenuousBeefDancingBanana-CvrzFA2thGmu7nGH-9fc77972e70a.mp4",
-      "rendered_at": "2026-11-28T18:34:47.870284+00:00",
-      "artifact_run_id": "46176512291"
-    },
-    {
       "clip_id": "GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8",
       "streamer": "gtimetv",
       "source_url": "https://www.twitch.tv/gtimetv/clip/GeniusExcitedAntStoneLightning-OmhmvCGz7_CqE6c8",
@@ -2371,12 +2340,16 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/AwkwardTenuousBeefDancingBanana-CvrzFA2thGmu7nGH-9fc77972e70a.mp4",
       "rendered_at": "2026-11-28T18:34:47.870284+00:00",
       "artifact_run_id": "46176512291",
-      "status": "pending",
+      "status": "confirmed_sent",
       "slot": "2026-11-30/15:47",
       "reserved_at": "2026-11-30T14:48:16.973729+00:00",
       "asset_title": "cliprausch-AwkwardTenuousBeefDancingBanana-CvrzFA2thGmu7nGH-9fc77972e70a.mp4",
       "buffer_post_id": "6b0d8cb45a1b3028cd751596",
-      "last_checked_at": "2026-11-30T14:50:28.464782+00:00"
+      "last_checked_at": "2026-11-30T14:50:28.464782+00:00",
+      "public_verified": false,
+      "verification_method": "buffer_sent_channel_and_exact_profile_url",
+      "sent_at": "2026-11-30T14:50:04.433Z",
+      "tiktok_url": "https://tiktok.com/@cliprauschxl/video/7713976491817667879"
     }
   ],
   "rejected": [
