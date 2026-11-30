@@ -4,37 +4,6 @@
   "channel_id": "6ade2a5a2f1f5ed648ca90cf",
   "queue": [
     {
-      "clip_id": "DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ",
-      "streamer": "mertabimula",
-      "source_url": "https://www.twitch.tv/mertabimula/clip/DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ",
-      "source_created_at": "2026-11-28T03:12:24+00:00",
-      "category": "gaming",
-      "original_category": "Grand Theft Auto VI",
-      "views": 191,
-      "width": 1080,
-      "height": 1920,
-      "duration": 30.1,
-      "sha256": "28432880901d2e0ed05ac533c9237e585019527b86c222ebb7f7d9cee07c64b0",
-      "source_sha256": "6e6d63390f93ad2609530751955eb60797a42d451fd3d36f42f45523ef2b7f0a",
-      "caption": "OPA VERKACKT ÜBERFALL | mertabimula #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "28432880901d2e0ed05ac533c9237e585019527b86c222ebb7f7d9cee07c64b0",
-        "source_sha256": "6e6d63390f93ad2609530751955eb60797a42d451fd3d36f42f45523ef2b7f0a",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "2419070afaeb1427355365c0004712bc375b5d82c5ed6ef5ab05a5b0249bfd99"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ-28432880901d.mp4",
-      "rendered_at": "2026-11-28T13:06:41.745899+00:00",
-      "artifact_run_id": "46147893063"
-    },
-    {
       "clip_id": "AwkwardTenuousBeefDancingBanana-CvrzFA2thGmu7nGH",
       "streamer": "gtimetv",
       "source_url": "https://www.twitch.tv/gtimetv/clip/AwkwardTenuousBeefDancingBanana-CvrzFA2thGmu7nGH",
@@ -2330,12 +2299,16 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ-28432880901d.mp4",
       "rendered_at": "2026-11-28T13:06:41.745899+00:00",
       "artifact_run_id": "46147893063",
-      "status": "pending",
+      "status": "confirmed_sent",
       "slot": "2026-11-30/12:17",
       "reserved_at": "2026-11-30T11:17:34.501365+00:00",
       "asset_title": "cliprausch-DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ-28432880901d.mp4",
       "buffer_post_id": "6b0d5b5243817aabf6a433aa",
-      "last_checked_at": "2026-11-30T11:19:43.073470+00:00"
+      "last_checked_at": "2026-11-30T11:19:43.073470+00:00",
+      "public_verified": false,
+      "verification_method": "buffer_sent_channel_and_exact_profile_url",
+      "sent_at": "2026-11-30T11:19:21.247Z",
+      "tiktok_url": "https://tiktok.com/@cliprauschxl/video/7713922198569815329"
     }
   ],
   "rejected": [
