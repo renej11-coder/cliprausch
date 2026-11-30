@@ -2330,10 +2330,11 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ-28432880901d.mp4",
       "rendered_at": "2026-11-28T13:06:41.745899+00:00",
       "artifact_run_id": "46147893063",
-      "status": "reserved",
+      "status": "pending",
       "slot": "2026-11-30/12:17",
       "reserved_at": "2026-11-30T11:17:34.501365+00:00",
-      "asset_title": "cliprausch-DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ-28432880901d.mp4"
+      "asset_title": "cliprausch-DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ-28432880901d.mp4",
+      "buffer_post_id": "6b0d5b5243817aabf6a433aa"
     }
   ],
   "rejected": [
