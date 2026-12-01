@@ -234,9 +234,20 @@
       "sha256": "256a27989f1fc787608329fcaf963c64184fbd80cb8dc5a18cc671739f90046a",
       "source_sha256": "bcb7c5f1eaf507a1aa7bfec433bb7f6480e9c8f1155d922548aa501a48da81c8",
       "caption": "Blind Kopf angestoßen | nooreax #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "256a27989f1fc787608329fcaf963c64184fbd80cb8dc5a18cc671739f90046a",
+        "source_sha256": "bcb7c5f1eaf507a1aa7bfec433bb7f6480e9c8f1155d922548aa501a48da81c8",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "5f040f12fe80672386909fc644aef64a39916cf3fc485ac67f74603651859920"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/SassyObliviousLarkPastaThat-d4ErSRbn5dLxTh3y-256a27989f1f.mp4",
       "rendered_at": "2026-12-01T20:57:35.964783+00:00",
       "artifact_run_id": "46743289489"
     }
