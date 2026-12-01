@@ -8503,6 +8503,25 @@
       "artifact_run_id": "46257240844",
       "reason": "source_expired",
       "at": "2026-12-01T10:42:23.499171+00:00"
+    },
+    {
+      "clip_id": "VivaciousCulturedWitchRuleFive-bmtbMa1ZakRfwmM9",
+      "streamer": "krokoboss",
+      "source_url": "https://www.twitch.tv/krokoboss/clip/VivaciousCulturedWitchRuleFive-bmtbMa1ZakRfwmM9",
+      "source_created_at": "2026-12-01T08:21:18+00:00",
+      "category": "gaming",
+      "original_category": "ELDEN RING",
+      "title": "Rellana liegt nach über 8 Stunden",
+      "views": 293,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "speech_required",
+        "location": "media.py:17"
+      },
+      "reason": "speech_required",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-01T10:45:15.447666+00:00"
     }
   ],
   "technical_failures": [
