@@ -2463,10 +2463,11 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/InnocentCallousPidgeonCoolStoryBob-6O_e7_RXE7PXFC83-a37eec25bcbd.mp4",
       "rendered_at": "2026-11-29T14:58:01.973033+00:00",
       "artifact_run_id": "46275602767",
-      "status": "reserved",
+      "status": "pending",
       "slot": "2026-12-01/12:17",
       "reserved_at": "2026-12-01T18:18:57.562610+00:00",
-      "asset_title": "cliprausch-InnocentCallousPidgeonCoolStoryBob-6O_e7_RXE7PXFC83-a37eec25bcbd.mp4"
+      "asset_title": "cliprausch-InnocentCallousPidgeonCoolStoryBob-6O_e7_RXE7PXFC83-a37eec25bcbd.mp4",
+      "buffer_post_id": "6b0f0f95beceb189cf825e86"
     }
   ],
   "rejected": [
