@@ -2432,6 +2432,41 @@
       "verification_method": "buffer_sent_channel_and_exact_profile_url",
       "sent_at": "2026-11-30T21:20:56.285Z",
       "tiktok_url": "https://tiktok.com/@cliprauschxl/video/7714077235581324577"
+    },
+    {
+      "clip_id": "InnocentCallousPidgeonCoolStoryBob-6O_e7_RXE7PXFC83",
+      "streamer": "montanablack88",
+      "source_url": "https://www.twitch.tv/montanablack88/clip/InnocentCallousPidgeonCoolStoryBob-6O_e7_RXE7PXFC83",
+      "source_created_at": "2026-11-29T12:53:34+00:00",
+      "category": "gaming",
+      "original_category": "Grand Theft Auto VI",
+      "views": 60,
+      "width": 1080,
+      "height": 1920,
+      "duration": 18.733333,
+      "sha256": "a37eec25bcbd9dbd4a53664c3493e641cfdeb0a0c5b5d59b0f5111e889bb2a70",
+      "source_sha256": "81f52baf644d15419ad99d7c697b16640fb261425e03989110ac23f9d4b779e5",
+      "caption": "Monte wird leider nicht erhört | montanablack88 #twitchde #clips",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "a37eec25bcbd9dbd4a53664c3493e641cfdeb0a0c5b5d59b0f5111e889bb2a70",
+        "source_sha256": "81f52baf644d15419ad99d7c697b16640fb261425e03989110ac23f9d4b779e5",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "397c18de3c1fb280b77b662547343eafc108f859176b74c062b02398c617f56b"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/InnocentCallousPidgeonCoolStoryBob-6O_e7_RXE7PXFC83-a37eec25bcbd.mp4",
+      "rendered_at": "2026-11-29T14:58:01.973033+00:00",
+      "artifact_run_id": "46275602767",
+      "status": "reserved",
+      "slot": "2026-12-01/12:17",
+      "reserved_at": "2026-12-01T18:18:57.562610+00:00",
+      "asset_title": "cliprausch-InnocentCallousPidgeonCoolStoryBob-6O_e7_RXE7PXFC83-a37eec25bcbd.mp4"
     }
   ],
   "rejected": [
