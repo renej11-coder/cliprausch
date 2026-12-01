@@ -8522,6 +8522,34 @@
       "reason": "speech_required",
       "subtitle_policy_version": 3,
       "at": "2026-12-01T10:45:15.447666+00:00"
+    },
+    {
+      "clip_id": "HorribleSpinelessDuckJebaited-sUi2FbteuLIKe9e0",
+      "streamer": "krokoboss",
+      "source_url": "https://www.twitch.tv/krokoboss/clip/HorribleSpinelessDuckJebaited-sUi2FbteuLIKe9e0",
+      "source_created_at": "2026-12-01T08:22:51+00:00",
+      "category": "gaming",
+      "original_category": "ELDEN RING",
+      "views": 104,
+      "width": 1080,
+      "height": 1920,
+      "duration": 46.0,
+      "sha256": "f05144af4c379d4fb0f50e3c90a5987b27381f31dd6daa8379fd2871e416a160",
+      "source_sha256": "c05309c1c9d7c7225254c1a2f01055f624e2092fd3d6742ac3ec0732cb28dcd6",
+      "caption": "Durst | krokoboss #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-01T10:45:15.447666+00:00",
+      "artifact_run_id": "46629493888",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-01T10:45:15.447666+00:00"
     }
   ],
   "technical_failures": [
