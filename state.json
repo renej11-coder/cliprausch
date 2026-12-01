@@ -8671,6 +8671,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-01T18:56:41.000686+00:00"
+    },
+    {
+      "clip_id": "FriendlyCourteousReindeerDerp-bASdCJ0iHDZZDU7_",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/FriendlyCourteousReindeerDerp-bASdCJ0iHDZZDU7_",
+      "source_created_at": "2026-11-30T21:06:37+00:00",
+      "category": "irl",
+      "original_category": "IRL",
+      "views": 520,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.1,
+      "sha256": "81d001ccb2367eeee83cd5c78608f91bc69497282a5edb45437d2de8c6793e79",
+      "source_sha256": "1e604602247ffac2c7b2ea4e8fa1f4125b88439ff1a80c2c13b3b8eddca728cd",
+      "caption": "leckerer Finger | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-01T18:56:41.000686+00:00",
+      "artifact_run_id": "46720379178",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-01T18:56:41.000686+00:00"
     }
   ],
   "technical_failures": [
