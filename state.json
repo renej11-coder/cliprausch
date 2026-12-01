@@ -2535,10 +2535,11 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/MiniatureCreativeFriesRiPepperonis-9tk-rySspuCcV_mu-8440f08d27f4.mp4",
       "rendered_at": "2026-11-30T07:32:28.189159+00:00",
       "artifact_run_id": "46374341906",
-      "status": "reserved",
+      "status": "pending",
       "slot": "2026-12-01/15:47",
       "reserved_at": "2026-12-01T20:52:26.491068+00:00",
-      "asset_title": "cliprausch-MiniatureCreativeFriesRiPepperonis-9tk-rySspuCcV_mu-8440f08d27f4.mp4"
+      "asset_title": "cliprausch-MiniatureCreativeFriesRiPepperonis-9tk-rySspuCcV_mu-8440f08d27f4.mp4",
+      "buffer_post_id": "6b0f338def5c091d4a447f64"
     }
   ],
   "rejected": [
