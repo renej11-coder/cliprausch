@@ -8643,6 +8643,34 @@
       "reason": "word_timing_requires_correction",
       "subtitle_policy_version": 3,
       "at": "2026-12-01T18:56:41.000686+00:00"
+    },
+    {
+      "clip_id": "AttractiveAbstrusePandaLitFam-ll4BIjppqz-JDWmC",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/AttractiveAbstrusePandaLitFam-ll4BIjppqz-JDWmC",
+      "source_created_at": "2026-11-30T20:23:33+00:00",
+      "category": "irl",
+      "original_category": "IRL",
+      "views": 598,
+      "width": 1080,
+      "height": 1920,
+      "duration": 56.8,
+      "sha256": "789923dea951dddc964281e94daabe031f5156d8a21598fff7d09f9efd235a0e",
+      "source_sha256": "32670048bb1ba1f630f32c7a548c1efa5408e6904034a01425d2d531645639a6",
+      "caption": "Freundschaft+ | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-01T18:56:41.000686+00:00",
+      "artifact_run_id": "46720379178",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-01T18:56:41.000686+00:00"
     }
   ],
   "technical_failures": [
