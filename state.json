@@ -234,9 +234,20 @@
       "sha256": "b796948faba922910b0d5b608135880a7992661879474fd4aa0f628a4b8436d7",
       "source_sha256": "82f50b24fe67e68101611885e3964afae675b27106615e967f6a134fc00f1d1c",
       "caption": "Oma wirf Knarre über Mauer vom Knast | zarbex #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "b796948faba922910b0d5b608135880a7992661879474fd4aa0f628a4b8436d7",
+        "source_sha256": "82f50b24fe67e68101611885e3964afae675b27106615e967f6a134fc00f1d1c",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "bb8f28c7616df239c056967d55060f2d1953c125a18ac743a2f597099674c907"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/LaconicGracefulLampBrokeBack-ycbNl8VoMLVKEyhF-b796948faba9.mp4",
       "rendered_at": "2026-12-01T19:29:20.543715+00:00",
       "artifact_run_id": "46726659291"
     }
