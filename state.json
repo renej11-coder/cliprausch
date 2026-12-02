@@ -2699,10 +2699,11 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/GlamorousHardCheddarHassaanChop-nDdBqEDKUqe7StNs-0ff4fcc1eab8.mp4",
       "rendered_at": "2026-11-30T21:23:47.927280+00:00",
       "artifact_run_id": "46516107559",
-      "status": "reserved",
+      "status": "pending",
       "slot": "2026-12-02/22:17",
       "reserved_at": "2026-12-02T21:17:47.234240+00:00",
-      "asset_title": "cliprausch-GlamorousHardCheddarHassaanChop-nDdBqEDKUqe7StNs-0ff4fcc1eab8.mp4"
+      "asset_title": "cliprausch-GlamorousHardCheddarHassaanChop-nDdBqEDKUqe7StNs-0ff4fcc1eab8.mp4",
+      "buffer_post_id": "6b108afe62d1ed70f7797e49"
     }
   ],
   "rejected": [
