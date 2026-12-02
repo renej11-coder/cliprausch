@@ -9128,6 +9128,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-02T21:55:12.643337+00:00"
+    },
+    {
+      "clip_id": "CuriousEnchantingMeatloafMoreCowbell-XjlS7rEbdk4CYyzv",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/CuriousEnchantingMeatloafMoreCowbell-XjlS7rEbdk4CYyzv",
+      "source_created_at": "2026-12-02T16:54:24+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 426,
+      "width": 1080,
+      "height": 1920,
+      "duration": 28.9,
+      "sha256": "cde82c7a519615fc5db2dfb017cd96643a6e3d6eb69570f35feefb573adb4c94",
+      "source_sha256": "19b10b9d8f8fd49f50bad70161e77575cfa30bba33e45553cf57dcd6263eef77",
+      "caption": "rated hugo | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-02T21:55:12.643337+00:00",
+      "artifact_run_id": "46979299104",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-02T21:55:12.643337+00:00"
     }
   ],
   "technical_failures": [
