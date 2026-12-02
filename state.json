@@ -9072,6 +9072,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-02T21:22:52.395432+00:00"
+    },
+    {
+      "clip_id": "TangiblePoisedPelicanPastaThat-bcASycc1AYguAw7_",
+      "streamer": "eliasn97",
+      "source_url": "https://www.twitch.tv/eliasn97/clip/TangiblePoisedPelicanPastaThat-bcASycc1AYguAw7_",
+      "source_created_at": "2026-12-02T19:46:33+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 211,
+      "width": 1080,
+      "height": 1920,
+      "duration": 18.6,
+      "sha256": "be0142745329963ccb9ec5bd01d4d6310aeb0290287580e6aa7359b75ccf5f65",
+      "source_sha256": "041f41bc8bfb52b51a4cbc517e5c25e86f997e5830b89d18364d5de2425193c9",
+      "caption": "Goty Aim OHNE | eliasn97 #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-02T21:55:12.643337+00:00",
+      "artifact_run_id": "46979299104",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-02T21:55:12.643337+00:00"
     }
   ],
   "technical_failures": [
