@@ -9156,6 +9156,25 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-02T21:55:12.643337+00:00"
+    },
+    {
+      "clip_id": "CuriousPeppyChamoisLeeroyJenkins-wb4IJFNR2iClVjBA",
+      "streamer": "noway4u_sir",
+      "source_url": "https://www.twitch.tv/noway4u_sir/clip/CuriousPeppyChamoisLeeroyJenkins-wb4IJFNR2iClVjBA",
+      "source_created_at": "2026-12-02T21:58:26+00:00",
+      "category": "gaming",
+      "original_category": "League of Legends",
+      "title": "Ohhhh meine Hose",
+      "views": 136,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "word_timing_requires_correction",
+        "location": "media.py:48"
+      },
+      "reason": "word_timing_requires_correction",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-02T22:27:24.366393+00:00"
     }
   ],
   "technical_failures": [
