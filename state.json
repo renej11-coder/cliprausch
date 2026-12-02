@@ -219,6 +219,26 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/SuaveViscousGoblinTheTarFu-kq1UU1r19dM3vlmw-8ceed297187f.mp4",
       "rendered_at": "2026-12-02T11:23:57.235566+00:00",
       "artifact_run_id": "46870659297"
+    },
+    {
+      "clip_id": "WiseHilariousDolphinTheThing-cFTSakEAeUluOdQZ",
+      "streamer": "papaplatte",
+      "source_url": "https://www.twitch.tv/papaplatte/clip/WiseHilariousDolphinTheThing-cFTSakEAeUluOdQZ",
+      "source_created_at": "2026-12-01T17:57:17+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 843,
+      "width": 1080,
+      "height": 1920,
+      "duration": 42.5,
+      "sha256": "abccc22fd36d292defa642f582190920d34be406372620d3c7b1163d40a51710",
+      "source_sha256": "36fad8ad931a0d363e1be7b65f5262a2ff2ee96bc1bf189ac5aff7169fb6b45c",
+      "caption": "bodenloses timing | papaplatte #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-02T14:53:26.332758+00:00",
+      "artifact_run_id": "46907637297"
     }
   ],
   "attempts": [
