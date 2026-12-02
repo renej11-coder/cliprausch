@@ -2576,10 +2576,11 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/RefinedEnergeticFriseePogChamp-C8Cbbq-0M-fOarlm-888fe8335267.mp4",
       "rendered_at": "2026-11-30T11:55:10.094192+00:00",
       "artifact_run_id": "46413492361",
-      "status": "reserved",
+      "status": "pending",
       "slot": "2026-12-02/12:17",
       "reserved_at": "2026-12-02T11:19:18.651554+00:00",
-      "asset_title": "cliprausch-RefinedEnergeticFriseePogChamp-C8Cbbq-0M-fOarlm-888fe8335267.mp4"
+      "asset_title": "cliprausch-RefinedEnergeticFriseePogChamp-C8Cbbq-0M-fOarlm-888fe8335267.mp4",
+      "buffer_post_id": "6b0ffeb9ea64aeeb7a24cdce"
     }
   ],
   "rejected": [
