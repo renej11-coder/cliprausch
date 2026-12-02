@@ -4,37 +4,6 @@
   "channel_id": "6ade2a5a2f1f5ed648ca90cf",
   "queue": [
     {
-      "clip_id": "WealthyTrustworthyCakeBigBrother-IQtDKypnd7WrQP7S",
-      "streamer": "honeypuu",
-      "source_url": "https://www.twitch.tv/honeypuu/clip/WealthyTrustworthyCakeBigBrother-IQtDKypnd7WrQP7S",
-      "source_created_at": "2026-11-30T11:34:50+00:00",
-      "category": "talk",
-      "original_category": "Just Chatting",
-      "views": 119,
-      "width": 1080,
-      "height": 1920,
-      "duration": 18.6,
-      "sha256": "cd13a379d424f3bf1f735493f053f3deadeca74bb180174f8cf8f75256d11680",
-      "source_sha256": "f1513875ed5881ec4225092234687185edaa109cce4658cae69a776ee1970d68",
-      "caption": "lo56 | honeypuu #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "cd13a379d424f3bf1f735493f053f3deadeca74bb180174f8cf8f75256d11680",
-        "source_sha256": "f1513875ed5881ec4225092234687185edaa109cce4658cae69a776ee1970d68",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "d830dfb7b80eea7fc9d571093dabf6e3345f0a17f5dcf4bfafe645ff739d11f7"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/WealthyTrustworthyCakeBigBrother-IQtDKypnd7WrQP7S-cd13a379d424.mp4",
-      "rendered_at": "2026-11-30T14:54:59.030406+00:00",
-      "artifact_run_id": "46443732641"
-    },
-    {
       "clip_id": "FrigidQuaintChickenPJSalt-bZ8FZKPvVQpybdT1",
       "streamer": "papaplatte",
       "source_url": "https://www.twitch.tv/papaplatte/clip/FrigidQuaintChickenPJSalt-bZ8FZKPvVQpybdT1",
@@ -2617,12 +2586,16 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/WealthyTrustworthyCakeBigBrother-IQtDKypnd7WrQP7S-cd13a379d424.mp4",
       "rendered_at": "2026-11-30T14:54:59.030406+00:00",
       "artifact_run_id": "46443732641",
-      "status": "pending",
+      "status": "confirmed_sent",
       "slot": "2026-12-02/15:47",
       "reserved_at": "2026-12-02T14:48:32.248183+00:00",
       "asset_title": "cliprausch-WealthyTrustworthyCakeBigBrother-IQtDKypnd7WrQP7S-cd13a379d424.mp4",
       "buffer_post_id": "6b102fc3113ed7c26e306fe9",
-      "last_checked_at": "2026-12-02T14:50:28.582228+00:00"
+      "last_checked_at": "2026-12-02T14:50:28.582228+00:00",
+      "public_verified": false,
+      "verification_method": "buffer_sent_channel_and_exact_profile_url",
+      "sent_at": "2026-12-02T14:50:18.937Z",
+      "tiktok_url": "https://tiktok.com/@cliprauschxl/video/7714718733595348257"
     }
   ],
   "rejected": [
