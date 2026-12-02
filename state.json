@@ -11893,18 +11893,22 @@
     }
   ],
   "live_ranking": {
-    "at": "2026-12-02T11:23:57.235566+00:00",
+    "at": "2026-12-02T14:53:26.332758+00:00",
     "provider": "twitch_public_directory",
     "viewers": {
-      "nooreax": 362,
-      "montanablack88": 13296,
-      "tolkin": 1159,
-      "gronkhtv": 940,
-      "gtimetv": 498,
-      "klupatwins": 556,
-      "dracon": 3558
+      "nooreax": 902,
+      "tolkin": 1691,
+      "handofblood": 9600,
+      "bonjwa": 1446,
+      "wakayashi": 919,
+      "rumathra": 1703,
+      "gronkhtv": 961,
+      "mouzakrobat": 631,
+      "mailand": 756,
+      "dhalucard": 1137,
+      "klupatwins": 853
     },
-    "streams_observed": 7,
+    "streams_observed": 11,
     "coverage": "existing_permission_list_only"
   },
   "subtitle_checks": [
