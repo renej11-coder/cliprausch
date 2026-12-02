@@ -234,9 +234,20 @@
       "sha256": "abef2b142177b97dbb1d33d026f94f5155fa62ace135d45cf7a47686e08dc95c",
       "source_sha256": "fa7d7ac10c39ba9f6be9d725cec4796ffceff5762ff4d701ac7a6080ea266d37",
       "caption": "rewi | papaplatte #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "abef2b142177b97dbb1d33d026f94f5155fa62ace135d45cf7a47686e08dc95c",
+        "source_sha256": "fa7d7ac10c39ba9f6be9d725cec4796ffceff5762ff4d701ac7a6080ea266d37",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "8f69dd16ac4ac36452766715456e68784c5dfa8ace679ac0c9a8562860fc6b5e"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/LitigiousShakingBeeWTRuck-m2pmqgCzfvgOgjGU-abef2b142177.mp4",
       "rendered_at": "2026-12-02T18:26:40.371045+00:00",
       "artifact_run_id": "46939903976"
     }
