@@ -234,9 +234,20 @@
       "sha256": "abccc22fd36d292defa642f582190920d34be406372620d3c7b1163d40a51710",
       "source_sha256": "36fad8ad931a0d363e1be7b65f5262a2ff2ee96bc1bf189ac5aff7169fb6b45c",
       "caption": "bodenloses timing | papaplatte #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "abccc22fd36d292defa642f582190920d34be406372620d3c7b1163d40a51710",
+        "source_sha256": "36fad8ad931a0d363e1be7b65f5262a2ff2ee96bc1bf189ac5aff7169fb6b45c",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "6b9ee434f32336b7c07ee0b3d78a812bd7f3dac116faf1050006b7d0d801d634"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/WiseHilariousDolphinTheThing-cFTSakEAeUluOdQZ-abccc22fd36d.mp4",
       "rendered_at": "2026-12-02T14:53:26.332758+00:00",
       "artifact_run_id": "46907637297"
     }
