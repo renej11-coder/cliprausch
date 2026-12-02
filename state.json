@@ -2658,10 +2658,11 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-11/FrigidQuaintChickenPJSalt-bZ8FZKPvVQpybdT1-2b0b9b2f1eaa.mp4",
       "rendered_at": "2026-11-30T18:55:25.099734+00:00",
       "artifact_run_id": "46489424522",
-      "status": "reserved",
+      "status": "pending",
       "slot": "2026-12-02/19:17",
       "reserved_at": "2026-12-02T18:21:53.760223+00:00",
-      "asset_title": "cliprausch-FrigidQuaintChickenPJSalt-bZ8FZKPvVQpybdT1-2b0b9b2f1eaa.mp4"
+      "asset_title": "cliprausch-FrigidQuaintChickenPJSalt-bZ8FZKPvVQpybdT1-2b0b9b2f1eaa.mp4",
+      "buffer_post_id": "6b1061c57a7c298e2e5e5eb3"
     }
   ],
   "rejected": [
