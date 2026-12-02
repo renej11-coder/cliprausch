@@ -9175,6 +9175,34 @@
       "reason": "word_timing_requires_correction",
       "subtitle_policy_version": 3,
       "at": "2026-12-02T22:27:24.366393+00:00"
+    },
+    {
+      "clip_id": "GoodColdbloodedSandstormFreakinStinkin-pHK0iZy5AYe5GfcG",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/GoodColdbloodedSandstormFreakinStinkin-pHK0iZy5AYe5GfcG",
+      "source_created_at": "2026-12-02T18:18:02+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 477,
+      "width": 1080,
+      "height": 1920,
+      "duration": 15.133333,
+      "sha256": "06f1232914e97802ce61959ac9653e16fdc8e9bccc9d5ad511cefb80b7a51ccd",
+      "source_sha256": "29780e946da087cb9d9c2f56629b0ba65362d17dfb4c037b84601aad25c038c8",
+      "caption": "schneller Hugo schneller | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-02T22:59:52.271717+00:00",
+      "artifact_run_id": "46990282182",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-02T22:59:52.271717+00:00"
     }
   ],
   "technical_failures": [
