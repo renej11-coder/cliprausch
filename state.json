@@ -234,9 +234,20 @@
       "sha256": "8ceed297187fa66b715dc9548dbf99e2463210d02a99889e31821545e25c390b",
       "source_sha256": "c575aaacfa1c2b0394a8960b3f3827021cb853a4be2c5cc624939e1163bd134a",
       "caption": "gambo potter | papaplatte #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "8ceed297187fa66b715dc9548dbf99e2463210d02a99889e31821545e25c390b",
+        "source_sha256": "c575aaacfa1c2b0394a8960b3f3827021cb853a4be2c5cc624939e1163bd134a",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "f2d91cad6c0be04da27fbb5cf020fd376038295e3729412a72cd87941bb1a703"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/SuaveViscousGoblinTheTarFu-kq1UU1r19dM3vlmw-8ceed297187f.mp4",
       "rendered_at": "2026-12-02T11:23:57.235566+00:00",
       "artifact_run_id": "46870659297"
     }
