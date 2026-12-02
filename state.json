@@ -219,6 +219,26 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/WiseHilariousDolphinTheThing-cFTSakEAeUluOdQZ-abccc22fd36d.mp4",
       "rendered_at": "2026-12-02T14:53:26.332758+00:00",
       "artifact_run_id": "46907637297"
+    },
+    {
+      "clip_id": "LitigiousShakingBeeWTRuck-m2pmqgCzfvgOgjGU",
+      "streamer": "papaplatte",
+      "source_url": "https://www.twitch.tv/papaplatte/clip/LitigiousShakingBeeWTRuck-m2pmqgCzfvgOgjGU",
+      "source_created_at": "2026-12-01T20:14:49+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 819,
+      "width": 1080,
+      "height": 1920,
+      "duration": 16.9,
+      "sha256": "abef2b142177b97dbb1d33d026f94f5155fa62ace135d45cf7a47686e08dc95c",
+      "source_sha256": "fa7d7ac10c39ba9f6be9d725cec4796ffceff5762ff4d701ac7a6080ea266d37",
+      "caption": "rewi | papaplatte #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-02T18:26:40.371045+00:00",
+      "artifact_run_id": "46939903976"
     }
   ],
   "attempts": [
