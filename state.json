@@ -234,9 +234,20 @@
       "sha256": "807f1f27b49fb6e3707fb98ffbae618e114d0fb3438e9c69313c58a67b2d75df",
       "source_sha256": "76df44adecd3d89723cd17d571a33b2b24145249cfab139fd2e63261192f785c",
       "caption": "Faker oder Hände gebrochen? | noway4u_sir #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "807f1f27b49fb6e3707fb98ffbae618e114d0fb3438e9c69313c58a67b2d75df",
+        "source_sha256": "76df44adecd3d89723cd17d571a33b2b24145249cfab139fd2e63261192f785c",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "4533c3131430d7464745a740b088e53dea1b67ba176a8f44b337e1fc8251dd88"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/CrackyIronicTildePanicBasket-hsWR7oF4rNa088Pw-807f1f27b49f.mp4",
       "rendered_at": "2026-12-02T22:59:52.271717+00:00",
       "artifact_run_id": "46990282182"
     }
