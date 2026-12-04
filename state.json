@@ -219,6 +219,26 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/CrackyIronicTildePanicBasket-hsWR7oF4rNa088Pw-807f1f27b49f.mp4",
       "rendered_at": "2026-12-02T22:59:52.271717+00:00",
       "artifact_run_id": "46990282182"
+    },
+    {
+      "clip_id": "ColdStormyPotatoRedCoat-rIPOTcjsA2e-mCsj",
+      "streamer": "montanablack88",
+      "source_url": "https://www.twitch.tv/montanablack88/clip/ColdStormyPotatoRedCoat-rIPOTcjsA2e-mCsj",
+      "source_created_at": "2026-12-03T14:02:06+00:00",
+      "category": "gaming",
+      "original_category": "Grand Theft Auto VI",
+      "views": 644,
+      "width": 1080,
+      "height": 1920,
+      "duration": 34.233333,
+      "sha256": "4771503e620d2bc30922ec8873ab0bb4e9f47161ce9e6f3db070bff95206bd6f",
+      "source_sha256": "110efa51b5675ca8faa586f7abdb7bec1ead618d22d6df63fecdf3f93cc929a7",
+      "caption": "monteFoto | montanablack88 #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-04T08:54:27.000967+00:00",
+      "artifact_run_id": "47301409881"
     }
   ],
   "attempts": [
