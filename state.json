@@ -35,37 +35,6 @@
       "artifact_run_id": "46629493888"
     },
     {
-      "clip_id": "PolishedQuaintGarlicCopyThis-bL5L9KLPS77ORCcO",
-      "streamer": "eliasn97",
-      "source_url": "https://www.twitch.tv/eliasn97/clip/PolishedQuaintGarlicCopyThis-bL5L9KLPS77ORCcO",
-      "source_created_at": "2026-11-30T21:06:26+00:00",
-      "category": "gaming",
-      "original_category": "Mario Kart 8 Deluxe",
-      "views": 703,
-      "width": 1080,
-      "height": 1920,
-      "duration": 44.1,
-      "sha256": "3f954cdaa0c4e81a0814981f6761772ac6e080c55d4194e4f7a6e81210edf3b3",
-      "source_sha256": "b42fe3bf23c4193f870f764d0137a8391ef203036aa6620585011a8f1a6327d2",
-      "caption": "esn | eliasn97 #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "3f954cdaa0c4e81a0814981f6761772ac6e080c55d4194e4f7a6e81210edf3b3",
-        "source_sha256": "b42fe3bf23c4193f870f764d0137a8391ef203036aa6620585011a8f1a6327d2",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "83814878f62810b73baaa64428d6daff5006c26644e36168c1f658666a365b0c"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/PolishedQuaintGarlicCopyThis-bL5L9KLPS77ORCcO-3f954cdaa0c4.mp4",
-      "rendered_at": "2026-12-01T18:23:51.799398+00:00",
-      "artifact_run_id": "46714010614"
-    },
-    {
       "clip_id": "LaconicGracefulLampBrokeBack-ycbNl8VoMLVKEyhF",
       "streamer": "zarbex",
       "source_url": "https://www.twitch.tv/zarbex/clip/LaconicGracefulLampBrokeBack-ycbNl8VoMLVKEyhF",
@@ -9271,6 +9240,39 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-02T22:59:52.271717+00:00"
+    },
+    {
+      "clip_id": "PolishedQuaintGarlicCopyThis-bL5L9KLPS77ORCcO",
+      "streamer": "eliasn97",
+      "source_url": "https://www.twitch.tv/eliasn97/clip/PolishedQuaintGarlicCopyThis-bL5L9KLPS77ORCcO",
+      "source_created_at": "2026-11-30T21:06:26+00:00",
+      "category": "gaming",
+      "original_category": "Mario Kart 8 Deluxe",
+      "views": 703,
+      "width": 1080,
+      "height": 1920,
+      "duration": 44.1,
+      "sha256": "3f954cdaa0c4e81a0814981f6761772ac6e080c55d4194e4f7a6e81210edf3b3",
+      "source_sha256": "b42fe3bf23c4193f870f764d0137a8391ef203036aa6620585011a8f1a6327d2",
+      "caption": "esn | eliasn97 #twitchde #clips",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "3f954cdaa0c4e81a0814981f6761772ac6e080c55d4194e4f7a6e81210edf3b3",
+        "source_sha256": "b42fe3bf23c4193f870f764d0137a8391ef203036aa6620585011a8f1a6327d2",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "83814878f62810b73baaa64428d6daff5006c26644e36168c1f658666a365b0c"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/PolishedQuaintGarlicCopyThis-bL5L9KLPS77ORCcO-3f954cdaa0c4.mp4",
+      "rendered_at": "2026-12-01T18:23:51.799398+00:00",
+      "artifact_run_id": "46714010614",
+      "reason": "source_expired",
+      "at": "2026-12-04T08:53:20.161576+00:00"
     }
   ],
   "technical_failures": [
