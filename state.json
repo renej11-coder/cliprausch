@@ -9456,6 +9456,25 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-05T17:48:58.987517+00:00"
+    },
+    {
+      "clip_id": "CrypticSucculentElkANELE-mAvt_pFl35dDRgS1",
+      "streamer": "montanablack88",
+      "source_url": "https://www.twitch.tv/montanablack88/clip/CrypticSucculentElkANELE-mAvt_pFl35dDRgS1",
+      "source_created_at": "2026-12-05T12:18:54+00:00",
+      "category": "gaming",
+      "original_category": "Grand Theft Auto VI",
+      "title": "Die machz ja richtig Show",
+      "views": 443,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "word_timing_requires_correction",
+        "location": "media.py:48"
+      },
+      "reason": "word_timing_requires_correction",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-05T17:48:58.987517+00:00"
     }
   ],
   "technical_failures": [
