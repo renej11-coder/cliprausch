@@ -9428,6 +9428,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-05T17:48:58.987517+00:00"
+    },
+    {
+      "clip_id": "GentleAnnoyingLatteBudBlast-fcMgljQIf6wA6xlx",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/GentleAnnoyingLatteBudBlast-fcMgljQIf6wA6xlx",
+      "source_created_at": "2026-12-05T16:14:19+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 62,
+      "width": 1080,
+      "height": 1920,
+      "duration": 26.8,
+      "sha256": "6ceeeeaade18a4e44fb565c86e54e190c0bab68a90b18b678ea5e49a64ad0a19",
+      "source_sha256": "514a199f23d05ea4feaaa675ce1a6bc6af2acc47ca12266668fd961e20c29822",
+      "caption": "Hugo und Qoqsik Anime | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-05T17:48:58.987517+00:00",
+      "artifact_run_id": "47549889499",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-05T17:48:58.987517+00:00"
     }
   ],
   "technical_failures": [
