@@ -12491,16 +12491,29 @@
     }
   ],
   "live_ranking": {
-    "at": "2026-12-05T08:51:38.221780+00:00",
+    "at": "2026-12-05T17:48:58.987517+00:00",
     "provider": "twitch_public_directory",
     "viewers": {
-      "nooreax": 579,
-      "montanablack88": 9193,
-      "gronkhtv": 1442,
-      "gtimetv": 994,
-      "renekreher": 1177
+      "trymacs": 6550,
+      "krokoboss": 9684,
+      "nooreax": 2402,
+      "noway4u_sir": 8691,
+      "xrohat": 7816,
+      "letshugotv": 5530,
+      "tolkin": 3634,
+      "agurin": 1002,
+      "bonjwa": 2553,
+      "repaz": 913,
+      "gtimetv": 1260,
+      "renekreher": 2713,
+      "scurrows": 3036,
+      "staiy": 4718,
+      "mouzakrobat": 3023,
+      "amar": 2601,
+      "honeypuu": 1935,
+      "edopeh": 1695
     },
-    "streams_observed": 5,
+    "streams_observed": 18,
     "coverage": "existing_permission_list_only"
   },
   "subtitle_checks": [
