@@ -35,37 +35,6 @@
       "artifact_run_id": "46629493888"
     },
     {
-      "clip_id": "CrackyIronicTildePanicBasket-hsWR7oF4rNa088Pw",
-      "streamer": "noway4u_sir",
-      "source_url": "https://www.twitch.tv/noway4u_sir/clip/CrackyIronicTildePanicBasket-hsWR7oF4rNa088Pw",
-      "source_created_at": "2026-12-02T05:37:25+00:00",
-      "category": "gaming",
-      "original_category": "League of Legends",
-      "views": 557,
-      "width": 1080,
-      "height": 1920,
-      "duration": 31.2,
-      "sha256": "807f1f27b49fb6e3707fb98ffbae618e114d0fb3438e9c69313c58a67b2d75df",
-      "source_sha256": "76df44adecd3d89723cd17d571a33b2b24145249cfab139fd2e63261192f785c",
-      "caption": "Faker oder Hände gebrochen? | noway4u_sir #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "807f1f27b49fb6e3707fb98ffbae618e114d0fb3438e9c69313c58a67b2d75df",
-        "source_sha256": "76df44adecd3d89723cd17d571a33b2b24145249cfab139fd2e63261192f785c",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "4533c3131430d7464745a740b088e53dea1b67ba176a8f44b337e1fc8251dd88"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/CrackyIronicTildePanicBasket-hsWR7oF4rNa088Pw-807f1f27b49f.mp4",
-      "rendered_at": "2026-12-02T22:59:52.271717+00:00",
-      "artifact_run_id": "46990282182"
-    },
-    {
       "clip_id": "ColdStormyPotatoRedCoat-rIPOTcjsA2e-mCsj",
       "streamer": "montanablack88",
       "source_url": "https://www.twitch.tv/montanablack88/clip/ColdStormyPotatoRedCoat-rIPOTcjsA2e-mCsj",
@@ -9323,6 +9292,39 @@
       "artifact_run_id": "46939903976",
       "reason": "source_expired",
       "at": "2026-12-05T00:43:26.630022+00:00"
+    },
+    {
+      "clip_id": "CrackyIronicTildePanicBasket-hsWR7oF4rNa088Pw",
+      "streamer": "noway4u_sir",
+      "source_url": "https://www.twitch.tv/noway4u_sir/clip/CrackyIronicTildePanicBasket-hsWR7oF4rNa088Pw",
+      "source_created_at": "2026-12-02T05:37:25+00:00",
+      "category": "gaming",
+      "original_category": "League of Legends",
+      "views": 557,
+      "width": 1080,
+      "height": 1920,
+      "duration": 31.2,
+      "sha256": "807f1f27b49fb6e3707fb98ffbae618e114d0fb3438e9c69313c58a67b2d75df",
+      "source_sha256": "76df44adecd3d89723cd17d571a33b2b24145249cfab139fd2e63261192f785c",
+      "caption": "Faker oder Hände gebrochen? | noway4u_sir #twitchde #clips",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "807f1f27b49fb6e3707fb98ffbae618e114d0fb3438e9c69313c58a67b2d75df",
+        "source_sha256": "76df44adecd3d89723cd17d571a33b2b24145249cfab139fd2e63261192f785c",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "4533c3131430d7464745a740b088e53dea1b67ba176a8f44b337e1fc8251dd88"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/CrackyIronicTildePanicBasket-hsWR7oF4rNa088Pw-807f1f27b49f.mp4",
+      "rendered_at": "2026-12-02T22:59:52.271717+00:00",
+      "artifact_run_id": "46990282182",
+      "reason": "source_expired",
+      "at": "2026-12-05T08:50:39.882983+00:00"
     }
   ],
   "technical_failures": [
