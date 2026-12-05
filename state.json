@@ -9344,6 +9344,34 @@
       "reason": "word_timing_requires_correction",
       "subtitle_policy_version": 3,
       "at": "2026-12-05T08:51:38.221780+00:00"
+    },
+    {
+      "clip_id": "CheerfulSparklyOcelotDoggo-QQcLHnB15rfsL95G",
+      "streamer": "krokoboss",
+      "source_url": "https://www.twitch.tv/krokoboss/clip/CheerfulSparklyOcelotDoggo-QQcLHnB15rfsL95G",
+      "source_created_at": "2026-12-05T02:13:52+00:00",
+      "category": "gaming",
+      "original_category": "ELDEN RING",
+      "views": 321,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.066667,
+      "sha256": "4bc6ebd06fa4af7ad4a0d4377875d5d094c3d0d7f94e87614f93190d5b7fb73f",
+      "source_sha256": "cf815f4d3865202a12f13b21aeba0cdeb2c9b05d560ac798f3a6ae31ef50ecd1",
+      "caption": "clip für kroko | krokoboss #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-05T08:51:38.221780+00:00",
+      "artifact_run_id": "47501115048",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-05T08:51:38.221780+00:00"
     }
   ],
   "technical_failures": [
