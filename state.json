@@ -9372,6 +9372,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-05T08:51:38.221780+00:00"
+    },
+    {
+      "clip_id": "GiantNurturingMuleANELE-VEwhVxvywC0APsDT",
+      "streamer": "montanablack88",
+      "source_url": "https://www.twitch.tv/montanablack88/clip/GiantNurturingMuleANELE-VEwhVxvywC0APsDT",
+      "source_created_at": "2026-12-04T09:22:09+00:00",
+      "category": "gaming",
+      "original_category": "Grand Theft Auto VI",
+      "views": 303,
+      "width": 1080,
+      "height": 1920,
+      "duration": 53.033333,
+      "sha256": "b56fe3e4452f8c42b915ff21df80e1b4272e3918a431d65172e28c49f4e1d334",
+      "source_sha256": "5511b641e3ee642f48806c16fef25c0365455252dbb005f1e8aaef8582666fde",
+      "caption": "Nackte Person auf Straße | montanablack88 #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-05T08:51:38.221780+00:00",
+      "artifact_run_id": "47501115048",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-05T08:51:38.221780+00:00"
     }
   ],
   "technical_failures": [
