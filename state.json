@@ -9325,6 +9325,25 @@
       "artifact_run_id": "46990282182",
       "reason": "source_expired",
       "at": "2026-12-05T08:50:39.882983+00:00"
+    },
+    {
+      "clip_id": "RockyWildCurlewCopyThis-w-97yV9d2XjWQfVo",
+      "streamer": "montanablack88",
+      "source_url": "https://www.twitch.tv/montanablack88/clip/RockyWildCurlewCopyThis-w-97yV9d2XjWQfVo",
+      "source_created_at": "2026-12-04T10:01:36+00:00",
+      "category": "gaming",
+      "original_category": "Grand Theft Auto VI",
+      "title": "Leichen machen Breakdance",
+      "views": 499,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "word_timing_requires_correction",
+        "location": "media.py:48"
+      },
+      "reason": "word_timing_requires_correction",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-05T08:51:38.221780+00:00"
     }
   ],
   "technical_failures": [
