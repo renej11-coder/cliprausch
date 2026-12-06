@@ -35,26 +35,6 @@
       "artifact_run_id": "46629493888"
     },
     {
-      "clip_id": "SparklingAuspiciousEggnogVoteYea-Ip3B-eFsUAkmxX4h",
-      "streamer": "letshugotv",
-      "source_url": "https://www.twitch.tv/letshugotv/clip/SparklingAuspiciousEggnogVoteYea-Ip3B-eFsUAkmxX4h",
-      "source_created_at": "2026-12-03T19:15:44+00:00",
-      "category": "irl",
-      "original_category": "IRL",
-      "views": 1754,
-      "width": 1080,
-      "height": 1920,
-      "duration": 30.1,
-      "sha256": "1247880a76f0b25d7a3c678ae0320916456d184f9e54c4b2b709d4aec9ef0240",
-      "source_sha256": "561a37772599ee1bbac300d2136610445cc04b6d77bd4c39a6f4982dcffd1112",
-      "caption": "awww | letshugotv #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
-      "rendered_at": "2026-12-04T17:46:58.092667+00:00",
-      "artifact_run_id": "47390482896"
-    },
-    {
       "clip_id": "StupidMotionlessEndiveMingLee-pMber0EET9tt2dMu",
       "streamer": "montanablack88",
       "source_url": "https://www.twitch.tv/montanablack88/clip/StupidMotionlessEndiveMingLee-pMber0EET9tt2dMu",
@@ -9525,6 +9505,28 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-06T15:50:21.771820+00:00"
+    },
+    {
+      "clip_id": "SparklingAuspiciousEggnogVoteYea-Ip3B-eFsUAkmxX4h",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/SparklingAuspiciousEggnogVoteYea-Ip3B-eFsUAkmxX4h",
+      "source_created_at": "2026-12-03T19:15:44+00:00",
+      "category": "irl",
+      "original_category": "IRL",
+      "views": 1754,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.1,
+      "sha256": "1247880a76f0b25d7a3c678ae0320916456d184f9e54c4b2b709d4aec9ef0240",
+      "source_sha256": "561a37772599ee1bbac300d2136610445cc04b6d77bd4c39a6f4982dcffd1112",
+      "caption": "awww | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-04T17:46:58.092667+00:00",
+      "artifact_run_id": "47390482896",
+      "reason": "source_expired",
+      "at": "2026-12-06T22:40:07.874810+00:00"
     }
   ],
   "technical_failures": [
