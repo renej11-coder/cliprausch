@@ -9555,6 +9555,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-06T22:40:48.346647+00:00"
+    },
+    {
+      "clip_id": "SpoopyHappyClipsdadDxCat-2i8Tp9uK3Y_SP5k2",
+      "streamer": "marli",
+      "source_url": "https://www.twitch.tv/marli/clip/SpoopyHappyClipsdadDxCat-2i8Tp9uK3Y_SP5k2",
+      "source_created_at": "2026-12-06T22:25:30+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 56,
+      "width": 1080,
+      "height": 1920,
+      "duration": 19.166667,
+      "sha256": "6edf048e19eba7daa955e968843df5a590839784081df0b806a999baf8f3edd2",
+      "source_sha256": "61fffa86985ccd00a5ff3c2ca90ded747e4d2b602237141d083c640ea7ee5504",
+      "caption": "rohat | marli #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-06T22:40:48.346647+00:00",
+      "artifact_run_id": "47711454962",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-06T22:40:48.346647+00:00"
     }
   ],
   "technical_failures": [
