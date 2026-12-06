@@ -9527,6 +9527,34 @@
       "artifact_run_id": "47390482896",
       "reason": "source_expired",
       "at": "2026-12-06T22:40:07.874810+00:00"
+    },
+    {
+      "clip_id": "NaiveEasyFlyDoritosChip-30BQyWEXCisfT9G1",
+      "streamer": "krokoboss",
+      "source_url": "https://www.twitch.tv/krokoboss/clip/NaiveEasyFlyDoritosChip-30BQyWEXCisfT9G1",
+      "source_created_at": "2026-12-06T02:29:27+00:00",
+      "category": "gaming",
+      "original_category": "ELDEN RING",
+      "views": 1577,
+      "width": 1080,
+      "height": 1920,
+      "duration": 48.066667,
+      "sha256": "a4792a5593bbfc0210985efcf0b84bce72f7a06d620f5ef68203d0ac675f77aa",
+      "source_sha256": "11fdc9575deab2c4e5bc12134639ea8f148eaaad416394623c046eaf2c3522b2",
+      "caption": "Analyse | krokoboss #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-06T22:40:48.346647+00:00",
+      "artifact_run_id": "47711454962",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-06T22:40:48.346647+00:00"
     }
   ],
   "technical_failures": [
