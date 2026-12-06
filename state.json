@@ -12593,6 +12593,25 @@
       "reason": "external_dependency_error",
       "subtitle_policy_version": 3,
       "at": "2026-12-02T22:59:52.271717+00:00"
+    },
+    {
+      "clip_id": "ShySillyNoodleSoBayed-ZBvP8MQ9HKwWApmf",
+      "streamer": "montanablack88",
+      "source_url": "https://www.twitch.tv/montanablack88/clip/ShySillyNoodleSoBayed-ZBvP8MQ9HKwWApmf",
+      "source_created_at": "2026-12-06T08:15:53+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "title": "wetten dass feedback 1",
+      "views": 1622,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "external_dependency_error",
+        "location": "media.py:117"
+      },
+      "reason": "external_dependency_error",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-06T15:50:21.771820+00:00"
     }
   ],
   "live_ranking": {
