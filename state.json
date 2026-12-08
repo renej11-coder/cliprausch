@@ -9603,6 +9603,25 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-06T22:40:48.346647+00:00"
+    },
+    {
+      "clip_id": "CheerfulSincereShieldWutFace-yTsX8XFO3KE5Zm2q",
+      "streamer": "krokoboss",
+      "source_url": "https://www.twitch.tv/krokoboss/clip/CheerfulSincereShieldWutFace-yTsX8XFO3KE5Zm2q",
+      "source_created_at": "2026-12-08T00:40:36+00:00",
+      "category": "gaming",
+      "original_category": "League of Legends",
+      "title": "ein letzter tanz | !rival !prep !apex !wechselpilot ᵂᴱᴿᴮᵁᴺᴳ",
+      "views": 1464,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "speech_required",
+        "location": "media.py:17"
+      },
+      "reason": "speech_required",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-08T16:19:11.874226+00:00"
     }
   ],
   "technical_failures": [
