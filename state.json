@@ -9622,6 +9622,25 @@
       "reason": "speech_required",
       "subtitle_policy_version": 3,
       "at": "2026-12-08T16:19:11.874226+00:00"
+    },
+    {
+      "clip_id": "FurtiveFriendlyAirGuitarShadyLulu-ZwgX1LVGHW-34soc",
+      "streamer": "krokoboss",
+      "source_url": "https://www.twitch.tv/krokoboss/clip/FurtiveFriendlyAirGuitarShadyLulu-ZwgX1LVGHW-34soc",
+      "source_created_at": "2026-12-08T01:27:58+00:00",
+      "category": "gaming",
+      "original_category": "ELDEN RING",
+      "title": "ein letzter tanz | !rival !prep !apex !wechselpilot ᵂᴱᴿᴮᵁᴺᴳ",
+      "views": 1108,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "speech_required",
+        "location": "media.py:17"
+      },
+      "reason": "speech_required",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-08T16:19:11.874226+00:00"
     }
   ],
   "technical_failures": [
