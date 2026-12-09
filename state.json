@@ -9663,6 +9663,34 @@
       "artifact_run_id": "47669208110",
       "reason": "source_expired",
       "at": "2026-12-09T14:39:05.514128+00:00"
+    },
+    {
+      "clip_id": "BumblingAmorphousFalconWutFace-xZr4R9dhu0aI64-k",
+      "streamer": "krokoboss",
+      "source_url": "https://www.twitch.tv/krokoboss/clip/BumblingAmorphousFalconWutFace-xZr4R9dhu0aI64-k",
+      "source_created_at": "2026-12-09T09:54:47+00:00",
+      "category": "gaming",
+      "original_category": "ELDEN RING",
+      "views": 539,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.066667,
+      "sha256": "d0a53c097c372bc58420fecbf878a5aff0a4e2103eab0cbe700c4ca70f066bfe",
+      "source_sha256": "40f34eee00198a30c23af9a5841bb30a867d1a397f2d6fe4768a578d7765b87e",
+      "caption": "Holy close Bayle Fight | krokoboss #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-09T14:40:16.498642+00:00",
+      "artifact_run_id": "48326353681",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-09T14:40:16.498642+00:00"
     }
   ],
   "technical_failures": [
