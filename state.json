@@ -9691,6 +9691,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-09T14:40:16.498642+00:00"
+    },
+    {
+      "clip_id": "SmoggyGrotesqueCrowFrankerZ-om9dEdCcxFtDC1r7",
+      "streamer": "trymacs",
+      "source_url": "https://www.twitch.tv/trymacs/clip/SmoggyGrotesqueCrowFrankerZ-om9dEdCcxFtDC1r7",
+      "source_created_at": "2026-12-08T23:05:08+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 689,
+      "width": 1080,
+      "height": 1920,
+      "duration": 17.0,
+      "sha256": "e24d839fc116bbc1702f12468765ad87253ee833bb127e86c347cc858f3f57bf",
+      "source_sha256": "3eaf9e6ba7f8351d1c95c289c50f3b8e2625a123167573da8ed59870b9a38827",
+      "caption": "recap | trymacs #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-09T14:40:16.498642+00:00",
+      "artifact_run_id": "48326353681",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-09T14:40:16.498642+00:00"
     }
   ],
   "technical_failures": [
