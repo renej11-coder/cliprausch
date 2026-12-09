@@ -35,26 +35,6 @@
       "artifact_run_id": "46629493888"
     },
     {
-      "clip_id": "StupidMotionlessEndiveMingLee-pMber0EET9tt2dMu",
-      "streamer": "montanablack88",
-      "source_url": "https://www.twitch.tv/montanablack88/clip/StupidMotionlessEndiveMingLee-pMber0EET9tt2dMu",
-      "source_created_at": "2026-12-06T08:15:55+00:00",
-      "category": "talk",
-      "original_category": "Just Chatting",
-      "views": 1462,
-      "width": 1080,
-      "height": 1920,
-      "duration": 60.066667,
-      "sha256": "0775b7bbb1b28480e08164e9c524b3f8bcfa4aa8e455bf0dcbbdbbff1a05cf07",
-      "source_sha256": "f46114d8db507fdb956d509afb7861077872b533802b2030ec0873e87ed7cb1a",
-      "caption": "Monte über Wetten Dass | montanablack88 #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
-      "rendered_at": "2026-12-06T15:50:21.771820+00:00",
-      "artifact_run_id": "47669208110"
-    },
-    {
       "clip_id": "RoughSquareBearBleedPurple-78AC20tRWKqJeZrB",
       "streamer": "krokoboss",
       "source_url": "https://www.twitch.tv/krokoboss/clip/RoughSquareBearBleedPurple-78AC20tRWKqJeZrB",
@@ -9661,6 +9641,28 @@
       "reason": "speech_required",
       "subtitle_policy_version": 3,
       "at": "2026-12-08T16:19:11.874226+00:00"
+    },
+    {
+      "clip_id": "StupidMotionlessEndiveMingLee-pMber0EET9tt2dMu",
+      "streamer": "montanablack88",
+      "source_url": "https://www.twitch.tv/montanablack88/clip/StupidMotionlessEndiveMingLee-pMber0EET9tt2dMu",
+      "source_created_at": "2026-12-06T08:15:55+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 1462,
+      "width": 1080,
+      "height": 1920,
+      "duration": 60.066667,
+      "sha256": "0775b7bbb1b28480e08164e9c524b3f8bcfa4aa8e455bf0dcbbdbbff1a05cf07",
+      "source_sha256": "f46114d8db507fdb956d509afb7861077872b533802b2030ec0873e87ed7cb1a",
+      "caption": "Monte über Wetten Dass | montanablack88 #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-06T15:50:21.771820+00:00",
+      "artifact_run_id": "47669208110",
+      "reason": "source_expired",
+      "at": "2026-12-09T14:39:05.514128+00:00"
     }
   ],
   "technical_failures": [
