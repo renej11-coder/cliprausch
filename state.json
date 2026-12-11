@@ -35,26 +35,6 @@
       "artifact_run_id": "46629493888"
     },
     {
-      "clip_id": "VibrantFitSnoodGingerPower-6Eow9RyME2xT1pe2",
-      "streamer": "krokoboss",
-      "source_url": "https://www.twitch.tv/krokoboss/clip/VibrantFitSnoodGingerPower-6Eow9RyME2xT1pe2",
-      "source_created_at": "2026-12-08T02:50:06+00:00",
-      "category": "gaming",
-      "original_category": "ELDEN RING",
-      "views": 570,
-      "width": 1080,
-      "height": 1920,
-      "duration": 60.066667,
-      "sha256": "b2b47c0e3ed9680537bb6c788ae0f72ddf08fa4cf0cf53f6855c625d2402fa3c",
-      "source_sha256": "1cd0727bfd4a51b8a3b9a18db6d07054f6d36f38b510fa92885a0efb806dd361",
-      "caption": "Krokoboss wird von Fibii mit einem Raid überrascht | krokoboss #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
-      "rendered_at": "2026-12-08T16:19:11.874226+00:00",
-      "artifact_run_id": "48104115214"
-    },
-    {
       "clip_id": "ExcitedAdventurousWaffleEleGiggle-NrrMZjtrk-p8dQVG",
       "streamer": "xrohat",
       "source_url": "https://www.twitch.tv/xrohat/clip/ExcitedAdventurousWaffleEleGiggle-NrrMZjtrk-p8dQVG",
@@ -9761,6 +9741,28 @@
       "artifact_run_id": "47857226045",
       "reason": "source_expired",
       "at": "2026-12-10T21:02:18.934321+00:00"
+    },
+    {
+      "clip_id": "VibrantFitSnoodGingerPower-6Eow9RyME2xT1pe2",
+      "streamer": "krokoboss",
+      "source_url": "https://www.twitch.tv/krokoboss/clip/VibrantFitSnoodGingerPower-6Eow9RyME2xT1pe2",
+      "source_created_at": "2026-12-08T02:50:06+00:00",
+      "category": "gaming",
+      "original_category": "ELDEN RING",
+      "views": 570,
+      "width": 1080,
+      "height": 1920,
+      "duration": 60.066667,
+      "sha256": "b2b47c0e3ed9680537bb6c788ae0f72ddf08fa4cf0cf53f6855c625d2402fa3c",
+      "source_sha256": "1cd0727bfd4a51b8a3b9a18db6d07054f6d36f38b510fa92885a0efb806dd361",
+      "caption": "Krokoboss wird von Fibii mit einem Raid überrascht | krokoboss #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-08T16:19:11.874226+00:00",
+      "artifact_run_id": "48104115214",
+      "reason": "source_expired",
+      "at": "2026-12-11T10:56:42.608287+00:00"
     }
   ],
   "technical_failures": [
