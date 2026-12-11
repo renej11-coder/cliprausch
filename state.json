@@ -9782,6 +9782,34 @@
       "reason": "word_timing_requires_correction",
       "subtitle_policy_version": 3,
       "at": "2026-12-11T10:57:42.729368+00:00"
+    },
+    {
+      "clip_id": "ComfortableResourcefulOkapiBCouch-WrFJvO38-nGY40pQ",
+      "streamer": "gronkh",
+      "source_url": "https://www.twitch.tv/gronkh/clip/ComfortableResourcefulOkapiBCouch-WrFJvO38-nGY40pQ",
+      "source_created_at": "2026-12-11T02:26:28+00:00",
+      "category": "gaming",
+      "original_category": "The Game Awards",
+      "views": 377,
+      "width": 1080,
+      "height": 1920,
+      "duration": 54.0,
+      "sha256": "4c4c626bafb63c87dfc6b702c53e63b00ca007ea8363f4d3048e1b421464791c",
+      "source_sha256": "b7b14660dec9b221203f0a516b5ecf9c2c92dcd413e8768ebdbfc60d3bb90507",
+      "caption": "W | gronkh #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-11T10:57:42.729368+00:00",
+      "artifact_run_id": "48768338644",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-11T10:57:42.729368+00:00"
     }
   ],
   "technical_failures": [
