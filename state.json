@@ -73,6 +73,26 @@
       "video_url": "",
       "rendered_at": "2026-12-10T21:03:37.733231+00:00",
       "artifact_run_id": "48646651706"
+    },
+    {
+      "clip_id": "SmokyArtisticDugongWOOP-s-4A9mj6MsiXCEUq",
+      "streamer": "krokoboss",
+      "source_url": "https://www.twitch.tv/krokoboss/clip/SmokyArtisticDugongWOOP-s-4A9mj6MsiXCEUq",
+      "source_created_at": "2026-12-10T17:19:58+00:00",
+      "category": "gaming",
+      "original_category": "League of Legends",
+      "views": 239,
+      "width": 1080,
+      "height": 1920,
+      "duration": 28.1,
+      "sha256": "63bcdf11dd53e5a9081491291d50c1621ef6f331073422f1a96bcfe0a435c15f",
+      "source_sha256": "eab477dcbbfbf0bdcc729bc218a7aa59e0fe6714be69ada130d4db18972feda2",
+      "caption": "adc spielen | krokoboss #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-11T10:57:42.729368+00:00",
+      "artifact_run_id": "48768338644"
     }
   ],
   "attempts": [
