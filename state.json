@@ -9763,6 +9763,25 @@
       "artifact_run_id": "48104115214",
       "reason": "source_expired",
       "at": "2026-12-11T10:56:42.608287+00:00"
+    },
+    {
+      "clip_id": "ExuberantInspiringLemurTheThing-btcf_2-p_HO4L8dv",
+      "streamer": "gronkh",
+      "source_url": "https://www.twitch.tv/gronkh/clip/ExuberantInspiringLemurTheThing-btcf_2-p_HO4L8dv",
+      "source_created_at": "2026-12-10T20:50:06+00:00",
+      "category": "gaming",
+      "original_category": "Put Out the Sun",
+      "title": "Berechtigte Frage",
+      "views": 937,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "word_timing_requires_correction",
+        "location": "media.py:48"
+      },
+      "reason": "word_timing_requires_correction",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-11T10:57:42.729368+00:00"
     }
   ],
   "technical_failures": [
