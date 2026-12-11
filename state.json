@@ -48,9 +48,20 @@
       "sha256": "c0bb211cfcd50734a5ffe7772ef5a68f16b3321f5eba15348b3ccf150f364d43",
       "source_sha256": "0ffd5d83125d9c9c4a12ce231d7bcd4cceed5d9fb42a9e8998a33c7ddc916050",
       "caption": "kalorien | xrohat #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "c0bb211cfcd50734a5ffe7772ef5a68f16b3321f5eba15348b3ccf150f364d43",
+        "source_sha256": "0ffd5d83125d9c9c4a12ce231d7bcd4cceed5d9fb42a9e8998a33c7ddc916050",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "ff92bc772d52b1e65121630ebee16727c0fd8e47e34ae4900bccc2d4965f794e"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/ExcitedAdventurousWaffleEleGiggle-NrrMZjtrk-p8dQVG-c0bb211cfcd5.mp4",
       "rendered_at": "2026-12-09T14:40:16.498642+00:00",
       "artifact_run_id": "48326353681"
     },
