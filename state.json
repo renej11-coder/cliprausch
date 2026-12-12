@@ -79,9 +79,20 @@
       "sha256": "63bcdf11dd53e5a9081491291d50c1621ef6f331073422f1a96bcfe0a435c15f",
       "source_sha256": "eab477dcbbfbf0bdcc729bc218a7aa59e0fe6714be69ada130d4db18972feda2",
       "caption": "adc spielen | krokoboss #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "63bcdf11dd53e5a9081491291d50c1621ef6f331073422f1a96bcfe0a435c15f",
+        "source_sha256": "eab477dcbbfbf0bdcc729bc218a7aa59e0fe6714be69ada130d4db18972feda2",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "2bbe884cf4276e508cb15da828cb51e5ee9c6918d15b86a9f1b9f6dc8b8e31f3"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/SmokyArtisticDugongWOOP-s-4A9mj6MsiXCEUq-63bcdf11dd53.mp4",
       "rendered_at": "2026-12-11T10:57:42.729368+00:00",
       "artifact_run_id": "48768338644"
     },
