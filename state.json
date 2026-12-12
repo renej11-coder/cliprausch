@@ -9854,6 +9854,34 @@
       "artifact_run_id": "48326353681",
       "reason": "source_expired",
       "at": "2026-12-12T19:48:41.641951+00:00"
+    },
+    {
+      "clip_id": "BillowingExuberantAyeayeOhMyDog-p9X0vrpons7-rXBG",
+      "streamer": "marli",
+      "source_url": "https://www.twitch.tv/marli/clip/BillowingExuberantAyeayeOhMyDog-p9X0vrpons7-rXBG",
+      "source_created_at": "2026-12-12T19:08:39+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 64,
+      "width": 1080,
+      "height": 1920,
+      "duration": 25.2,
+      "sha256": "c69ffdf6b6f991e92d790b547cbca8364942ab35265cbaecc29aae07d9b64e94",
+      "source_sha256": "cad46b09b3db9428c550cb2eb7943131ef4d2ea57317897196ebc8e8d19b6889",
+      "caption": "redo spritzt ab und tanzt | marli #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-12T19:49:12.391602+00:00",
+      "artifact_run_id": "49018368765",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-12T19:49:12.391602+00:00"
     }
   ],
   "technical_failures": [
