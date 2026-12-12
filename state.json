@@ -84,6 +84,26 @@
       "video_url": "",
       "rendered_at": "2026-12-11T10:57:42.729368+00:00",
       "artifact_run_id": "48768338644"
+    },
+    {
+      "clip_id": "BetterTentativeCookieFailFish-40QA14VbTPKdaWfK",
+      "streamer": "krokoboss",
+      "source_url": "https://www.twitch.tv/krokoboss/clip/BetterTentativeCookieFailFish-40QA14VbTPKdaWfK",
+      "source_created_at": "2026-12-11T20:20:04+00:00",
+      "category": "gaming",
+      "original_category": "Path of Exile 2",
+      "views": 885,
+      "width": 1080,
+      "height": 1920,
+      "duration": 16.566667,
+      "sha256": "ac77fd93360e1a2e6a882ce84e647cdc1488feedbbf0fc7cb8950795846ad984",
+      "source_sha256": "57124fd4518815f978b5b7531587383618b74ed69121c688ca00aec2d1701c2a",
+      "caption": "korko sieht skilltree p | krokoboss #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-12T19:49:12.391602+00:00",
+      "artifact_run_id": "49018368765"
     }
   ],
   "attempts": [
