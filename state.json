@@ -9934,6 +9934,34 @@
       "reason": "speech_required",
       "subtitle_policy_version": 3,
       "at": "2026-12-13T08:25:04.922226+00:00"
+    },
+    {
+      "clip_id": "FurrySparklingHorseradishKappaClaus-tXnThI1MkphcW3MG",
+      "streamer": "rumathra",
+      "source_url": "https://www.twitch.tv/rumathra/clip/FurrySparklingHorseradishKappaClaus-tXnThI1MkphcW3MG",
+      "source_created_at": "2026-12-12T20:42:00+00:00",
+      "category": "gaming",
+      "original_category": "Path of Exile 2",
+      "views": 288,
+      "width": 1080,
+      "height": 1920,
+      "duration": 60.033333,
+      "sha256": "0fad1cd94174b2ce284b38bc8f82235e8632658e55900110d445754429919a98",
+      "source_sha256": "77550c46768d826be43bb410d2ada628d0935ae650a18a170605c70f1e94c7a9",
+      "caption": "[DROPS]🤝 RIESEN POE2 LAN  🤝 DADDLEZEMBER 🤝 DICKE CONTENT🤝 ZOCKUNG 🤝 #Werbung | rumathra #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-13T08:25:04.922226+00:00",
+      "artifact_run_id": "49086839950",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-13T08:25:04.922226+00:00"
     }
   ],
   "technical_failures": [
