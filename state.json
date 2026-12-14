@@ -79,9 +79,20 @@
       "sha256": "12a2e7cc0c91fae224ae4d3cc35d78e0e45ebaf52fb1d65d3fe618650c42e7b5",
       "source_sha256": "79384571587c98680ef04f8333bf7e8d887d41beb86cfc4c0c1f2f8d453503ac",
       "caption": "minecraft sound | papaplatte #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "12a2e7cc0c91fae224ae4d3cc35d78e0e45ebaf52fb1d65d3fe618650c42e7b5",
+        "source_sha256": "79384571587c98680ef04f8333bf7e8d887d41beb86cfc4c0c1f2f8d453503ac",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "ccbea80788652b5c734c000e81d2b5e69fcd9403bfc6560f5f2d17d27d9386d6"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/BillowingBravePartridgeFailFish-eXHG9XEVDpk4SwJ5-12a2e7cc0c91.mp4",
       "rendered_at": "2026-12-13T08:25:04.922226+00:00",
       "artifact_run_id": "49086839950"
     }
