@@ -13135,18 +13135,19 @@
     }
   ],
   "live_ranking": {
-    "at": "2026-12-13T08:25:04.922226+00:00",
+    "at": "2026-12-14T14:31:19.982643+00:00",
     "provider": "twitch_public_directory",
     "viewers": {
-      "handofblood": 2795,
-      "agurin": 2485,
-      "metashi12": 3141,
-      "rumathra": 545,
-      "gronkhtv": 1303,
-      "gtimetv": 1115,
-      "dracon": 2251
+      "trymacs": 850,
+      "zarbex": 1,
+      "wakayashi": 321,
+      "gronkhtv": 1093,
+      "gtimetv": 5309,
+      "renekreher": 1856,
+      "mouzakrobat": 28,
+      "klupatwins": 879
     },
-    "streams_observed": 7,
+    "streams_observed": 8,
     "coverage": "existing_permission_list_only"
   },
   "subtitle_checks": [
