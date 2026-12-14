@@ -10006,6 +10006,34 @@
       "artifact_run_id": "48768338644",
       "reason": "source_expired",
       "at": "2026-12-14T00:07:23.508323+00:00"
+    },
+    {
+      "clip_id": "BlatantProductiveAardvarkPrimeMe-a6O1y1c3JEoK86vS",
+      "streamer": "eliasn97",
+      "source_url": "https://www.twitch.tv/eliasn97/clip/BlatantProductiveAardvarkPrimeMe-a6O1y1c3JEoK86vS",
+      "source_created_at": "2026-12-13T19:59:12+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 3547,
+      "width": 1080,
+      "height": 1920,
+      "duration": 34.9,
+      "sha256": "50a1102ea59610bd4f7889957cb088ddb9f2c36a19355d90751a127389c15193",
+      "source_sha256": "8c07be078d7374148de61413f50ffe98b1760737bf42814a053741cc2c07ebdb",
+      "caption": "esn | eliasn97 #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-14T14:31:19.982643+00:00",
+      "artifact_run_id": "49309553144",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-14T14:31:19.982643+00:00"
     }
   ],
   "technical_failures": [
