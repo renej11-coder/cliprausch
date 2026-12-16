@@ -13205,19 +13205,30 @@
     }
   ],
   "live_ranking": {
-    "at": "2026-12-14T14:31:19.982643+00:00",
+    "at": "2026-12-16T16:21:25.374701+00:00",
     "provider": "twitch_public_directory",
     "viewers": {
-      "trymacs": 850,
-      "zarbex": 1,
-      "wakayashi": 321,
-      "gronkhtv": 1093,
-      "gtimetv": 5309,
-      "renekreher": 1856,
-      "mouzakrobat": 28,
-      "klupatwins": 879
+      "eliasn97": 26117,
+      "papaplatte": 12957,
+      "trymacs": 25865,
+      "zarbex": 9750,
+      "noway4u_sir": 9351,
+      "handofblood": 11670,
+      "bonjwa": 2345,
+      "wakayashi": 1915,
+      "rumathra": 921,
+      "gronkhtv": 971,
+      "renekreher": 1737,
+      "scurrows": 3143,
+      "staiy": 3796,
+      "mouzakrobat": 1770,
+      "amar": 979,
+      "mailand": 1965,
+      "dhalucard": 1446,
+      "klupatwins": 740,
+      "edopeh": 757
     },
-    "streams_observed": 8,
+    "streams_observed": 19,
     "coverage": "existing_permission_list_only"
   },
   "subtitle_checks": [
