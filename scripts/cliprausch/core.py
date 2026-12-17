@@ -80,7 +80,7 @@ def same_clip(a,b):
         a.get('source_created_at') and b.get('source_created_at') and
         abs((timestamp(a['source_created_at'])-timestamp(b['source_created_at'])).total_seconds())<=120)
 
-def run_one(c,store,gateway,now,immediate=False,commissioning_test=False,manual_test_id=None):
+def run_one(c,store,gateway,now,immediate=False,commissioning_test=False,manual_test_id=None,*,reconcile_only=False):
     validate_config(c,live=True)
     if manual_test_id is not None and not re.fullmatch(r"[0-9]{5,20}",manual_test_id):
         raise ValueError("invalid_manual_test_id")
@@ -120,6 +120,7 @@ def run_one(c,store,gateway,now,immediate=False,commissioning_test=False,manual_
             sent_at=post['sentAt'],tiktok_url=post['externalLink'])
         state['queue']=[r for r in state['queue'] if not same_clip(r,attempt)]
         store.save(state,sha);return attempt['status']
+    if reconcile_only:return 'nothing_to_reconcile'
     from .scheduling import due_slot
     test_exception=commissioning_test and len(state['attempts'])==1 and state['attempts'][0]['status'] in ('verified_public','confirmed_sent')
     slot=now.astimezone(BERLIN).date().isoformat()+'/commissioning-second' if test_exception else due_slot(c,state,now)

@@ -24,7 +24,7 @@ def store(c):return State(GitHubAPI(os.environ.pop('GH_TOKEN','')),c)
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('mode',choices=['plan','check','publish','publish-now','publish-test','review','approve','prepare','discover','production-plan','ranking','subtitle-check'])
+    parser.add_argument('mode',choices=['plan','check','publish','reconcile','publish-now','publish-test','review','approve','prepare','discover','production-plan','ranking','subtitle-check'])
     args=parser.parse_args();c=settings();now=dt.datetime.now(dt.timezone.utc)
     try:
         if args.mode=='plan':
@@ -82,6 +82,8 @@ def main():
         # Only contact Buffer for a due slot or pending reconciliation.
         from .core import slot_at
         pending=any(a['status'] not in ('verified_public','confirmed_sent') for a in state['attempts'])
+        if args.mode == 'reconcile' and not pending:
+            print('Cliprausch: nothing_to_reconcile');return 0
         if state.get('cooldown_until') and now<timestamp(state['cooldown_until']):
             print('Cliprausch: cooldown');return 0
         if args.mode not in ('publish-now','publish-test') and not pending and due_slot(c,state,now) is None:
@@ -101,7 +103,8 @@ def main():
                 not re.fullmatch(r'[0-9]{5,20}',os.environ.get('GITHUB_RUN_ID',''))):
                 raise ValueError('manual_test_context_required')
             manual_test_id=os.environ['GITHUB_RUN_ID']
-        try:result=run_one(c,s,gateway(c),now,immediate=args.mode in ('publish-now','publish-test'),manual_test_id=manual_test_id)
+        try:result=run_one(c,s,gateway(c),now,immediate=args.mode in ('publish-now','publish-test'),manual_test_id=manual_test_id,
+                           reconcile_only=args.mode=='reconcile')
         except RateLimited as error:
             current,sha=s.load()
             current['cooldown_until']=(now+dt.timedelta(seconds=error.seconds)).isoformat()

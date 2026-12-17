@@ -63,6 +63,14 @@ class CoreTests(unittest.TestCase):
         with self.assertRaises(TimeoutError): run_one(config(),store,gate,NOW)
         self.assertEqual(run_one(config(),store,gate,NOW+dt.timedelta(minutes=20)), 'unresolved')
         self.assertEqual(gate.calls,1)
+    def test_reconcile_only_does_not_send_during_due_slot(self):
+        store = Store()
+        gate = Gateway(store)
+        self.assertEqual(run_one(config(), store, gate, NOW, reconcile_only=True),
+                         'nothing_to_reconcile')
+        self.assertEqual(gate.calls, 0)
+        self.assertEqual(store.state['attempts'], [])
+
     def test_persisted_reservation_and_repeated_slot(self):
         store=Store(); gate=Gateway(store)
         self.assertEqual(run_one(config(),store,gate,NOW),'pending')

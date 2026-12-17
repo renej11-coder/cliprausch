@@ -21,7 +21,15 @@ on:
   push:
     paths: ['scripts/cliprausch/**', 'tests_cliprausch/**', '.github/workflows/cliprausch.yml', 'requirements-cliprausch.txt']
   schedule:
-    - cron: '19,39,59 * * * *'
+    - cron: '17 12,19,22 * * *'
+      timezone: Europe/Berlin
+    - cron: '47 15 * * *'
+      timezone: Europe/Berlin
+    # Follow-ups reconcile existing posts without creating new posts.
+    - cron: '57 12,19,22 * * *'
+      timezone: Europe/Berlin
+    - cron: '27 16 * * *'
+      timezone: Europe/Berlin
 
 permissions:
   contents: read
@@ -61,7 +69,7 @@ jobs:
 
   run:
     needs: validate
-    if: ${{ (github.event_name == 'workflow_dispatch' && inputs.mode != 'publish' && inputs.mode != 'publish-now' && inputs.mode != 'publish-test') || (github.event_name == 'schedule' && github.ref == 'refs/heads/main' && vars.CLIPRAUSCH_ENABLED == 'true') }}
+    if: ${{ (github.event_name == 'workflow_dispatch' && inputs.mode != 'publish' && inputs.mode != 'publish-now' && inputs.mode != 'publish-test') || (github.event_name == 'schedule' && github.ref == 'refs/heads/main' && vars.CLIPRAUSCH_ENABLED == 'true' && !startsWith(github.event.schedule, '57 ') && !startsWith(github.event.schedule, '27 ')) }}
     concurrency:
       group: cliprausch-production-state
       cancel-in-progress: false
@@ -190,6 +198,7 @@ jobs:
           python-version: '3.12'
       - name: Select automatic media without Buffer access
         id: automatic
+        if: ${{ !startsWith(github.event.schedule, '57 ') && !startsWith(github.event.schedule, '27 ') }}
         env:
           GH_TOKEN: ${{ github.token }}
           ARTIFACT_RUN_ID: ${{ inputs.artifact_run_id }}
@@ -213,5 +222,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           CLIPRAUSCH_BUFFER_API_KEY: ${{ secrets.CLIPRAUSCH_BUFFER_API_KEY }}
           CLIPRAUSCH_ENABLED: ${{ vars.CLIPRAUSCH_ENABLED }}
-          MODE: ${{ inputs.mode == 'publish-test' && 'publish-test' || inputs.mode == 'publish-now' && 'publish-now' || 'publish' }}
+          MODE: ${{ (startsWith(github.event.schedule, '57 ') || startsWith(github.event.schedule, '27 ')) && 'reconcile' || inputs.mode == 'publish-test' && 'publish-test' || inputs.mode == 'publish-now' && 'publish-now' || 'publish' }}
         run: python -m scripts.cliprausch.cli "$MODE"
