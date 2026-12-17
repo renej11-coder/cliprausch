@@ -15,9 +15,11 @@ CONFIG=Path('scripts/cliprausch/config.json')
 
 def settings():return validate_config(json.loads(CONFIG.read_text(encoding='utf-8')))
 
-def gateway(c):
-    key=os.environ.pop('CLIPRAUSCH_BUFFER_API_KEY','')
-    g=Gateway(c,key);g.identity()
+def gateway(c, *, check_identity=False):
+    key = os.environ.pop('CLIPRAUSCH_BUFFER_API_KEY', '')
+    g = Gateway(c, key)
+    if check_identity or not c.get('organization_id'):
+        g.identity()
     return g
 
 def store(c):return State(GitHubAPI(os.environ.pop('GH_TOKEN','')),c)
@@ -54,7 +56,7 @@ def main():
                 with open(os.environ['GITHUB_OUTPUT'],'a') as output:output.write('needed='+str(needed).lower()+'\n')
             print('Cliprausch production: '+('needed' if needed else 'not_needed'));return 0
         if args.mode=='check':
-            g=gateway(c)
+            g=gateway(c, check_identity=True)
             overview=g.overview(now-dt.timedelta(days=1),now+dt.timedelta(days=1))
             print(json.dumps({'account':c['handle'],'channel_id':c['channel_id'],
                 'organization_id':c['organization_id'],'ready':overview['ready'],
@@ -107,8 +109,8 @@ def main():
                            reconcile_only=args.mode=='reconcile')
         except RateLimited as error:
             current,sha=s.load()
-            current['cooldown_until']=(now+dt.timedelta(seconds=error.seconds)).isoformat()
-            s.save(current,sha);print('Cliprausch: rate limit; durable cooldown saved');return 0
+            current['cooldown_until']=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(seconds=error.seconds)).isoformat()
+            s.save(current,sha);print('Cliprausch: '+error.reason+' until '+current['cooldown_until']);return 0
         print('Cliprausch: '+result);return 0
     except Exception as error:
         reason=str(error) if isinstance(error,ValueError) and re.fullmatch('[a-z_]{3,80}',str(error)) else type(error).__name__

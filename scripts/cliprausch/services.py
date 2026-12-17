@@ -11,8 +11,7 @@ from urllib.request import Request, build_opener
 from scripts import upload_transport as legacy
 from .core import timestamp, validate_config
 
-class RateLimited(Exception):
-    def __init__(self,seconds): self.seconds=max(60,min(2592000,int(seconds)))
+from .buffer_quota import RateLimited, require_publish_quota
 
 def public_evidence(c,video_id,body):
     return (body.get('provider_name')=='TikTok' and body.get('type')=='video' and
@@ -67,20 +66,22 @@ class Gateway(legacy.BufferGateway):
         self.config['organization_id']=ch['organizationId']
         return ch
 
-    def graphql(self,query,variables=None):
+    def graphql(self,query,variables=None,*,check_publish_quota=False):
         # Same endpoint, JSON and mutation shape as the working uploader.
         # Separate transport preserves Retry-After and never follows bearer redirects.
         request=Request(legacy.BUFFER_URL,data=json.dumps({'query':query,'variables':variables or {}}).encode(),
             headers={'Authorization':'Bearer '+self._key,'Content-Type':'application/json'},method='POST')
         try:
             with build_opener(legacy.NoRedirect()).open(request,timeout=25) as response:
+                if check_publish_quota:
+                    require_publish_quota(response.headers)
                 raw=response.read(legacy.MAX_BYTES+1)
         except HTTPError as error:
             if error.code==429:
-                try:seconds=int(error.headers.get('Retry-After','3600'))
-                except (ValueError,TypeError):seconds=3600
-                raise RateLimited(seconds) from None
+                raise RateLimited.from_headers(error.headers) from None
             raise legacy.ServiceError('buffer_http_'+str(error.code)) from None
+        except RateLimited:
+            raise
         except Exception:raise legacy.ServiceError('buffer_transport_error') from None
         if len(raw)>legacy.MAX_BYTES:raise ValueError('response_too_large')
         body=json.loads(raw)
@@ -90,7 +91,8 @@ class Gateway(legacy.BufferGateway):
     def overview(self,since,until,for_send=True):
         query=legacy.OVERVIEW.replace(legacy.CHANNEL_ID,self.config['channel_id']).replace(
             legacy.ORGANIZATION_ID,self.config['organization_id'])
-        data=self.graphql(query,{'since':since.isoformat(),'until':until.isoformat()})
+        data=self.graphql(query,{'since':since.isoformat(),'until':until.isoformat()},
+                          check_publish_quota=for_send)
         return validate_overview(self.config,data,for_send)
 
     def create_post(self,video_url,caption,asset_title):

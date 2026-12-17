@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 from zoneinfo import ZoneInfo
+from .buffer_quota import RateLimited
 
 UTC=dt.timezone.utc
 BERLIN=ZoneInfo('Europe/Berlin')
@@ -173,7 +174,12 @@ def run_one(c,store,gateway,now,immediate=False,commissioning_test=False,manual_
     attempt={**row,'status':'reserved','slot':slot,'reserved_at':now.isoformat(),'asset_title':title}
     if manual_test_id is not None:attempt['manual_test_id']=manual_test_id
     state['attempts'].append(attempt);sha=store.save(state,sha)
-    # All errors keep reservation. Never retry create, including 429 or lost responses.
-    result=gateway.create_post(row['video_url'],row['caption'],title)
+    # A rejected HTTP 429 leaves no post. An uncertain send stays reserved.
+    try:
+        result=gateway.create_post(row['video_url'],row['caption'],title)
+    except RateLimited:
+        state['attempts'].remove(attempt)
+        store.save(state,sha)
+        raise
     attempt.update(status='pending',buffer_post_id=result['id'])
     store.save(state,sha);return 'pending'
