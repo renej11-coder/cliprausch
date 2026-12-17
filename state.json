@@ -10069,6 +10069,25 @@
       "artifact_run_id": "49086839950",
       "reason": "source_expired",
       "at": "2026-12-16T05:39:06.681978+00:00"
+    },
+    {
+      "clip_id": "NurturingAntsyFungusBigBrother-RHBNXkvWZnlKP3Ag",
+      "streamer": "trymacs",
+      "source_url": "https://www.twitch.tv/trymacs/clip/NurturingAntsyFungusBigBrother-RHBNXkvWZnlKP3Ag",
+      "source_created_at": "2026-12-16T21:09:49+00:00",
+      "category": "gaming",
+      "original_category": "ARK: Survival Ascended",
+      "title": "Aoste gemeinsames Essen",
+      "views": 537,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "word_timing_requires_correction",
+        "location": "media.py:48"
+      },
+      "reason": "word_timing_requires_correction",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-17T10:31:54.159309+00:00"
     }
   ],
   "technical_failures": [
