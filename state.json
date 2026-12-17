@@ -79,9 +79,20 @@
       "sha256": "ebf58beb2467f3efb22bfc7408c83e49c47951a5372f0eb9650414b1ef8182cc",
       "source_sha256": "6be4c38cd0237525f64bf204e8d438aab50c9e873a719265ee4e3a9338e21740",
       "caption": "Ark Sch3iß Spiel | trymacs #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "ebf58beb2467f3efb22bfc7408c83e49c47951a5372f0eb9650414b1ef8182cc",
+        "source_sha256": "6be4c38cd0237525f64bf204e8d438aab50c9e873a719265ee4e3a9338e21740",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "92ed8ad8927bcbe861dca2f1ef5183bbdc75d5262114eaad2ac44eda4710fe63"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/PlumpObliqueBeaverPeteZaroll-JoFQhmIzi8x0cCKl-ebf58beb2467.mp4",
       "rendered_at": "2026-12-17T10:31:54.159309+00:00",
       "artifact_run_id": "50031959349"
     }
