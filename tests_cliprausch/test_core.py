@@ -137,8 +137,9 @@ class CoreTests(unittest.TestCase):
         store=Store();gate=Gateway(store)
         run_one(config(),store,gate,NOW)
         gate.post=lambda post_id:dict(id=post_id,channelId='a'*24,status='sent',
-            sentAt='2026-10-25T11:21:00Z',externalLink='https://www.tiktok.com/@cliprauschxl/video/7697189362877992225')
-        gate.verify=lambda post:True
+            sentAt='2026-10-25T11:21:00Z',
+            externalLink='https://tiktok.com/@cliprauschxl/video/7697189362877992225?utm_source=buffer')
+        gate.verify=lambda post:post['externalLink']=='https://www.tiktok.com/@cliprauschxl/video/7697189362877992225'
         self.assertEqual(run_one(config(),store,gate,NOW+dt.timedelta(minutes=20)),'verified_public')
         self.assertEqual(store.state['queue'],[])
         self.assertEqual(store.state['attempts'][0]['source_sha256'],'c'*64)

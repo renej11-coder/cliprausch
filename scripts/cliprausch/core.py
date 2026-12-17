@@ -80,6 +80,15 @@ def same_clip(a,b):
         a.get('source_created_at') and b.get('source_created_at') and
         abs((timestamp(a['source_created_at'])-timestamp(b['source_created_at'])).total_seconds())<=120)
 
+def tiktok_link(handle, value):
+    if not isinstance(value, str):
+        return None
+    url = value.split('?', 1)[0].split('#', 1)[0]
+    match = re.fullmatch(r'https://(?:www\.)?tiktok\.com/@' + re.escape(handle) + r'/video/([0-9]{10,30})', url)
+    if match:
+        return f'https://www.tiktok.com/@{handle}/video/{match[1]}'
+    return None
+
 def run_one(c,store,gateway,now,immediate=False,commissioning_test=False,manual_test_id=None,*,reconcile_only=False):
     validate_config(c,live=True)
     if manual_test_id is not None and not re.fullmatch(r"[0-9]{5,20}",manual_test_id):
@@ -107,9 +116,10 @@ def run_one(c,store,gateway,now,immediate=False,commissioning_test=False,manual_
             raise ValueError('post_account_mismatch')
         if post.get('status') in ('sending','scheduled'):return 'pending'
         if post.get('status')!='sent':return 'unresolved'
-        if not re.fullmatch(r'https://(?:www\.)?tiktok\.com/@'+re.escape(c['handle'])+r'/video/[0-9]{10,30}',post.get('externalLink','')):
+        link = tiktok_link(c['handle'], post.get('externalLink'))
+        if not link:
             return 'unverified'
-        public_verified=gateway.verify(post)
+        public_verified=gateway.verify({**post, 'externalLink': link})
         sent=timestamp(post['sentAt'])
         if not timestamp(attempt['reserved_at'])<=sent<=now+dt.timedelta(minutes=5):
             raise ValueError('invalid_sent_time')
@@ -117,7 +127,7 @@ def run_one(c,store,gateway,now,immediate=False,commissioning_test=False,manual_
             raise ValueError('late_publication_requires_review')
         attempt.update(status='verified_public' if public_verified else 'confirmed_sent',
             public_verified=public_verified,verification_method='public_tiktok' if public_verified else 'buffer_sent_channel_and_exact_profile_url',
-            sent_at=post['sentAt'],tiktok_url=post['externalLink'])
+            sent_at=post['sentAt'],tiktok_url=link)
         state['queue']=[r for r in state['queue'] if not same_clip(r,attempt)]
         store.save(state,sha);return attempt['status']
     if reconcile_only:return 'nothing_to_reconcile'
@@ -153,8 +163,9 @@ def run_one(c,store,gateway,now,immediate=False,commissioning_test=False,manual_
            for asset in p.get('assets',[])):raise ValueError('duplicate_remote_asset')
     remote=[timestamp(p['sentAt']) for p in snapshot['posts']]
     # Conservative: manual/foreign posts also consume capacity; double counting is safe.
-    known={a.get('tiktok_url') for a in state['attempts']}
-    foreign=[timestamp(p['sentAt']) for p in snapshot['posts'] if p.get('externalLink') not in known]
+    known = {link for a in state['attempts'] if (link := tiktok_link(c['handle'], a.get('tiktok_url')))}
+    foreign = [timestamp(p['sentAt']) for p in snapshot['posts']
+               if tiktok_link(c['handle'], p.get('externalLink')) not in known]
     if len([t for t in foreign if (now-t).total_seconds()<86400])+len([t for t in moments if (now-t).total_seconds()<86400])>=budget:
         return 'daily_limit'
     if remote and (now-max(remote)).total_seconds()<c['min_spacing_minutes']*60 and not test_exception:return 'spacing'
