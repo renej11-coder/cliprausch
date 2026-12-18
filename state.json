@@ -64,6 +64,26 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/BadTemperedAdminWoofer-XtUmOxSivFZsXWAd-1fb8f4137e3b.mp4",
       "rendered_at": "2026-12-17T16:56:05.930932+00:00",
       "artifact_run_id": "50106880121"
+    },
+    {
+      "clip_id": "HyperFragileHorseradishCoolStoryBro-gFnxLOzubwj6c7dJ",
+      "streamer": "mertabimula",
+      "source_url": "https://www.twitch.tv/mertabimula/clip/HyperFragileHorseradishCoolStoryBro-gFnxLOzubwj6c7dJ",
+      "source_created_at": "2026-12-18T15:52:58+00:00",
+      "category": "gaming",
+      "original_category": "Grand Theft Auto VI",
+      "views": 25,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.1,
+      "sha256": "ed5950d536b39451106a4fdbf4f9cc4539ec9a852d95c9db83d73748f9a4c2c5",
+      "source_sha256": "f3205ef2ffc1f8ef8c57ae3bf293efb0eee82e2c7b5d04e66be1e4fc7000b292",
+      "caption": "WILDSCHWEIN GREIFT MERT AN | mertabimula #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-18T16:48:23.038890+00:00",
+      "artifact_run_id": "50341831585"
     }
   ],
   "attempts": [
