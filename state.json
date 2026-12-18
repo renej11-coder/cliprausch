@@ -10179,6 +10179,34 @@
       "reason": "word_timing_requires_correction",
       "subtitle_policy_version": 3,
       "at": "2026-12-17T16:56:05.930932+00:00"
+    },
+    {
+      "clip_id": "BusyAstuteLapwingHotPokket-IPTV-kUJxm6X0bSa",
+      "streamer": "papaplatte",
+      "source_url": "https://www.twitch.tv/papaplatte/clip/BusyAstuteLapwingHotPokket-IPTV-kUJxm6X0bSa",
+      "source_created_at": "2026-12-17T17:02:12+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 2012,
+      "width": 1080,
+      "height": 1920,
+      "duration": 54.3,
+      "sha256": "a948adaeacb130c07b4bbd99d25338777fc5aa8979947693928edbc9e19ff465",
+      "source_sha256": "d72e48f02bb12635526305a297120845862605e4463e22e84eaecdaf217e4bc8",
+      "caption": "Trymacs Bruch | papaplatte #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-18T16:48:23.038890+00:00",
+      "artifact_run_id": "50341831585",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-18T16:48:23.038890+00:00"
     }
   ],
   "technical_failures": [
