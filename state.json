@@ -10305,6 +10305,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-18T22:01:18.338640+00:00"
+    },
+    {
+      "clip_id": "IncredulousOddSowBIRB-4El0LyiWI2APDgq_",
+      "streamer": "marli",
+      "source_url": "https://www.twitch.tv/marli/clip/IncredulousOddSowBIRB-4El0LyiWI2APDgq_",
+      "source_created_at": "2026-12-18T16:14:33+00:00",
+      "category": "gaming",
+      "original_category": "Fortnite",
+      "views": 605,
+      "width": 1080,
+      "height": 1920,
+      "duration": 22.5,
+      "sha256": "b45daa817a54f2c58f5766f004a5bc9db71fccc067c4f963d621702791ba889d",
+      "source_sha256": "c82b902d4826a07f9419a96cac999b69b3a185f98b3994d9f667b6a119dbb7fa",
+      "caption": "marli eifersüchtig | marli #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-18T22:01:18.338640+00:00",
+      "artifact_run_id": "50397243936",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-18T22:01:18.338640+00:00"
     }
   ],
   "technical_failures": [
