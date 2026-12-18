@@ -79,9 +79,20 @@
       "sha256": "ed5950d536b39451106a4fdbf4f9cc4539ec9a852d95c9db83d73748f9a4c2c5",
       "source_sha256": "f3205ef2ffc1f8ef8c57ae3bf293efb0eee82e2c7b5d04e66be1e4fc7000b292",
       "caption": "WILDSCHWEIN GREIFT MERT AN | mertabimula #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "ed5950d536b39451106a4fdbf4f9cc4539ec9a852d95c9db83d73748f9a4c2c5",
+        "source_sha256": "f3205ef2ffc1f8ef8c57ae3bf293efb0eee82e2c7b5d04e66be1e4fc7000b292",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "7701820b5a3d7e17ba75a13fe80bc6579cf5c286255e91adcdd1895c69ff94c2"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/HyperFragileHorseradishCoolStoryBro-gFnxLOzubwj6c7dJ-ed5950d536b3.mp4",
       "rendered_at": "2026-12-18T16:48:23.038890+00:00",
       "artifact_run_id": "50341831585"
     },
