@@ -48,9 +48,20 @@
       "sha256": "1fb8f4137e3bc995fa545794f5bbd0f152e868738e83476c12d219432861f586",
       "source_sha256": "615bae44d616a4121382a505629e167a6d61dbbe76388e4e7342aedde0313aff",
       "caption": "Valid Crashout | handofblood #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "1fb8f4137e3bc995fa545794f5bbd0f152e868738e83476c12d219432861f586",
+        "source_sha256": "615bae44d616a4121382a505629e167a6d61dbbe76388e4e7342aedde0313aff",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "bcdce2f97ef83b70f5b5c76b792970a25c2d4615cd060d910d482bc4ae3b00b8"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/BadTemperedAdminWoofer-XtUmOxSivFZsXWAd-1fb8f4137e3b.mp4",
       "rendered_at": "2026-12-17T16:56:05.930932+00:00",
       "artifact_run_id": "50106880121"
     }
