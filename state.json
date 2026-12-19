@@ -10405,6 +10405,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-19T15:56:11.993799+00:00"
+    },
+    {
+      "clip_id": "NeighborlyMoralPassionfruitDuDudu-QyX8GNayXnHpFJKS",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/NeighborlyMoralPassionfruitDuDudu-QyX8GNayXnHpFJKS",
+      "source_created_at": "2026-12-19T20:36:08+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 153,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.066667,
+      "sha256": "6987a107a4290c51008aa898419e444d8edb03a2780be8c2dcadb63468faa991",
+      "source_sha256": "741a746325d0bf915dc13b40cd6a3295bf64e3d1e42ccee215de46d821e9ef67",
+      "caption": "JPPerformanceTV | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-19T21:21:57.663442+00:00",
+      "artifact_run_id": "50541167596",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-19T21:21:57.663442+00:00"
     }
   ],
   "technical_failures": [
