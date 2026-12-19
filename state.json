@@ -4,37 +4,6 @@
   "channel_id": "6ade2a5a2f1f5ed648ca90cf",
   "queue": [
     {
-      "clip_id": "PlumpObliqueBeaverPeteZaroll-JoFQhmIzi8x0cCKl",
-      "streamer": "trymacs",
-      "source_url": "https://www.twitch.tv/trymacs/clip/PlumpObliqueBeaverPeteZaroll-JoFQhmIzi8x0cCKl",
-      "source_created_at": "2026-12-16T16:03:39+00:00",
-      "category": "gaming",
-      "original_category": "ARK: Survival Ascended",
-      "views": 544,
-      "width": 1080,
-      "height": 1920,
-      "duration": 29.3,
-      "sha256": "ebf58beb2467f3efb22bfc7408c83e49c47951a5372f0eb9650414b1ef8182cc",
-      "source_sha256": "6be4c38cd0237525f64bf204e8d438aab50c9e873a719265ee4e3a9338e21740",
-      "caption": "Ark Sch3iß Spiel | trymacs #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "ebf58beb2467f3efb22bfc7408c83e49c47951a5372f0eb9650414b1ef8182cc",
-        "source_sha256": "6be4c38cd0237525f64bf204e8d438aab50c9e873a719265ee4e3a9338e21740",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "92ed8ad8927bcbe861dca2f1ef5183bbdc75d5262114eaad2ac44eda4710fe63"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/PlumpObliqueBeaverPeteZaroll-JoFQhmIzi8x0cCKl-ebf58beb2467.mp4",
-      "rendered_at": "2026-12-17T10:31:54.159309+00:00",
-      "artifact_run_id": "50031959349"
-    },
-    {
       "clip_id": "BadTemperedAdminWoofer-XtUmOxSivFZsXWAd",
       "streamer": "handofblood",
       "source_url": "https://www.twitch.tv/handofblood/clip/BadTemperedAdminWoofer-XtUmOxSivFZsXWAd",
@@ -10344,6 +10313,39 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-18T22:01:18.338640+00:00"
+    },
+    {
+      "clip_id": "PlumpObliqueBeaverPeteZaroll-JoFQhmIzi8x0cCKl",
+      "streamer": "trymacs",
+      "source_url": "https://www.twitch.tv/trymacs/clip/PlumpObliqueBeaverPeteZaroll-JoFQhmIzi8x0cCKl",
+      "source_created_at": "2026-12-16T16:03:39+00:00",
+      "category": "gaming",
+      "original_category": "ARK: Survival Ascended",
+      "views": 544,
+      "width": 1080,
+      "height": 1920,
+      "duration": 29.3,
+      "sha256": "ebf58beb2467f3efb22bfc7408c83e49c47951a5372f0eb9650414b1ef8182cc",
+      "source_sha256": "6be4c38cd0237525f64bf204e8d438aab50c9e873a719265ee4e3a9338e21740",
+      "caption": "Ark Sch3iß Spiel | trymacs #twitchde #clips",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "ebf58beb2467f3efb22bfc7408c83e49c47951a5372f0eb9650414b1ef8182cc",
+        "source_sha256": "6be4c38cd0237525f64bf204e8d438aab50c9e873a719265ee4e3a9338e21740",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "92ed8ad8927bcbe861dca2f1ef5183bbdc75d5262114eaad2ac44eda4710fe63"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/PlumpObliqueBeaverPeteZaroll-JoFQhmIzi8x0cCKl-ebf58beb2467.mp4",
+      "rendered_at": "2026-12-17T10:31:54.159309+00:00",
+      "artifact_run_id": "50031959349",
+      "reason": "source_expired",
+      "at": "2026-12-19T15:55:11.262988+00:00"
     }
   ],
   "technical_failures": [
