@@ -95,6 +95,26 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/ExuberantPrettySushiDxAbomb-dejKxJEy-L54rEj3-0466f001f16f.mp4",
       "rendered_at": "2026-12-18T19:20:25.565449+00:00",
       "artifact_run_id": "50370048773"
+    },
+    {
+      "clip_id": "ZealousResourcefulDragonflyPunchTrees-lJU5puN_EDaXkxP3",
+      "streamer": "renekreher",
+      "source_url": "https://www.twitch.tv/renekreher/clip/ZealousResourcefulDragonflyPunchTrees-lJU5puN_EDaXkxP3",
+      "source_created_at": "2026-12-19T18:24:50+00:00",
+      "category": "irl",
+      "original_category": "IRL",
+      "views": 31,
+      "width": 1080,
+      "height": 1920,
+      "duration": 15.8,
+      "sha256": "93ab1b45c8cf41e236ffc6600e95938d57fb34e39778029fcf7d34e967123c4e",
+      "source_sha256": "2346db083a27ba41d477ef7b0d3acdd1f0b967bf12d4786c68903306825b69ea",
+      "caption": "Rene begutachtet seinen Body | renekreher #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-19T18:55:25.071536+00:00",
+      "artifact_run_id": "50526359286"
     }
   ],
   "attempts": [
