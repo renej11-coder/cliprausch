@@ -10433,6 +10433,25 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-19T21:21:57.663442+00:00"
+    },
+    {
+      "clip_id": "GloriousAgreeablePigTwitchRaid-S9L00af_lxRBPX53",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/GloriousAgreeablePigTwitchRaid-S9L00af_lxRBPX53",
+      "source_created_at": "2026-12-19T18:03:41+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "title": "Schradin trifft Qoqsik",
+      "views": 301,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "word_timing_requires_correction",
+        "location": "media.py:48"
+      },
+      "reason": "word_timing_requires_correction",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-19T21:21:57.663442+00:00"
     }
   ],
   "technical_failures": [
