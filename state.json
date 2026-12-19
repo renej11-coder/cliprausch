@@ -10452,6 +10452,34 @@
       "reason": "word_timing_requires_correction",
       "subtitle_policy_version": 3,
       "at": "2026-12-19T21:21:57.663442+00:00"
+    },
+    {
+      "clip_id": "SplendidLaconicTeaTwitchRPG-BUues1AY6XubUtIb",
+      "streamer": "bastighg",
+      "source_url": "https://www.twitch.tv/bastighg/clip/SplendidLaconicTeaTwitchRPG-BUues1AY6XubUtIb",
+      "source_created_at": "2026-12-19T20:14:52+00:00",
+      "category": "gaming",
+      "original_category": "Chess",
+      "views": 72,
+      "width": 1080,
+      "height": 1920,
+      "duration": 21.133333,
+      "sha256": "fa8d6b21dc3136881d2119b0163fbbae771d0350b75aa77b480de82c806b11b3",
+      "source_sha256": "86e3bbcd692ee664076eef98628403ec8d1a85deeff20946d888de314defcf5c",
+      "caption": "kroko geht es nicht gut | bastighg #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-19T21:21:57.663442+00:00",
+      "artifact_run_id": "50541167596",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-19T21:21:57.663442+00:00"
     }
   ],
   "technical_failures": [
