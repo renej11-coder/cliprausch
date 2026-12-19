@@ -13557,6 +13557,25 @@
       "reason": "external_dependency_error",
       "subtitle_policy_version": 3,
       "at": "2026-12-18T22:01:18.338640+00:00"
+    },
+    {
+      "clip_id": "PoisedAverageVelociraptorDAESuppy-PfM1INrJp-A0v8so",
+      "streamer": "eliasn97",
+      "source_url": "https://www.twitch.tv/eliasn97/clip/PoisedAverageVelociraptorDAESuppy-PfM1INrJp-A0v8so",
+      "source_created_at": "2026-12-18T18:52:08+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "title": "Buli Prediction (+Gladbach Win)",
+      "views": 1318,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "external_dependency_error",
+        "location": "media.py:117"
+      },
+      "reason": "external_dependency_error",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-19T15:56:11.993799+00:00"
     }
   ],
   "live_ranking": {
