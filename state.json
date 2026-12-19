@@ -110,9 +110,20 @@
       "sha256": "93ab1b45c8cf41e236ffc6600e95938d57fb34e39778029fcf7d34e967123c4e",
       "source_sha256": "2346db083a27ba41d477ef7b0d3acdd1f0b967bf12d4786c68903306825b69ea",
       "caption": "Rene begutachtet seinen Body | renekreher #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "93ab1b45c8cf41e236ffc6600e95938d57fb34e39778029fcf7d34e967123c4e",
+        "source_sha256": "2346db083a27ba41d477ef7b0d3acdd1f0b967bf12d4786c68903306825b69ea",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "bb8ed1ac263003f6b1d73ace418ad575992384d97326f3c2fca57253de23101f"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/ZealousResourcefulDragonflyPunchTrees-lJU5puN_EDaXkxP3-93ab1b45c8cf.mp4",
       "rendered_at": "2026-12-19T18:55:25.071536+00:00",
       "artifact_run_id": "50526359286"
     }
