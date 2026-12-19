@@ -13595,6 +13595,25 @@
       "reason": "external_dependency_error",
       "subtitle_policy_version": 3,
       "at": "2026-12-19T15:56:11.993799+00:00"
+    },
+    {
+      "clip_id": "SpikyKnottyGarlicBlargNaut-I3Xn4CmUtS2s9Vtb",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/SpikyKnottyGarlicBlargNaut-I3Xn4CmUtS2s9Vtb",
+      "source_created_at": "2026-12-18T20:11:57+00:00",
+      "category": "gaming",
+      "original_category": "Fortnite",
+      "title": "xyzoom statement pt.2",
+      "views": 1173,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "external_dependency_error",
+        "location": "media.py:117"
+      },
+      "reason": "external_dependency_error",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-19T18:55:25.071536+00:00"
     }
   ],
   "live_ranking": {
