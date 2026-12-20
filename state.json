@@ -13848,28 +13848,24 @@
     }
   ],
   "live_ranking": {
-    "at": "2026-12-20T18:56:16.818924+00:00",
+    "at": "2026-12-20T21:39:18.036665+00:00",
     "provider": "twitch_public_directory",
     "viewers": {
-      "montanablack88": 206260,
-      "noway4u_sir": 7117,
-      "gronkh": 16452,
-      "castcrafter": 1388,
-      "tolkin": 2376,
-      "bonjwa": 1118,
-      "kubafps": 3421,
-      "wakayashi": 1444,
-      "gronkhtv": 593,
-      "gtimetv": 3102,
-      "mertabimula": 2324,
-      "mouzakrobat": 4419,
-      "amar": 2131,
-      "mailand": 7253,
-      "dhalucard": 1558,
-      "klupatwins": 687,
-      "edopeh": 1571
+      "bastighg": 1882,
+      "montanablack88": 258912,
+      "noway4u_sir": 10913,
+      "gronkh": 17396,
+      "bonjwa": 7036,
+      "kubafps": 3573,
+      "wakayashi": 1330,
+      "gronkhtv": 465,
+      "mertabimula": 1944,
+      "mouzakrobat": 2717,
+      "mailand": 4678,
+      "klupatwins": 753,
+      "edopeh": 1600
     },
-    "streams_observed": 17,
+    "streams_observed": 13,
     "coverage": "existing_permission_list_only"
   },
   "subtitle_checks": [
