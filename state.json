@@ -10482,6 +10482,34 @@
       "artifact_run_id": "50106880121",
       "reason": "source_expired",
       "at": "2026-12-20T16:10:25.225615+00:00"
+    },
+    {
+      "clip_id": "StupidSwissDogeDxCat-FZNIsDUsTD3_FzDn",
+      "streamer": "montanablack88",
+      "source_url": "https://www.twitch.tv/montanablack88/clip/StupidSwissDogeDxCat-FZNIsDUsTD3_FzDn",
+      "source_created_at": "2026-12-20T12:48:05+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 825,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.1,
+      "sha256": "49deed42617995298bc8d89c38d82c4a4afba93740eba9eba80c8ae3102d531f",
+      "source_sha256": "25559d64ea01e0e4bee595f1d9cd0c42bfa0f3434c60953275d261549e3759de",
+      "caption": "TimGiOh lacht nicht mehr | montanablack88 #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-20T16:11:33.639679+00:00",
+      "artifact_run_id": "50648395849",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-20T16:11:33.639679+00:00"
     }
   ],
   "technical_failures": [
