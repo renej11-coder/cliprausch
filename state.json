@@ -13974,6 +13974,25 @@
       "reason": "external_dependency_error",
       "subtitle_policy_version": 3,
       "at": "2026-12-20T21:39:18.036665+00:00"
+    },
+    {
+      "clip_id": "BitterHeadstrongCaterpillarChocolateRain-mRFuT9M3FZuL_efc",
+      "streamer": "papaplatte",
+      "source_url": "https://www.twitch.tv/papaplatte/clip/BitterHeadstrongCaterpillarChocolateRain-mRFuT9M3FZuL_efc",
+      "source_created_at": "2026-12-21T16:59:57+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "title": "wichtelgeschenk hugo",
+      "views": 162,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "external_dependency_error",
+        "location": "media.py:117"
+      },
+      "reason": "external_dependency_error",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-21T20:16:52.691152+00:00"
     }
   ],
   "live_ranking": {
