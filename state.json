@@ -10592,6 +10592,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-21T20:16:52.691152+00:00"
+    },
+    {
+      "clip_id": "HonestEvilSnakeBrokeBack-jHbrUhRj1-_zlmw5",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/HonestEvilSnakeBrokeBack-jHbrUhRj1-_zlmw5",
+      "source_created_at": "2026-12-21T19:12:55+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 105,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.1,
+      "sha256": "a34d56035cb8bddad8d3f0296691688ad5c28724519bb6e8c28e5b8e8e6cb2b6",
+      "source_sha256": "51d712850361605b2fdc390aefe25b0cdcf3ebea7c9b8902570721e1025d3051",
+      "caption": "das ist peinlich | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-21T20:16:52.691152+00:00",
+      "artifact_run_id": "50889472011",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-21T20:16:52.691152+00:00"
     }
   ],
   "technical_failures": [
