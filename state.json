@@ -48,9 +48,20 @@
       "sha256": "6d2e8edf33c140de97a7a2f348a19be5d12b95610cd3e86352c1b830fcfc01c9",
       "source_sha256": "fbdadc3c2275eac322d5732810ea1b0a2db1b23d853098de512820cce9f51c5c",
       "caption": "Progamm für den 21.12.2026🌴🏝️🌴 | renekreher #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "6d2e8edf33c140de97a7a2f348a19be5d12b95610cd3e86352c1b830fcfc01c9",
+        "source_sha256": "fbdadc3c2275eac322d5732810ea1b0a2db1b23d853098de512820cce9f51c5c",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "69a921bee724cd80d5e37bff51c8bafaf3dee2e78629b67827810a96390e8ea2"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/AmorphousProtectiveRadicchioKappaWealth-4XI2NhX1n0kk885x-6d2e8edf33c1.mp4",
       "rendered_at": "2026-12-20T21:39:18.036665+00:00",
       "artifact_run_id": "50683349836"
     }
