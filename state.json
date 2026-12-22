@@ -10701,6 +10701,25 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-22T20:37:08.535645+00:00"
+    },
+    {
+      "clip_id": "TenaciousEagerGarbageHotPokket-Kli55lnNK1rW9JLN",
+      "streamer": "elquaria",
+      "source_url": "https://www.twitch.tv/elquaria/clip/TenaciousEagerGarbageHotPokket-Kli55lnNK1rW9JLN",
+      "source_created_at": "2026-12-22T19:58:55+00:00",
+      "category": "gaming",
+      "original_category": "Fortnite",
+      "title": "Rapz killt Sam",
+      "views": 136,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "word_timing_requires_correction",
+        "location": "media.py:48"
+      },
+      "reason": "word_timing_requires_correction",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-22T20:37:08.535645+00:00"
     }
   ],
   "technical_failures": [
