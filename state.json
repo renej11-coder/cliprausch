@@ -79,9 +79,20 @@
       "sha256": "4ce957c192481e6dbf0a0bb33240eec8f4aecf487f235935339e0cddf9e1495d",
       "source_sha256": "f4815fe88e1855277eae47fb6f0e86534c07cad9e36cfd74951045fc90cbf12a",
       "caption": "Scary Movie ☠️💀☠️ | renekreher #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "4ce957c192481e6dbf0a0bb33240eec8f4aecf487f235935339e0cddf9e1495d",
+        "source_sha256": "f4815fe88e1855277eae47fb6f0e86534c07cad9e36cfd74951045fc90cbf12a",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "9d3b38e6a9bf23bef5955ff132bce3892a2fc2325da77947f8ebbece4e086b8a"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/SteamyFrailSlothImGlitch-bjN4lxq3qQPVL0c8-4ce957c19248.mp4",
       "rendered_at": "2026-12-22T17:59:40.624855+00:00",
       "artifact_run_id": "51129789146"
     }
