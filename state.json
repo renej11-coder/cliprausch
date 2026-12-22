@@ -14046,6 +14046,25 @@
       "reason": "external_dependency_error",
       "subtitle_policy_version": 3,
       "at": "2026-12-21T20:16:52.691152+00:00"
+    },
+    {
+      "clip_id": "FairDullBatDAESuppy-ogzHYJa5jw820PZ_",
+      "streamer": "eliasn97",
+      "source_url": "https://www.twitch.tv/eliasn97/clip/FairDullBatDAESuppy-ogzHYJa5jw820PZ_",
+      "source_created_at": "2026-12-22T19:48:07+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "title": "DAS BÖSE",
+      "views": 151,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "external_dependency_error",
+        "location": "media.py:117"
+      },
+      "reason": "external_dependency_error",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-22T20:37:08.535645+00:00"
     }
   ],
   "live_ranking": {
