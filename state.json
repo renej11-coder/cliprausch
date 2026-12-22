@@ -10673,6 +10673,34 @@
       "artifact_run_id": "50526359286",
       "reason": "source_expired",
       "at": "2026-12-22T17:58:53.562142+00:00"
+    },
+    {
+      "clip_id": "AstuteSoftBibimbapHassanChop-QhDNO_4L9WIEBKi9",
+      "streamer": "agurin",
+      "source_url": "https://www.twitch.tv/agurin/clip/AstuteSoftBibimbapHassanChop-QhDNO_4L9WIEBKi9",
+      "source_created_at": "2026-12-22T19:06:35+00:00",
+      "category": "gaming",
+      "original_category": "League of Legends",
+      "views": 240,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.066667,
+      "sha256": "b0d17c5cd4f63824e85184cef0a661dedfdf34b2549026ec5a2a57deb265c097",
+      "source_sha256": "16825d28a5c53a653e6a23b1daef0afcacd57682b401ce8536002b9fc1b3c62e",
+      "caption": "whoopsy | agurin #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-22T20:37:08.535645+00:00",
+      "artifact_run_id": "51163481434",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-22T20:37:08.535645+00:00"
     }
   ],
   "technical_failures": [
