@@ -14175,6 +14175,25 @@
       "reason": "external_dependency_error",
       "subtitle_policy_version": 3,
       "at": "2026-12-23T17:56:22.079726+00:00"
+    },
+    {
+      "clip_id": "EmpathicHealthyCockroachPanicBasket-ZzpfmCJGYpmRfiJ3",
+      "streamer": "montanablack88",
+      "source_url": "https://www.twitch.tv/montanablack88/clip/EmpathicHealthyCockroachPanicBasket-ZzpfmCJGYpmRfiJ3",
+      "source_created_at": "2026-12-23T18:55:30+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "title": "23 - Reloadiak Geschenk",
+      "views": 1815,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "external_dependency_error",
+        "location": "media.py:117"
+      },
+      "reason": "external_dependency_error",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-23T20:16:43.144539+00:00"
     }
   ],
   "live_ranking": {
