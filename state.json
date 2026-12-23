@@ -64,6 +64,26 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/SteamyFrailSlothImGlitch-bjN4lxq3qQPVL0c8-4ce957c19248.mp4",
       "rendered_at": "2026-12-22T17:59:40.624855+00:00",
       "artifact_run_id": "51129789146"
+    },
+    {
+      "clip_id": "CuteInterestingStarlingMau5-VtO_u_ex1x8lD2f5",
+      "streamer": "montanablack88",
+      "source_url": "https://www.twitch.tv/montanablack88/clip/CuteInterestingStarlingMau5-VtO_u_ex1x8lD2f5",
+      "source_created_at": "2026-12-23T17:17:15+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 145,
+      "width": 1080,
+      "height": 1920,
+      "duration": 38.766667,
+      "sha256": "c43a94d53a417cf645acbff77ec9bd814e18c1db817fd0e31fb4bcb1fe7c2779",
+      "source_sha256": "df38828fa47e325b1e707307b8de8a74b5817bd6ea97370fba8e787f78adf3d0",
+      "caption": "Monte über den Qoqsik Stream | montanablack88 #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-23T17:56:22.079726+00:00",
+      "artifact_run_id": "51400093436"
     }
   ],
   "attempts": [
