@@ -10792,6 +10792,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-23T20:16:43.144539+00:00"
+    },
+    {
+      "clip_id": "NurturingOilyHareBabyRage-Bj7Zb1SMtkcjgSQm",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/NurturingOilyHareBabyRage-Bj7Zb1SMtkcjgSQm",
+      "source_created_at": "2026-12-23T21:45:49+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 443,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.1,
+      "sha256": "a380d4e5d0a63633fb2a2aecbeeb4c29bc7c872c52a1f70b6a1e08ac1f0d8026",
+      "source_sha256": "6aeb441e3a7a6a3167b82779ff167e440e5702822e75d40937781f45bea37685",
+      "caption": "hugos neue Freundin | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-23T22:59:23.592024+00:00",
+      "artifact_run_id": "51458556909",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-23T22:59:23.592024+00:00"
     }
   ],
   "technical_failures": [
