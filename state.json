@@ -4,37 +4,6 @@
   "channel_id": "6ade2a5a2f1f5ed648ca90cf",
   "queue": [
     {
-      "clip_id": "BlindingFragileDumplingsKAPOW-Dp4kNoIJrXBp6h5Y",
-      "streamer": "trymacs",
-      "source_url": "https://www.twitch.tv/trymacs/clip/BlindingFragileDumplingsKAPOW-Dp4kNoIJrXBp6h5Y",
-      "source_created_at": "2026-12-21T20:23:01+00:00",
-      "category": "talk",
-      "original_category": "Just Chatting",
-      "views": 15644,
-      "width": 1080,
-      "height": 1920,
-      "duration": 30.1,
-      "sha256": "e11812fc0febea71353211d773707e53f63e805b2a02375a3ff55abfde2f4206",
-      "source_sha256": "91f489e0b699ff909e4d833d0da311c67310d3cde2ba3e8978a805eada7f493a",
-      "caption": "RGB Mew | trymacs #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "e11812fc0febea71353211d773707e53f63e805b2a02375a3ff55abfde2f4206",
-        "source_sha256": "91f489e0b699ff909e4d833d0da311c67310d3cde2ba3e8978a805eada7f493a",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "a9e67c17f3db597fdbd56e0512af51c6ac9846e3cfffeb59c2e236f6dc81b5ee"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/BlindingFragileDumplingsKAPOW-Dp4kNoIJrXBp6h5Y-e11812fc0feb.mp4",
-      "rendered_at": "2026-12-21T22:17:47.501775+00:00",
-      "artifact_run_id": "50912379386"
-    },
-    {
       "clip_id": "SteamyFrailSlothImGlitch-bjN4lxq3qQPVL0c8",
       "streamer": "renekreher",
       "source_url": "https://www.twitch.tv/renekreher/clip/SteamyFrailSlothImGlitch-bjN4lxq3qQPVL0c8",
@@ -10879,6 +10848,39 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-23T22:59:23.592024+00:00"
+    },
+    {
+      "clip_id": "BlindingFragileDumplingsKAPOW-Dp4kNoIJrXBp6h5Y",
+      "streamer": "trymacs",
+      "source_url": "https://www.twitch.tv/trymacs/clip/BlindingFragileDumplingsKAPOW-Dp4kNoIJrXBp6h5Y",
+      "source_created_at": "2026-12-21T20:23:01+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 15644,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.1,
+      "sha256": "e11812fc0febea71353211d773707e53f63e805b2a02375a3ff55abfde2f4206",
+      "source_sha256": "91f489e0b699ff909e4d833d0da311c67310d3cde2ba3e8978a805eada7f493a",
+      "caption": "RGB Mew | trymacs #twitchde #clips",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "e11812fc0febea71353211d773707e53f63e805b2a02375a3ff55abfde2f4206",
+        "source_sha256": "91f489e0b699ff909e4d833d0da311c67310d3cde2ba3e8978a805eada7f493a",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "a9e67c17f3db597fdbd56e0512af51c6ac9846e3cfffeb59c2e236f6dc81b5ee"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/BlindingFragileDumplingsKAPOW-Dp4kNoIJrXBp6h5Y-e11812fc0feb.mp4",
+      "rendered_at": "2026-12-21T22:17:47.501775+00:00",
+      "artifact_run_id": "50912379386",
+      "reason": "source_expired",
+      "at": "2026-12-24T20:19:21.825252+00:00"
     }
   ],
   "technical_failures": [
