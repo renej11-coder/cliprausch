@@ -95,6 +95,26 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/LongSpinelessLark4Head-gDX6kjMtXVsL8cul-57bdf3651ee8.mp4",
       "rendered_at": "2026-12-24T17:47:06.684646+00:00",
       "artifact_run_id": "51637295892"
+    },
+    {
+      "clip_id": "BrightIntelligentClamPupper--0Gx3aQI2Acts37E",
+      "streamer": "renekreher",
+      "source_url": "https://www.twitch.tv/renekreher/clip/BrightIntelligentClamPupper--0Gx3aQI2Acts37E",
+      "source_created_at": "2026-12-24T20:52:58+00:00",
+      "category": "irl",
+      "original_category": "IRL",
+      "views": 330,
+      "width": 1080,
+      "height": 1920,
+      "duration": 19.0,
+      "sha256": "54a360d99798bf4e600b2916bd6fb46b0a359e8c44edf504ba15ab17393f69a3",
+      "source_sha256": "00871c23ec3a4d5d155f21def9b5001a757ade4b70bc8e62629633e3fd496769",
+      "caption": "Geh hemm | renekreher #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-24T22:58:26.376681+00:00",
+      "artifact_run_id": "51682231466"
     }
   ],
   "attempts": [
