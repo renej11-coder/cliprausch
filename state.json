@@ -95,6 +95,26 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/CuteInterestingStarlingMau5-VtO_u_ex1x8lD2f5-c43a94d53a41.mp4",
       "rendered_at": "2026-12-23T17:56:22.079726+00:00",
       "artifact_run_id": "51400093436"
+    },
+    {
+      "clip_id": "LongSpinelessLark4Head-gDX6kjMtXVsL8cul",
+      "streamer": "honeypuu",
+      "source_url": "https://www.twitch.tv/honeypuu/clip/LongSpinelessLark4Head-gDX6kjMtXVsL8cul",
+      "source_created_at": "2026-12-24T13:47:05+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 550,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.066667,
+      "sha256": "57bdf3651ee879bd188545dd39c50f7affa4b26aeac7e87e1cc9bcc8cceffddd",
+      "source_sha256": "4470230a6945e5bfb315e264700545159bccb7253936dbab56df333d097fa3bd",
+      "caption": "hoonypuu | honeypuu #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-24T17:47:06.684646+00:00",
+      "artifact_run_id": "51637295892"
     }
   ],
   "attempts": [
