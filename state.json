@@ -110,9 +110,20 @@
       "sha256": "57bdf3651ee879bd188545dd39c50f7affa4b26aeac7e87e1cc9bcc8cceffddd",
       "source_sha256": "4470230a6945e5bfb315e264700545159bccb7253936dbab56df333d097fa3bd",
       "caption": "hoonypuu | honeypuu #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "57bdf3651ee879bd188545dd39c50f7affa4b26aeac7e87e1cc9bcc8cceffddd",
+        "source_sha256": "4470230a6945e5bfb315e264700545159bccb7253936dbab56df333d097fa3bd",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "f0af75a7c2903d0e220b1bd8f7c1ff506b7f79a1edc1c4c178ae8cfdf817e860"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/LongSpinelessLark4Head-gDX6kjMtXVsL8cul-57bdf3651ee8.mp4",
       "rendered_at": "2026-12-24T17:47:06.684646+00:00",
       "artifact_run_id": "51637295892"
     }
