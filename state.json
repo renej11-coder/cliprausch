@@ -10881,6 +10881,34 @@
       "artifact_run_id": "50912379386",
       "reason": "source_expired",
       "at": "2026-12-24T20:19:21.825252+00:00"
+    },
+    {
+      "clip_id": "MiniatureSarcasticLatteRalpherZ-hql__6VF4lduVbFJ",
+      "streamer": "honeypuu",
+      "source_url": "https://www.twitch.tv/honeypuu/clip/MiniatureSarcasticLatteRalpherZ-hql__6VF4lduVbFJ",
+      "source_created_at": "2026-12-24T14:28:52+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 501,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.066667,
+      "sha256": "b57bdfab8b1a14a61f3d1579a450e7968e8efe1c9cde1825e64f34444029c49d",
+      "source_sha256": "dcb44ef832f82927a8951da322b3a8a775f03bcb573034699508c245579d7d11",
+      "caption": "? | honeypuu #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-24T20:20:12.864112+00:00",
+      "artifact_run_id": "51660295901",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-24T20:20:12.864112+00:00"
     }
   ],
   "technical_failures": [
