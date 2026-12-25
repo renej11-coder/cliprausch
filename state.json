@@ -11028,6 +11028,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-25T20:16:23.322839+00:00"
+    },
+    {
+      "clip_id": "IronicRefinedGrasshopperOSfrog-0aU_DDY7csW0_QhO",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/IronicRefinedGrasshopperOSfrog-0aU_DDY7csW0_QhO",
+      "source_created_at": "2026-12-25T17:28:40+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 269,
+      "width": 1080,
+      "height": 1920,
+      "duration": 56.3,
+      "sha256": "57a02c2a39dfa2b4faac5a21a1bbd6d47ff85dde9bc26633436ea146f8cf0e4a",
+      "source_sha256": "406c4784cd070e50e566d6330d93237f5d06e89abdc3697d8bf2aba2f993a0e2",
+      "caption": "Weihnachtsgeschenk von Qoqsik! | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-25T20:16:23.322839+00:00",
+      "artifact_run_id": "51842028973",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-25T20:16:23.322839+00:00"
     }
   ],
   "technical_failures": [
