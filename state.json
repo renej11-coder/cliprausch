@@ -79,9 +79,20 @@
       "sha256": "54a360d99798bf4e600b2916bd6fb46b0a359e8c44edf504ba15ab17393f69a3",
       "source_sha256": "00871c23ec3a4d5d155f21def9b5001a757ade4b70bc8e62629633e3fd496769",
       "caption": "Geh hemm | renekreher #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "54a360d99798bf4e600b2916bd6fb46b0a359e8c44edf504ba15ab17393f69a3",
+        "source_sha256": "00871c23ec3a4d5d155f21def9b5001a757ade4b70bc8e62629633e3fd496769",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "a2ce00abe2f25d7a2cf5277e7d2e267079f67428e9b2e8dc1cc926c51464a61e"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/BrightIntelligentClamPupper--0Gx3aQI2Acts37E-54a360d99798.mp4",
       "rendered_at": "2026-12-24T22:58:26.376681+00:00",
       "artifact_run_id": "51682231466"
     },
