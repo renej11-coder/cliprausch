@@ -110,9 +110,20 @@
       "sha256": "0b862885ddf3dce25afb79e086ac368a44004b7c625b615b029b078ddab2746c",
       "source_sha256": "5035c5ae5fb3bba051ebbb8f55bfad198114854d88dc730a17234a6e0ac7e989",
       "caption": "Outfit of the day | honeypuu #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "0b862885ddf3dce25afb79e086ac368a44004b7c625b615b029b078ddab2746c",
+        "source_sha256": "5035c5ae5fb3bba051ebbb8f55bfad198114854d88dc730a17234a6e0ac7e989",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "75d5b6670b8e5795c4ec7a7795face47077ba603bce4c57bb5384e0aebc2f101"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/PluckyAffluentBottleWOOP-Mjv-tJjmG18i2FA1-0b862885ddf3.mp4",
       "rendered_at": "2026-12-25T17:48:59.607767+00:00",
       "artifact_run_id": "51824354290"
     }
