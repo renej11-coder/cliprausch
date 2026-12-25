@@ -14440,23 +14440,25 @@
     }
   ],
   "live_ranking": {
-    "at": "2026-12-24T22:58:26.376681+00:00",
+    "at": "2026-12-25T17:48:59.607767+00:00",
     "provider": "twitch_public_directory",
     "viewers": {
-      "krokoboss": 13788,
-      "xrohat": 10319,
-      "agurin": 1595,
-      "kubafps": 4684,
-      "wakayashi": 1031,
-      "coachlim": 7339,
-      "repaz": 1661,
-      "gronkhtv": 1350,
-      "mertabimula": 2852,
-      "renekreher": 1874,
-      "honeypuu": 4091,
-      "elquaria": 2449
+      "krokoboss": 9479,
+      "xrohat": 9972,
+      "letshugotv": 8905,
+      "tolkin": 2482,
+      "agurin": 1695,
+      "kubafps": 4473,
+      "wakayashi": 1051,
+      "sidneyeweka": 882,
+      "repaz": 1745,
+      "gronkhtv": 1457,
+      "marli": 2443,
+      "klupatwins": 1089,
+      "honeypuu": 3098,
+      "elquaria": 1629
     },
-    "streams_observed": 12,
+    "streams_observed": 14,
     "coverage": "existing_permission_list_only"
   },
   "subtitle_checks": [
