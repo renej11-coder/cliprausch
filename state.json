@@ -11000,6 +11000,34 @@
       "artifact_run_id": "51129789146",
       "reason": "source_expired",
       "at": "2026-12-25T17:48:22.832833+00:00"
+    },
+    {
+      "clip_id": "SmallAssiduousCucumberPMSTwin-_1JANs3Y8WELZ-KV",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/SmallAssiduousCucumberPMSTwin-_1JANs3Y8WELZ-KV",
+      "source_created_at": "2026-12-25T19:16:15+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 103,
+      "width": 1080,
+      "height": 1920,
+      "duration": 27.6,
+      "sha256": "f79652fba26fad0a0b2c789f9b2f55ed62f9c77b664a5314ab8ea10f4b2e75ba",
+      "source_sha256": "128424b823d324a57db35e69d046ec776d67e4080b512dafa89d5c3edddfad12",
+      "caption": "Noob vs Pro | letshugotv #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-25T20:16:23.322839+00:00",
+      "artifact_run_id": "51842028973",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-25T20:16:23.322839+00:00"
     }
   ],
   "technical_failures": [
