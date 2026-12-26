@@ -11281,6 +11281,34 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-26T21:52:54.443382+00:00"
+    },
+    {
+      "clip_id": "TastySilkyLorisRlyTho-hEl3ipugXhOYEZyv",
+      "streamer": "noway4u_sir",
+      "source_url": "https://www.twitch.tv/noway4u_sir/clip/TastySilkyLorisRlyTho-hEl3ipugXhOYEZyv",
+      "source_created_at": "2026-12-25T23:18:51+00:00",
+      "category": "gaming",
+      "original_category": "League of Legends",
+      "views": 345,
+      "width": 1080,
+      "height": 1920,
+      "duration": 38.633333,
+      "sha256": "ec513ee51c9574057a4dc7a2a57ce12ecf7ff10dfafb30e75448de635c5240df",
+      "source_sha256": "24f6a8725876eb66954a25daf393e8df306ae1a86ece98da2e503aba27259732",
+      "caption": "Gewinner Tür 24 | noway4u_sir #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-26T21:52:54.443382+00:00",
+      "artifact_run_id": "52013906805",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-26T21:52:54.443382+00:00"
     }
   ],
   "technical_failures": [
