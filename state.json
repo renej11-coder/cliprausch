@@ -110,9 +110,20 @@
       "sha256": "19475bf0e0f98e86e635810f688f395f8d9086752c5e9ba776509e0d4950a0c8",
       "source_sha256": "0ed297b6670cf78a7f43414e79fe944f145f106453c8c5d1aa03508c88c6bc2d",
       "caption": "Napoleon | eliasn97 #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "19475bf0e0f98e86e635810f688f395f8d9086752c5e9ba776509e0d4950a0c8",
+        "source_sha256": "0ed297b6670cf78a7f43414e79fe944f145f106453c8c5d1aa03508c88c6bc2d",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "b13b51361f339a6b71d30688fc017f3e0d6b1a1cab420085e2d8f47962ad2d49"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/InterestingColdbloodedKittenDxCat-4V_jwDSH82Qcx53M-19475bf0e0f9.mp4",
       "rendered_at": "2026-12-26T16:53:17.286335+00:00",
       "artifact_run_id": "51978260799"
     }
