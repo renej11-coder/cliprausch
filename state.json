@@ -14665,18 +14665,25 @@
     }
   ],
   "live_ranking": {
-    "at": "2026-12-26T16:53:17.286335+00:00",
+    "at": "2026-12-26T19:08:37.868582+00:00",
     "provider": "twitch_public_directory",
     "viewers": {
-      "tolkin": 3161,
-      "bonjwa": 3768,
-      "wakayashi": 574,
-      "gronkhtv": 1112,
-      "renekreher": 2116,
-      "dhalucard": 2177,
-      "klupatwins": 926
+      "noway4u_sir": 1579,
+      "letshugotv": 9083,
+      "tolkin": 3140,
+      "agurin": 2170,
+      "bonjwa": 4318,
+      "kubafps": 6758,
+      "wakayashi": 1186,
+      "gronkhtv": 1071,
+      "orangemorange": 4910,
+      "renekreher": 1933,
+      "scurrows": 3295,
+      "klupatwins": 719,
+      "honeypuu": 3232,
+      "edopeh": 2436
     },
-    "streams_observed": 7,
+    "streams_observed": 14,
     "coverage": "existing_permission_list_only"
   },
   "subtitle_checks": [
