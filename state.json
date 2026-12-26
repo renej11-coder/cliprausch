@@ -141,9 +141,20 @@
       "sha256": "abab5ffbaa8fae0a5ae9a86b66801fc78338d3d81c61498a0d33b94d51652e73",
       "source_sha256": "af92866b831ac07c0075b2fc6734ad93d051cf00a870273dc830d957abf56e80",
       "caption": "gg | edopeh #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "abab5ffbaa8fae0a5ae9a86b66801fc78338d3d81c61498a0d33b94d51652e73",
+        "source_sha256": "af92866b831ac07c0075b2fc6734ad93d051cf00a870273dc830d957abf56e80",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "ab6bf9fea1eda67b8e1fed867906a1c1de5ffa74dff7ec59e41fc1454f9a2f8a"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/AgreeableClumsyPartridgeVoHiYo-c8xdIxk6uw1AsEWC-abab5ffbaa8f.mp4",
       "rendered_at": "2026-12-26T19:08:37.868582+00:00",
       "artifact_run_id": "51994614923"
     }
