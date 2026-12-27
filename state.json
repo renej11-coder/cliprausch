@@ -11419,6 +11419,34 @@
       "artifact_run_id": "51682231466",
       "reason": "source_expired",
       "at": "2026-12-27T22:18:41.450554+00:00"
+    },
+    {
+      "clip_id": "SnappyAcceptableEggnogKippa-lbERxhmWoxXzBkse",
+      "streamer": "coachlim",
+      "source_url": "https://www.twitch.tv/coachlim/clip/SnappyAcceptableEggnogKippa-lbERxhmWoxXzBkse",
+      "source_created_at": "2026-12-27T21:17:55+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 444,
+      "width": 1080,
+      "height": 1920,
+      "duration": 23.2,
+      "sha256": "5975fe481f3fdcd51586198b48e040ef005b66308252cc3587c224f21abd2f63",
+      "source_sha256": "cdea9dad9bd701f2ee9a4ac1eb42b065c67ffa74e2c1e66ec8fb49a7afb62abd",
+      "caption": "lache | coachlim #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-27T22:19:44.312698+00:00",
+      "artifact_run_id": "52180082699",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-27T22:19:44.312698+00:00"
     }
   ],
   "technical_failures": [
