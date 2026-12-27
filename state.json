@@ -11330,6 +11330,34 @@
       "reason": "word_timing_requires_correction",
       "subtitle_policy_version": 3,
       "at": "2026-12-27T17:24:31.610973+00:00"
+    },
+    {
+      "clip_id": "MagnificentTiredPuffinCurseLit-_2PkvzV07ikk94nK",
+      "streamer": "mertabimula",
+      "source_url": "https://www.twitch.tv/mertabimula/clip/MagnificentTiredPuffinCurseLit-_2PkvzV07ikk94nK",
+      "source_created_at": "2026-12-27T16:42:49+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 13,
+      "width": 1080,
+      "height": 1920,
+      "duration": 23.133333,
+      "sha256": "ee4602b970ac2c56f98720933248151fcc740b0c177a1c52e66175ac472af6ea",
+      "source_sha256": "894ff2401e91ba9cb7d594f880506a82534511dbe4af82ddd00689f176cf571c",
+      "caption": "umgefallen | mertabimula #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-27T17:24:31.610973+00:00",
+      "artifact_run_id": "52144523145",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-27T17:24:31.610973+00:00"
     }
   ],
   "technical_failures": [
