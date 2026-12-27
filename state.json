@@ -11466,6 +11466,34 @@
       "reason": "word_timing_requires_correction",
       "subtitle_policy_version": 3,
       "at": "2026-12-27T22:19:44.312698+00:00"
+    },
+    {
+      "clip_id": "NeighborlyBlushingMonitorDatSheffy-oe8zXjedACyRWWvm",
+      "streamer": "mertabimula",
+      "source_url": "https://www.twitch.tv/mertabimula/clip/NeighborlyBlushingMonitorDatSheffy-oe8zXjedACyRWWvm",
+      "source_created_at": "2026-12-27T20:08:03+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 2118,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.033333,
+      "sha256": "a43bf8a7b71f57770513e723267b08ef297b753e5d774ee5c47782f5f892aee5",
+      "source_sha256": "f25eeb8a9d7c22168fe41d9db5744b9b35854a0a2cc01eb570b653b47bb890cc",
+      "caption": "MAKE BOOM 2.0 | mertabimula #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-27T22:19:44.312698+00:00",
+      "artifact_run_id": "52180082699",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-27T22:19:44.312698+00:00"
     }
   ],
   "technical_failures": [
