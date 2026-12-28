@@ -64,6 +64,26 @@
       "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6-3b9113fb632c.mp4",
       "rendered_at": "2026-12-27T19:13:34.141817+00:00",
       "artifact_run_id": "52157896106"
+    },
+    {
+      "clip_id": "GlutenFreeManlyPeachMingLee-DPMRj_5ybcAF6q45",
+      "streamer": "zarbex",
+      "source_url": "https://www.twitch.tv/zarbex/clip/GlutenFreeManlyPeachMingLee-DPMRj_5ybcAF6q45",
+      "source_created_at": "2026-12-28T17:28:10+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 526,
+      "width": 1080,
+      "height": 1920,
+      "duration": 60.066667,
+      "sha256": "e5af7644c37f9a76f0c110fe1e100af314e2117ffe69f0ccf02413f590d86793",
+      "source_sha256": "e433fec5b3a3936fafed62a25310a1d8dcde775e6ce7a5e3d9617da78cbfa569",
+      "caption": "zarbex über melina | zarbex #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-28T21:31:55.128491+00:00",
+      "artifact_run_id": "52389690244"
     }
   ],
   "attempts": [
