@@ -4,37 +4,6 @@
   "channel_id": "6ade2a5a2f1f5ed648ca90cf",
   "queue": [
     {
-      "clip_id": "AgreeableClumsyPartridgeVoHiYo-c8xdIxk6uw1AsEWC",
-      "streamer": "edopeh",
-      "source_url": "https://www.twitch.tv/edopeh/clip/AgreeableClumsyPartridgeVoHiYo-c8xdIxk6uw1AsEWC",
-      "source_created_at": "2026-12-26T18:12:12+00:00",
-      "category": "gaming",
-      "original_category": "Project Zomboid",
-      "views": 55,
-      "width": 1080,
-      "height": 1920,
-      "duration": 16.833333,
-      "sha256": "abab5ffbaa8fae0a5ae9a86b66801fc78338d3d81c61498a0d33b94d51652e73",
-      "source_sha256": "af92866b831ac07c0075b2fc6734ad93d051cf00a870273dc830d957abf56e80",
-      "caption": "gg | edopeh #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "abab5ffbaa8fae0a5ae9a86b66801fc78338d3d81c61498a0d33b94d51652e73",
-        "source_sha256": "af92866b831ac07c0075b2fc6734ad93d051cf00a870273dc830d957abf56e80",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "ab6bf9fea1eda67b8e1fed867906a1c1de5ffa74dff7ec59e41fc1454f9a2f8a"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/AgreeableClumsyPartridgeVoHiYo-c8xdIxk6uw1AsEWC-abab5ffbaa8f.mp4",
-      "rendered_at": "2026-12-26T19:08:37.868582+00:00",
-      "artifact_run_id": "51994614923"
-    },
-    {
       "clip_id": "GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6",
       "streamer": "mertabimula",
       "source_url": "https://www.twitch.tv/mertabimula/clip/GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6",
@@ -11518,6 +11487,39 @@
       "artifact_run_id": "51978260799",
       "reason": "source_expired",
       "at": "2026-12-28T21:30:57.056434+00:00"
+    },
+    {
+      "clip_id": "AgreeableClumsyPartridgeVoHiYo-c8xdIxk6uw1AsEWC",
+      "streamer": "edopeh",
+      "source_url": "https://www.twitch.tv/edopeh/clip/AgreeableClumsyPartridgeVoHiYo-c8xdIxk6uw1AsEWC",
+      "source_created_at": "2026-12-26T18:12:12+00:00",
+      "category": "gaming",
+      "original_category": "Project Zomboid",
+      "views": 55,
+      "width": 1080,
+      "height": 1920,
+      "duration": 16.833333,
+      "sha256": "abab5ffbaa8fae0a5ae9a86b66801fc78338d3d81c61498a0d33b94d51652e73",
+      "source_sha256": "af92866b831ac07c0075b2fc6734ad93d051cf00a870273dc830d957abf56e80",
+      "caption": "gg | edopeh #twitchde #clips",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "abab5ffbaa8fae0a5ae9a86b66801fc78338d3d81c61498a0d33b94d51652e73",
+        "source_sha256": "af92866b831ac07c0075b2fc6734ad93d051cf00a870273dc830d957abf56e80",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "ab6bf9fea1eda67b8e1fed867906a1c1de5ffa74dff7ec59e41fc1454f9a2f8a"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/AgreeableClumsyPartridgeVoHiYo-c8xdIxk6uw1AsEWC-abab5ffbaa8f.mp4",
+      "rendered_at": "2026-12-26T19:08:37.868582+00:00",
+      "artifact_run_id": "51994614923",
+      "reason": "source_expired",
+      "at": "2026-12-29T18:51:14.130544+00:00"
     }
   ],
   "technical_failures": [
