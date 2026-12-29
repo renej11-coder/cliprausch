@@ -53,6 +53,26 @@
       "video_url": "",
       "rendered_at": "2026-12-28T21:31:55.128491+00:00",
       "artifact_run_id": "52389690244"
+    },
+    {
+      "clip_id": "DullColdbloodedWrenBuddhaBar-2w0lOZYQdk54u9XT",
+      "streamer": "eliasn97",
+      "source_url": "https://www.twitch.tv/eliasn97/clip/DullColdbloodedWrenBuddhaBar-2w0lOZYQdk54u9XT",
+      "source_created_at": "2026-12-28T19:47:47+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 499,
+      "width": 1080,
+      "height": 1920,
+      "duration": 24.833333,
+      "sha256": "f00c0664668e42b28db2aea1f83146f553be7b8981b13c9a220805f7e6dd3b50",
+      "source_sha256": "59102b799f98036c04525ab90a7cae231975926573096ee0be11d76c6f29f504",
+      "caption": "Eli über Coach | eliasn97 #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-29T18:52:25.042855+00:00",
+      "artifact_run_id": "52589956625"
     }
   ],
   "attempts": [
