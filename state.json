@@ -62,6 +62,26 @@
       "video_url": "",
       "rendered_at": "2026-12-29T21:38:33.956467+00:00",
       "artifact_run_id": "52619134984"
+    },
+    {
+      "clip_id": "IcyAnimatedJaguarItsBoshyTime-KQGZLhAcCXGF5F5D",
+      "streamer": "zarbex",
+      "source_url": "https://www.twitch.tv/zarbex/clip/IcyAnimatedJaguarItsBoshyTime-KQGZLhAcCXGF5F5D",
+      "source_created_at": "2026-12-30T19:48:22+00:00",
+      "category": "gaming",
+      "original_category": "Eat the Earth",
+      "views": 88,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.033333,
+      "sha256": "1cdd965a5b127ec91112607b6d8a5f1a897cdbfa1d777a3203854fbb228169ae",
+      "source_sha256": "10b13a801c9807eabc57680d24d4190b7d434705f7378e349ab5e6d033f1f4f7",
+      "caption": "es glaub es hakkt | zarbex #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-30T20:57:18.400265+00:00",
+      "artifact_run_id": "52838279743"
     }
   ],
   "attempts": [
