@@ -11637,6 +11637,25 @@
       "reason": "word_timing_requires_correction",
       "subtitle_policy_version": 3,
       "at": "2026-12-30T18:29:54.656983+00:00"
+    },
+    {
+      "clip_id": "CarelessClearLampPunchTrees-KOMxkozmGRtupYNF",
+      "streamer": "papaplatte",
+      "source_url": "https://www.twitch.tv/papaplatte/clip/CarelessClearLampPunchTrees-KOMxkozmGRtupYNF",
+      "source_created_at": "2026-12-29T20:34:33+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "title": "ü-ei",
+      "views": 835,
+      "diagnostic": {
+        "stage": "render",
+        "type": "ValueError",
+        "reason": "word_timing_requires_correction",
+        "location": "media.py:48"
+      },
+      "reason": "word_timing_requires_correction",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-30T18:29:54.656983+00:00"
     }
   ],
   "technical_failures": [
