@@ -11590,6 +11590,34 @@
       "artifact_run_id": "52157896106",
       "reason": "source_expired",
       "at": "2026-12-30T18:28:52.471262+00:00"
+    },
+    {
+      "clip_id": "ObedientBreakableSoybeanFeelsBadMan-ouOr6OVVktvfA-7I",
+      "streamer": "papaplatte",
+      "source_url": "https://www.twitch.tv/papaplatte/clip/ObedientBreakableSoybeanFeelsBadMan-ouOr6OVVktvfA-7I",
+      "source_created_at": "2026-12-29T19:54:34+00:00",
+      "category": "talk",
+      "original_category": "Just Chatting",
+      "views": 1255,
+      "width": 1080,
+      "height": 1920,
+      "duration": 53.133333,
+      "sha256": "ee63488dad243e7c37a769fe69faf8765f5856be90e9b74bbb0acdd8bb971263",
+      "source_sha256": "75553843ebb22bb81575d6f75b0ad05d82b4736cee41d2975fd70054fdbc22a5",
+      "caption": "sascha huber | papaplatte #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-30T18:29:54.656983+00:00",
+      "artifact_run_id": "52813187395",
+      "diagnostic": {
+        "stage": "quality",
+        "type": "ValueError",
+        "reason": "automatic_subtitle_confidence_low"
+      },
+      "reason": "automatic_subtitle_confidence_low",
+      "subtitle_policy_version": 3,
+      "at": "2026-12-30T18:29:54.656983+00:00"
     }
   ],
   "technical_failures": [
