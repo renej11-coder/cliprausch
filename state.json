@@ -4,37 +4,6 @@
   "channel_id": "6ade2a5a2f1f5ed648ca90cf",
   "queue": [
     {
-      "clip_id": "GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6",
-      "streamer": "mertabimula",
-      "source_url": "https://www.twitch.tv/mertabimula/clip/GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6",
-      "source_created_at": "2026-12-27T18:18:38+00:00",
-      "category": "reaction",
-      "original_category": "Special Events",
-      "views": 171,
-      "width": 1080,
-      "height": 1920,
-      "duration": 30.033333,
-      "sha256": "3b9113fb632c14cf1f629437d2c26f8ba837925441ceced1291e0d3caee7bb78",
-      "source_sha256": "f136cc55ce84d0ee6aef8bb9f9eb7b05ec4f9a0106a3b78d07fb24c01212ccd0",
-      "caption": "Deniz wird von Mert verarscht | mertabimula #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "3b9113fb632c14cf1f629437d2c26f8ba837925441ceced1291e0d3caee7bb78",
-        "source_sha256": "f136cc55ce84d0ee6aef8bb9f9eb7b05ec4f9a0106a3b78d07fb24c01212ccd0",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "c59632f105bdcc2a134623c9853f28cf795f5d169fafcc0e6195e69b90b89191"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6-3b9113fb632c.mp4",
-      "rendered_at": "2026-12-27T19:13:34.141817+00:00",
-      "artifact_run_id": "52157896106"
-    },
-    {
       "clip_id": "GlutenFreeManlyPeachMingLee-DPMRj_5ybcAF6q45",
       "streamer": "zarbex",
       "source_url": "https://www.twitch.tv/zarbex/clip/GlutenFreeManlyPeachMingLee-DPMRj_5ybcAF6q45",
@@ -11588,6 +11557,39 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-29T18:52:25.042855+00:00"
+    },
+    {
+      "clip_id": "GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6",
+      "streamer": "mertabimula",
+      "source_url": "https://www.twitch.tv/mertabimula/clip/GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6",
+      "source_created_at": "2026-12-27T18:18:38+00:00",
+      "category": "reaction",
+      "original_category": "Special Events",
+      "views": 171,
+      "width": 1080,
+      "height": 1920,
+      "duration": 30.033333,
+      "sha256": "3b9113fb632c14cf1f629437d2c26f8ba837925441ceced1291e0d3caee7bb78",
+      "source_sha256": "f136cc55ce84d0ee6aef8bb9f9eb7b05ec4f9a0106a3b78d07fb24c01212ccd0",
+      "caption": "Deniz wird von Mert verarscht | mertabimula #twitchde #clips",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "3b9113fb632c14cf1f629437d2c26f8ba837925441ceced1291e0d3caee7bb78",
+        "source_sha256": "f136cc55ce84d0ee6aef8bb9f9eb7b05ec4f9a0106a3b78d07fb24c01212ccd0",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "c59632f105bdcc2a134623c9853f28cf795f5d169fafcc0e6195e69b90b89191"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6-3b9113fb632c.mp4",
+      "rendered_at": "2026-12-27T19:13:34.141817+00:00",
+      "artifact_run_id": "52157896106",
+      "reason": "source_expired",
+      "at": "2026-12-30T18:28:52.471262+00:00"
     }
   ],
   "technical_failures": [
