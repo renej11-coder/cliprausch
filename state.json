@@ -73,6 +73,26 @@
       "video_url": "",
       "rendered_at": "2026-12-31T18:48:53.010849+00:00",
       "artifact_run_id": "53019764971"
+    },
+    {
+      "clip_id": "SplendidCleanEmuPanicBasket-rqDaXNNDCCJ0FztE",
+      "streamer": "dhalucard",
+      "source_url": "https://www.twitch.tv/dhalucard/clip/SplendidCleanEmuPanicBasket-rqDaXNNDCCJ0FztE",
+      "source_created_at": "2026-12-31T09:54:14+00:00",
+      "category": "gaming",
+      "original_category": "Quadrillion Carrots",
+      "views": 614,
+      "width": 1080,
+      "height": 1920,
+      "duration": 60.033333,
+      "sha256": "bc392b1dfa327f569c8e1d9d21e0c93285886248d5f204e9442ed4ba1021ca44",
+      "source_sha256": "2ec5a5af1560732c3644293f85d36aa71f7310c94dd28129761c10b19f2c0088",
+      "caption": "Watchstreak Clip | dhalucard #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-31T21:06:32.484792+00:00",
+      "artifact_run_id": "53038260308"
     }
   ],
   "attempts": [
