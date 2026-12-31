@@ -48,9 +48,20 @@
       "sha256": "1cdd965a5b127ec91112607b6d8a5f1a897cdbfa1d777a3203854fbb228169ae",
       "source_sha256": "10b13a801c9807eabc57680d24d4190b7d434705f7378e349ab5e6d033f1f4f7",
       "caption": "es glaub es hakkt | zarbex #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "1cdd965a5b127ec91112607b6d8a5f1a897cdbfa1d777a3203854fbb228169ae",
+        "source_sha256": "10b13a801c9807eabc57680d24d4190b7d434705f7378e349ab5e6d033f1f4f7",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "7af0ed902ed72527a7835d5f64afe2853d1f2aa333faefeab7c753c1cf215ddb"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/IcyAnimatedJaguarItsBoshyTime-KQGZLhAcCXGF5F5D-1cdd965a5b12.mp4",
       "rendered_at": "2026-12-30T20:57:18.400265+00:00",
       "artifact_run_id": "52838279743"
     },
