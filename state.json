@@ -53,6 +53,26 @@
       "video_url": "",
       "rendered_at": "2026-12-30T20:57:18.400265+00:00",
       "artifact_run_id": "52838279743"
+    },
+    {
+      "clip_id": "FlirtyPopularCobblerBrainSlug-ASto7wEcliqFoPtQ",
+      "streamer": "trymacs",
+      "source_url": "https://www.twitch.tv/trymacs/clip/FlirtyPopularCobblerBrainSlug-ASto7wEcliqFoPtQ",
+      "source_created_at": "2026-12-31T14:05:02+00:00",
+      "category": "gaming",
+      "original_category": "Little Shit Farm",
+      "views": 331,
+      "width": 1080,
+      "height": 1920,
+      "duration": 35.9,
+      "sha256": "fa6e8979675653709ad95115a3aea417701530ab8f1df9ad0d7e19a9b44d2127",
+      "source_sha256": "0aaff15b4c43378e0a03b3b72a0aa330e0f5f73244c60706388f2a9e9060c7da",
+      "caption": "kuhflug | trymacs #twitchde #clips",
+      "audio_cleared": false,
+      "review": {},
+      "video_url": "",
+      "rendered_at": "2026-12-31T18:48:53.010849+00:00",
+      "artifact_run_id": "53019764971"
     }
   ],
   "attempts": [
