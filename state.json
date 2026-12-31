@@ -17,9 +17,20 @@
       "sha256": "e45c89f20fb73abb17324018d1f5fe285070d1906114321db661076fb564afad",
       "source_sha256": "fdf8953da372f44b24e9cd314ef1400eac2dd5637a9dd318671203c35e56bd81",
       "caption": "Rip Wald Versuch 5 | edopeh #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "e45c89f20fb73abb17324018d1f5fe285070d1906114321db661076fb564afad",
+        "source_sha256": "fdf8953da372f44b24e9cd314ef1400eac2dd5637a9dd318671203c35e56bd81",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "ad45f48facfda2c2cd1ab78aca0610b5b1fe4a4947a06a63cafb3ff770dc20ca"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/SpeedyBashfulJaguarBCouch-ccTSuTZ-FKYUUwzV-e45c89f20fb7.mp4",
       "rendered_at": "2026-12-29T21:38:33.956467+00:00",
       "artifact_run_id": "52619134984"
     },
