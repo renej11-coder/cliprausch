@@ -4,37 +4,6 @@
   "channel_id": "6ade2a5a2f1f5ed648ca90cf",
   "queue": [
     {
-      "clip_id": "SpeedyBashfulJaguarBCouch-ccTSuTZ-FKYUUwzV",
-      "streamer": "edopeh",
-      "source_url": "https://www.twitch.tv/edopeh/clip/SpeedyBashfulJaguarBCouch-ccTSuTZ-FKYUUwzV",
-      "source_created_at": "2026-12-29T19:20:54+00:00",
-      "category": "gaming",
-      "original_category": "Project Zomboid",
-      "views": 321,
-      "width": 1080,
-      "height": 1920,
-      "duration": 41.4,
-      "sha256": "e45c89f20fb73abb17324018d1f5fe285070d1906114321db661076fb564afad",
-      "source_sha256": "fdf8953da372f44b24e9cd314ef1400eac2dd5637a9dd318671203c35e56bd81",
-      "caption": "Rip Wald Versuch 5 | edopeh #twitchde #clips",
-      "audio_cleared": true,
-      "review": {
-        "subtitle_policy_version": 4,
-        "subtitle_mode": "source_preserved",
-        "kind": "automatic_render_v1",
-        "media_sha256": "e45c89f20fb73abb17324018d1f5fe285070d1906114321db661076fb564afad",
-        "source_sha256": "fdf8953da372f44b24e9cd314ef1400eac2dd5637a9dd318671203c35e56bd81",
-        "full_decode": true,
-        "subtitles_valid": true,
-        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
-        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
-        "approved_sha256": "ad45f48facfda2c2cd1ab78aca0610b5b1fe4a4947a06a63cafb3ff770dc20ca"
-      },
-      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/SpeedyBashfulJaguarBCouch-ccTSuTZ-FKYUUwzV-e45c89f20fb7.mp4",
-      "rendered_at": "2026-12-29T21:38:33.956467+00:00",
-      "artifact_run_id": "52619134984"
-    },
-    {
       "clip_id": "IcyAnimatedJaguarItsBoshyTime-KQGZLhAcCXGF5F5D",
       "streamer": "zarbex",
       "source_url": "https://www.twitch.tv/zarbex/clip/IcyAnimatedJaguarItsBoshyTime-KQGZLhAcCXGF5F5D",
@@ -11781,6 +11750,39 @@
       "reason": "automatic_subtitle_confidence_low",
       "subtitle_policy_version": 3,
       "at": "2026-12-31T18:48:53.010849+00:00"
+    },
+    {
+      "clip_id": "SpeedyBashfulJaguarBCouch-ccTSuTZ-FKYUUwzV",
+      "streamer": "edopeh",
+      "source_url": "https://www.twitch.tv/edopeh/clip/SpeedyBashfulJaguarBCouch-ccTSuTZ-FKYUUwzV",
+      "source_created_at": "2026-12-29T19:20:54+00:00",
+      "category": "gaming",
+      "original_category": "Project Zomboid",
+      "views": 321,
+      "width": 1080,
+      "height": 1920,
+      "duration": 41.4,
+      "sha256": "e45c89f20fb73abb17324018d1f5fe285070d1906114321db661076fb564afad",
+      "source_sha256": "fdf8953da372f44b24e9cd314ef1400eac2dd5637a9dd318671203c35e56bd81",
+      "caption": "Rip Wald Versuch 5 | edopeh #twitchde #clips",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "e45c89f20fb73abb17324018d1f5fe285070d1906114321db661076fb564afad",
+        "source_sha256": "fdf8953da372f44b24e9cd314ef1400eac2dd5637a9dd318671203c35e56bd81",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "ad45f48facfda2c2cd1ab78aca0610b5b1fe4a4947a06a63cafb3ff770dc20ca"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2026-12/SpeedyBashfulJaguarBCouch-ccTSuTZ-FKYUUwzV-e45c89f20fb7.mp4",
+      "rendered_at": "2026-12-29T21:38:33.956467+00:00",
+      "artifact_run_id": "52619134984",
+      "reason": "source_expired",
+      "at": "2027-01-01T18:52:37.784671+00:00"
     }
   ],
   "technical_failures": [
