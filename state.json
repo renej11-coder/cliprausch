@@ -79,9 +79,20 @@
       "sha256": "fa6e8979675653709ad95115a3aea417701530ab8f1df9ad0d7e19a9b44d2127",
       "source_sha256": "0aaff15b4c43378e0a03b3b72a0aa330e0f5f73244c60706388f2a9e9060c7da",
       "caption": "kuhflug | trymacs #twitchde #clips",
-      "audio_cleared": false,
-      "review": {},
-      "video_url": "",
+      "audio_cleared": true,
+      "review": {
+        "subtitle_policy_version": 4,
+        "subtitle_mode": "source_preserved",
+        "kind": "automatic_render_v1",
+        "media_sha256": "fa6e8979675653709ad95115a3aea417701530ab8f1df9ad0d7e19a9b44d2127",
+        "source_sha256": "0aaff15b4c43378e0a03b3b72a0aa330e0f5f73244c60706388f2a9e9060c7da",
+        "full_decode": true,
+        "subtitles_valid": true,
+        "rights_basis": "user-attestation:2026-10-25:top100-permission-not-independently-verified",
+        "note": "Technical checks only; rights rely on the account owner declaration; ASR can contain mistakes.",
+        "approved_sha256": "15eeb5155a7356e0c048772205c7809758e93bcee28433bbc61edcfa5f99786c"
+      },
+      "video_url": "https://github.com/renej11-coder/cliprausch/releases/download/cliprausch-2027-01/FlirtyPopularCobblerBrainSlug-ASto7wEcliqFoPtQ-fa6e89796756.mp4",
       "rendered_at": "2026-12-31T18:48:53.010849+00:00",
       "artifact_run_id": "53019764971"
     },
